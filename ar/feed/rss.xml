@@ -4,11 +4,20 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/ar/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 26 Nov 2026 16:40:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 27 Nov 2026 15:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[سطح المكتب 1.0.6]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/ar/feed/desktop-1.0.6/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/ar/feed/desktop-1.0.6/</guid>
+            <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[على الشاشات الكبيرة يستخدم التطبيق مساحة أكبر من نافذته، وتحافظ الملاحظات الطويلة على طول سطر مقروء.]]></description>
+            <content:encoded><![CDATA[<p>على الشاشات الكبيرة يستخدم التطبيق مساحة أكبر من نافذته، وتحافظ الملاحظات الطويلة على طول سطر مقروء.</p>
+<p>على الشاشات الكبيرة يستخدم التطبيق الآن مساحة أكبر من نافذته: تتّسع شاشات التشغيل الأول بعد 1920 بكسل، وتحافظ الملاحظات الطويلة في الإعدادات على طول سطر مريح للقراءة. لم يتغيّر شيء آخر. يحدّث التطبيق نفسه تلقائيًا. ما يزال سطر الأوامر المرفق 2.1.1، ويحدّث التطبيق نفسه من 1.0.5.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[سطح المكتب 1.0.5]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/ar/feed/desktop-1.0.5/</link>

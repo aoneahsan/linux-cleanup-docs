@@ -4,11 +4,20 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/ur/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 26 Nov 2026 16:40:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 27 Nov 2026 15:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[ڈیسک ٹاپ 1.0.6]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/ur/feed/desktop-1.0.6/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/ur/feed/desktop-1.0.6/</guid>
+            <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[بڑی اسکرین پر ایپ اپنی ونڈو کا زیادہ حصہ استعمال کرتی ہے، اور لمبے نوٹ پڑھنے میں آسان سطر کی لمبائی میں رہتے ہیں۔]]></description>
+            <content:encoded><![CDATA[<p>بڑی اسکرین پر ایپ اپنی ونڈو کا زیادہ حصہ استعمال کرتی ہے، اور لمبے نوٹ پڑھنے میں آسان سطر کی لمبائی میں رہتے ہیں۔</p>
+<p>بڑی اسکرین پر ایپ اب اپنی ونڈو کا زیادہ حصہ استعمال کرتی ہے: پہلی بار کھلنے والی اسکرینیں 1920 پکسل سے زیادہ پر چوڑی ہو جاتی ہیں، اور ترتیبات کے لمبے نوٹ پڑھنے میں آسان سطر کی لمبائی میں رہتے ہیں۔ اور کچھ نہیں بدلا۔ ایپ خود کو خود اپ ڈیٹ کرتی ہے۔ ساتھ آنے والی کمانڈ لائن اب بھی 2.1.1 ہے، اور ایپ 1.0.5 سے خود کو خود اپ ڈیٹ کرتی ہے۔</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ڈیسک ٹاپ 1.0.5]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/ur/feed/desktop-1.0.5/</link>

@@ -4,11 +4,20 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/hi/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 26 Nov 2026 16:40:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 27 Nov 2026 15:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[डेस्कटॉप 1.0.6]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/hi/feed/desktop-1.0.6/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/hi/feed/desktop-1.0.6/</guid>
+            <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[बड़ी स्क्रीन पर ऐप अपनी विंडो का ज़्यादा हिस्सा इस्तेमाल करता है, और लंबे नोट पढ़ने लायक़ पंक्ति-लंबाई में रहते हैं।]]></description>
+            <content:encoded><![CDATA[<p>बड़ी स्क्रीन पर ऐप अपनी विंडो का ज़्यादा हिस्सा इस्तेमाल करता है, और लंबे नोट पढ़ने लायक़ पंक्ति-लंबाई में रहते हैं।</p>
+<p>बड़ी स्क्रीन पर ऐप अब अपनी विंडो का ज़्यादा हिस्सा इस्तेमाल करता है: पहली बार खुलने वाली स्क्रीनें 1920 पिक्सल से ऊपर चौड़ी हो जाती हैं, और सेटिंग्स के लंबे नोट पढ़ने लायक़ पंक्ति-लंबाई में रहते हैं। और कुछ नहीं बदला। ऐप अपने आप अपडेट होता है। साथ में आने वाली कमांड लाइन अब भी 2.1.1 है, और ऐप 1.0.5 से अपने आप अपडेट होता है।</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[डेस्कटॉप 1.0.5]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/hi/feed/desktop-1.0.5/</link>

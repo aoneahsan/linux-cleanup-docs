@@ -4,11 +4,21 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 26 Nov 2026 16:40:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 27 Nov 2026 15:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[Desktop 1.0.6]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/feed/desktop-1.0.6/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/feed/desktop-1.0.6/</guid>
+            <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[On a large screen the app uses more of its window, and long notes keep a readable line length.]]></description>
+            <content:encoded><![CDATA[<p>On a large screen the app now uses more of its window.</p>
+<p>The first-run screens widen past 1920 pixels, and the longer notes in Settings keep to a comfortable line length.
+Nothing else changed. The bundled command line is still 2.1.1, and the app updates itself from 1.0.5.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Desktop 1.0.5]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/feed/desktop-1.0.5/</link>

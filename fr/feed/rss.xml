@@ -4,11 +4,20 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/fr/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 26 Nov 2026 16:40:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 27 Nov 2026 15:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[Bureau 1.0.6]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/fr/feed/desktop-1.0.6/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/fr/feed/desktop-1.0.6/</guid>
+            <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[Sur un grand écran, l’application occupe davantage sa fenêtre, et les notes longues gardent une longueur de ligne lisible.]]></description>
+            <content:encoded><![CDATA[<p>Sur un grand écran, l’application occupe davantage sa fenêtre, et les notes longues gardent une longueur de ligne lisible.</p>
+<p>Sur un grand écran, l’application occupe désormais davantage sa fenêtre : les écrans du premier lancement s’élargissent au-delà de 1920 pixels, et les notes longues des Réglages gardent une longueur de ligne confortable. Rien d’autre n’a changé. L’application se met à jour toute seule. La ligne de commande intégrée reste en 2.1.1, et l’application se met à jour toute seule depuis la 1.0.5.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Bureau 1.0.5]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/fr/feed/desktop-1.0.5/</link>
