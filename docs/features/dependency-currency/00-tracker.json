@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "task": "Linux Cleanup manual dependency currency",
+  "lastUpdated": "2026-12-03",
+  "status": "in_progress",
+  "subTasks": [
+    { "id": "packages", "status": "complete" },
+    { "id": "gates", "status": "complete" },
+    { "id": "browser-and-pages", "status": "pending" }
+  ],
+  "runHistory": [
+    { "date": "2026-12-03", "summary": "Plan saved; package audit started." },
+    { "date": "2026-12-03", "summary": "Node 26.14.0, Yarn 4.19.0, Strata 4.0.1 and current direct packages installed. Typecheck, ten-locale build, eight SEO tests and local Agent360 desktop/390 renders passed. Internal task records, manual tasks and source maps are absent from the published build." }
+  ]
+}

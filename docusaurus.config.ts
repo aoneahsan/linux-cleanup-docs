@@ -245,6 +245,7 @@ const config: Config = {
             // Internal record of search-console fixes (docs/search-consoles/fix-log.md), never a public page.
             'search-consoles/**',
             'PACKAGES.md',
+            'features/**',
             'story/**',
           ],
           routeBasePath: '/',

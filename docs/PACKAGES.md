@@ -4,6 +4,16 @@ The local site uses Yarn 4 and Docusaurus 3. The dependency roles are recorded i
 builds the static site, React renders its pages, the local-search theme indexes published docs, and TypeScript
 checks the config and source.
 
+## 2026-12-03 — current toolchain and web storage
+
+Node is pinned to 26.14.0 LTS and Yarn to 4.19.0. The current direct-package pass moves
+`@supabase/realtime-js` to 2.120.0 (release broadcasts), `strata-storage` to 4.0.1 (the manual's local notice
+and update state), React types to 19.3.3 and Vite to 8.4.1. Docusaurus remains on its latest stable 3.10.2.
+Strata 4 changes its native Capacitor target; this docs site uses its unchanged web `defineStorage`,
+`getSync` and `setSync` API. `src/clientModules/siteChrome.ts` retains `keyPrefix: false` and the existing
+namespace, preserving physical keys already written by the site. This repo has no `typescript-eslint`, so
+TypeScript 7.0.2 remains in use with the existing strict typecheck. No other direct dependency changed.
+
 The `build` script disables Node's experimental Web Storage global during static rendering. On Node 26,
 Docusaurus's `eval` dependency enumerates that global and Node prints an `ExperimentalWarning` when no
 `--localstorage-file` is set. Static rendering does not need Web Storage. Recheck this setting when
