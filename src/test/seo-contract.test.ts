@@ -6,13 +6,20 @@
  * - every sitemap URL is a canonical page that exists in the output, and every canonical page is in a sitemap;
  * - every JSON-LD block parses, and the FAQ page carries FAQPage data;
  * - every removed path (the old tag pages) is a redirect page in every locale;
- * - the config keeps `trailingSlash: true` and throws on broken links.
+ * - the config keeps `trailingSlash: true` and throws on broken links;
+ * - (2026-12-18, aoneahsan/projects-finalization-record#2) every page names the owner and Zaions in its JSON-LD and
+ *   carries the "More from Zaions" band (10+ followed product links) and footer links to /ecosystem/ and the
+ *   website's /pricing, except /ecosystem/ itself; external links follow the link law; no client script holds the
+ *   site's local path; and each locale's home passes the docs-home rules, counted only from what a reader sees.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
+import { load, type CheerioAPI } from 'cheerio';
 import { describe, expect, it } from 'vitest';
 
 import REMOVED from '../data/seo-removed-paths.json';
+import roster from '../data/ecosystem.json';
+import { isOwnedLink } from '../data/linkLaw';
 
 const ROOT = path.resolve(__dirname, '../..');
 const BUILD = path.join(ROOT, 'build');
@@ -31,6 +38,20 @@ const LOCALES = readdirSync(BUILD).filter((d) => existsSync(path.join(BUILD, d, 
 const html = walk(BUILD).map((file) => ({ rel: path.relative(BUILD, file), text: readFileSync(file, 'utf8') }));
 const isRedirect = (text: string): boolean => /http-equiv="refresh"/i.test(text);
 const pages = html.filter((p) => !isRedirect(p.text) && !NOT_CONTENT.has(p.rel.replace(/^[a-zA-Z-]+\/(?=(404\.html|search\/))/, '')));
+
+/** The page as a reader sees it: hidden wrappers (and a closed `<details>` apart from its summary) cut out. */
+function visible(text: string): CheerioAPI {
+  const $ = load(text);
+  $('script, style, noscript, template, [hidden], [inert], [aria-hidden="true"]').remove();
+  $('[style]').filter((_, el) => /display\s*:\s*none|visibility\s*:\s*hidden/i.test($(el).attr('style') ?? '')).remove();
+  $('details:not([open])').children(':not(summary)').remove();
+  return $;
+}
+
+/** Parsing every built page (1,000+ across the locales) takes several seconds; the default 5 s is too tight. */
+const PARSE_ALL_MS = 60_000;
+
+const words = (s: string): number => s.replace(/\s+/g, ' ').trim().split(' ').filter(Boolean).length;
 
 /** The URL a built file is served at, in the slashed form. */
 function urlOf(rel: string): string {
@@ -120,5 +141,90 @@ describe('docs build output', () => {
     const config = readFileSync(path.join(ROOT, 'docusaurus.config.ts'), 'utf8');
     expect(config).toMatch(/^\s*trailingSlash: true,/m);
     expect(config).toMatch(/onBrokenLinks: 'throw'/);
+  });
+
+  it('names the owner and Zaions in the JSON-LD of every page', () => {
+    const missing = pages.filter((p) => !p.text.includes('"@id":"https://aoneahsan.com/#person"') || !p.text.includes('"@id":"https://zaions.com/#organization"'));
+    expect(missing.map((p) => p.rel)).toEqual([]);
+  });
+
+  it('shows the "More from Zaions" band and footer links to /ecosystem/ and pricing on every page but /ecosystem/', () => {
+    const productUrls = new Set(roster.products.map((p) => p.liveUrl));
+    const bad: string[] = [];
+    for (const p of pages) {
+      const $ = visible(p.text);
+      const footer = $('footer.footer');
+      if (!footer.find('a').toArray().some((a) => /^(\/[a-zA-Z-]+)?\/ecosystem\/$/.test($(a).attr('href') ?? ''))) bad.push(`${p.rel}: no footer link to /ecosystem/`);
+      if (!footer.find('a[href="https://linux-cleanup.aoneahsan.com/pricing"]').length) bad.push(`${p.rel}: no footer link to pricing`);
+      if (/(^|\/)ecosystem\/index\.html$/.test(p.rel)) continue;
+      const followed = $('section.eco-band a')
+        .toArray()
+        .filter((a) => productUrls.has($(a).attr('href') ?? '') && !/nofollow/.test($(a).attr('rel') ?? ''));
+      if (followed.length < 10) bad.push(`${p.rel}: band has ${String(followed.length)} followed product links`);
+    }
+    expect(bad).toEqual([]);
+  }, PARSE_ALL_MS);
+
+  it('follows our own links and nofollows everyone else', () => {
+    const bad = new Set<string>();
+    for (const p of pages) {
+      const $ = load(p.text);
+      $('a[href^="http"]').each((_, a) => {
+        const href = $(a).attr('href') ?? '';
+        const nofollow = /nofollow/.test($(a).attr('rel') ?? '');
+        if (isOwnedLink(href) === nofollow) bad.add(`${nofollow ? 'nofollow on ours' : 'followed third party'}: ${href}`);
+      });
+    }
+    expect([...bad]).toEqual([]);
+  }, PARSE_ALL_MS);
+
+  it('keeps the local site path and private record folders out of the client scripts', () => {
+    const js = path.join(BUILD, 'assets', 'js');
+    const leaks = readdirSync(js).filter((f) => f.endsWith('.js') && (/production-projects\/|all-projects-brand-kits/.test(readFileSync(path.join(js, f), 'utf8')) || readFileSync(path.join(js, f), 'utf8').includes(ROOT)));
+    expect(leaks).toEqual([]);
+  });
+
+  describe('home pages', () => {
+    const homes = pages.filter((p) => p.rel === 'index.html' || LOCALES.some((l) => p.rel === `${l}/index.html`));
+
+    it('exist in every built locale', () => {
+      expect(homes.length).toBe(LOCALES.length + 1);
+    });
+
+    for (const home of homes) {
+      const $ = visible(home.text);
+      const article = $('article .theme-doc-markdown');
+
+      it(`${home.rel}: an intro, Start here (3-5 steps) and Popular guides (8-12), and in English 500+ visible words`, () => {
+        expect(article.find('h1').length).toBe(1);
+        const intro = article.children('h1, header').first().nextUntil('h2').filter('p').slice(0, 3).text();
+        if (home.rel === 'index.html') {
+          expect(words(intro)).toBeGreaterThanOrEqual(150);
+          expect(words(intro)).toBeLessThanOrEqual(250);
+          expect(words(article.text())).toBeGreaterThanOrEqual(500);
+        }
+        expect(article.find('h2#start-here').nextUntil('h2').filter('table').find('tbody tr').length).toBeGreaterThanOrEqual(3);
+        expect(article.find('h2#start-here').nextUntil('h2').filter('table').find('tbody tr').length).toBeLessThanOrEqual(5);
+        const guides = article.find('h2#popular-guides').nextUntil('h2').filter('ul').children('li');
+        expect(guides.length).toBeGreaterThanOrEqual(8);
+        expect(guides.length).toBeLessThanOrEqual(12);
+      });
+
+      it(`${home.rel}: 4-6 visible questions, word for word in its FAQPage JSON-LD`, () => {
+        const visibleQs = article.find('h2#faq').nextUntil('h2').filter('h3').toArray().map((h) => $(h).text().replace(/\u200b/g, '').replace(/\s+/g, ' ').trim());
+        expect(visibleQs.length).toBeGreaterThanOrEqual(4);
+        expect(visibleQs.length).toBeLessThanOrEqual(6);
+        const faq = [...home.text.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)]
+          .map((m) => JSON.parse(m[1] ?? '{}') as { '@type'?: string; mainEntity?: { name: string }[] })
+          .find((d) => d['@type'] === 'FAQPage');
+        expect(faq?.mainEntity?.map((q) => q.name)).toEqual(visibleQs);
+      });
+
+      it(`${home.rel}: links to the website's pricing and download pages and shows its last-updated date`, () => {
+        expect(article.find('a[href*="linux-cleanup.aoneahsan.com/"][href$="/pricing"]').length).toBeGreaterThan(0);
+        expect(article.find('a[href*="linux-cleanup.aoneahsan.com/"][href$="/download"]').length).toBeGreaterThan(0);
+        expect($('time[datetime^="2026-12-18"]').length).toBeGreaterThan(0);
+      });
+    }
   });
 });

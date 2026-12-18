@@ -4,13 +4,19 @@ description: Um utilitário de linha de comando em Bash que recupera espaço em 
 slug: /
 sidebar_label: Introdução
 sidebar_position: 1
+last_update:
+  date: 2026-12-18
 ---
 
 # linux-cleanup
 
-**O linux-cleanup mostra os caminhos antes de remover caches regeneráveis no Linux.** Ele cobre caches de gerenciadores de pacotes, navegadores e ferramentas de build, com modos separados para o sistema e para arquivos pessoais candidatos. Comece com uma verificação somente leitura ou uma simulação antes de escolher uma limpeza real.
+**Este é o manual do linux-cleanup, uma ferramenta de linha de comando em Bash que remove caches regeneráveis, logs e sobras no Linux, e do app de desktop que executa a limpeza all-safe em uma janela.** A ferramenta apaga arquivos de vez, então estas páginas foram escritas para o momento antes de uma execução real: quando você quer saber quais caminhos um modo vai visitar, o que ele se recusa a tocar e o que o relatório registra depois.
 
-Baixe o linux-cleanup: [no npm](https://www.npmjs.com/package/linux-cleanup) · [o site](https://linux-cleanup.aoneahsan.com) · [todos os lugares](/apps)
+A documentação é para quem o executa na própria máquina ou em um servidor: desenvolvedores cujos caches de Gradle, pnpm ou Playwright cresceram, administradores que agendam uma execução all-safe semanal com cron e pessoas que baixaram o app de desktop e querem ler as regras que ele segue. Cada página descreve a CLI e o app de desktop publicados, nunca código não publicado.
+
+Aqui você consulta cada modo e cada opção, lê a lista completa de caminhos protegidos, segue os guias para um alias, um cron ou a desinstalação, vê o que mudou em cada versão e descobre o que fazer quando uma execução deu errado. As cinco páginas de Comece aqui são curtas, e são as primeiras a ler.
+
+Obtenha o linux-cleanup: [no npm](https://www.npmjs.com/package/linux-cleanup) · [o site](https://linux-cleanup.aoneahsan.com/pt-BR/) · [planos e preços](https://linux-cleanup.aoneahsan.com/pt-BR/pricing) · [baixe o app de desktop](https://linux-cleanup.aoneahsan.com/pt-BR/download) · [todos os lugares](/apps)
 
 É uma **ferramenta destrutiva**. Toda exclusão é permanente e não tem como desfazer. A segurança dela vem de se recusar a tocar no que não deve desde o início, e não de conseguir devolver depois.
 
@@ -28,18 +34,32 @@ Leia **[O que ele apaga](./safety/what-it-deletes.md)** e rode **[a visualizaç�
 | **Acesso à rede** | Uma consulta ao registro público de versões ao iniciar, quando há conexão; instalar ou atualizar também usa o npm ou o GitHub |
 | **Autor** | [Ahsan Mahmood](https://aoneahsan.com) · [aoneahsan@gmail.com](mailto:aoneahsan@gmail.com) |
 
-## Leia na ordem {#read-this-in-order}
+## Comece aqui {#start-here}
 
-Esta documentação segue de propósito uma ordem pensada para uma ferramenta que apaga dados. As três primeiras páginas são as que evitam dor de cabeça.
+Esta documentação foi ordenada de propósito para uma ferramenta que apaga dados. Leia estas cinco páginas em ordem antes da primeira execução real.
 
 | Passo | Página | Por quê |
 |---|---|---|
 | 1 | [O que ele apaga](./safety/what-it-deletes.md) | A lista completa de alvos, por categoria |
 | 2 | [Visualizar antes de apagar](./safety/preview-first.md) | Verificação somente leitura e depois uma simulação do modo escolhido |
 | 3 | [Proteções](./safety/guards.md) | As quatro barreiras que um caminho precisa passar antes de ser apagado |
-| 4 | [Apagar é permanente](./safety/irreversibility.md) | O que "sem desfazer" significa na prática |
-| 5 | [Instalação](./getting-started/installation.md) | `npx`, `npm` global ou `git clone` |
-| 6 | [Início rápido](./getting-started/quick-start.md) | Sua primeira limpeza real |
+| 4 | [Instalação](./getting-started/installation.md) | `npx`, `npm` global ou `git clone` |
+| 5 | [Início rápido](./getting-started/quick-start.md) | Sua primeira limpeza real |
+
+## Guias mais acessados {#popular-guides}
+
+- [Recuperar o máximo de espaço](./guides/reclaim-the-most-space.md): veja o uso do disco e depois pré-visualize cada modo antes de escolher caminhos.
+- [Alias e cron semanal](./guides/alias-and-cron.md): o que o instalador grava e como removê-lo de novo.
+- [O modo all-safe](./modes/all-safe.md): todos os caches regeneráveis de uma vez, o modo feito para execuções sem supervisão.
+- [node_modules esquecidos](./modes/node-modules-finder.md): projetos parados há N dias, apagados um a um depois da sua confirmação.
+- [Limpeza do sistema](./modes/system-cleanup.md): apt, o journal, revisões do Snap e arquivos antigos em `/tmp`, com sudo, no Debian e no Ubuntu.
+- [Caminhos protegidos](./reference/protected-paths.md): a lista completa dos lugares que ele se recusa a apagar.
+- [Opções da CLI](./reference/cli-flags.md): cada modo, opção, alias e padrão em uma só página.
+- [A exclusão é permanente](./safety/irreversibility.md): o que «sem desfazer» significa depois que uma execução real termina.
+- [O app de desktop](./desktop/overview.md): como o app executa a CLI e o que sai do seu computador.
+- [Recuperação](./recovery.md): os passos depois de uma exclusão que você não queria.
+- [Desinstalar](./guides/uninstall.md): remova o pacote, o alias, a entrada do cron e os logs.
+- [Registro de alterações](./changelog.md): o que mudou em cada versão da CLI.
 
 ## No que ele é bom {#what-it-is-good-at}
 
@@ -75,9 +95,24 @@ npx linux-cleanup
 
 O passo 3 é o modo padrão. Ele passa por dez categorias, pergunta antes de cada uma, mostra o total acumulado de bytes recuperados e grava um relatório no fim. Veja [Passeio guiado](./modes/walkthrough.md).
 
-## Para onde ir depois {#where-to-go-next}
+## Perguntas sobre esta documentação {#faq}
 
-- Quer o espaço de volta o quanto antes? → [Recuperar o máximo de espaço](./guides/reclaim-the-most-space.md)
-- Algo deu errado? → [Recuperação](./recovery.md) e depois [Solução de problemas](./troubleshooting.md)
-- Quer ver todas as opções? → [Opções da CLI](./reference/cli-flags.md)
-- O que mudou? → [Registro de mudanças](./changelog.md)
+### Preciso ler todas as páginas antes da primeira execução? {#read-every-page}
+
+Não. As cinco páginas de Comece aqui cobrem o que ele apaga, como pré-visualizar, as proteções, a instalação e uma primeira execução. O resto é referência para consultar quando um modo ou uma opção aparecer.
+
+### Qual versão estas páginas descrevem? {#which-version}
+
+A CLI publicada no npm e o app de desktop publicado no site. Uma página muda quando uma versão altera o comportamento que ela descreve, e o registro de alterações lista todas as versões.
+
+### O linux-cleanup precisa de root? {#need-root}
+
+Não. Ele roda como usuário comum. Só o modo `--system` pede sudo, e esse modo é voltado para Debian e Ubuntu.
+
+### Onde ficam os planos e o download do app de desktop? {#plans-and-download}
+
+No site: a [página de download](https://linux-cleanup.aoneahsan.com/pt-BR/download) tem o AppImage e o .deb, e [a página de preços](https://linux-cleanup.aoneahsan.com/pt-BR/pricing) mostra os planos Free, Pro e Team. [Contas e planos](./desktop/accounts-and-plans.md) explica o que muda ao entrar na conta.
+
+### Algo deu errado. Onde procuro? {#something-went-wrong}
+
+Comece por [Solução de problemas](./troubleshooting.md) para recusas, dependências ausentes e falhas do cron. Se arquivos que você queria foram removidos, leia [Recuperação](./recovery.md) antes de gravar qualquer outra coisa nesse disco.

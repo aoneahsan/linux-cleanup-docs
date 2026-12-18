@@ -51,7 +51,7 @@
     },
     "products": {
       "achat": {
-        "card": "Messages with people you chose, no phone number handed over.",
+        "card": "Worth knowing: an invite link or a QR code works as well as a username when someone needs to find you.",
         "title": "AchatAI, for talking without giving out a number",
         "intro": "AchatAI is a messaging app on the web and Android for people you chose. Someone can reach you by username, invite link or QR code.",
         "sections": [
@@ -79,7 +79,7 @@
         ]
       },
       "callvault": {
-        "card": "Call recordings that stay on the phone until you say otherwise.",
+        "card": "Worth knowing: it records through whichever call audio source the phone makes available, so what it can capture depends on the handset.",
         "title": "CallVault and where your recordings live",
         "intro": "CallVault records calls on Android through the audio source the phone makes available. The recordings stay on that phone unless you turn on private cloud backup.",
         "sections": [
@@ -107,7 +107,7 @@
         ]
       },
       "capacitor-auth-manager": {
-        "card": "Google sign-in for Capacitor apps, with no Firebase dependency.",
+        "card": "Worth knowing: Google is the only provider switched on in version 4.x.",
         "title": "Capacitor Auth Manager without the Firebase dependency",
         "intro": "Capacitor Auth Manager is an npm package with one Google sign-in call for web, Android and iOS. It does not pull in Firebase.",
         "sections": [
@@ -135,7 +135,7 @@
         ]
       },
       "clearhire": {
-        "card": "Check a resume against ATS rules before you send it.",
+        "card": "Worth knowing: it also keeps a private tracker for the jobs you have applied to.",
         "title": "ClearHire before the application goes out",
         "intro": "ClearHire is a resume builder with structured profiles and more than 50 career tools. One of them checks a resume against applicant tracking systems.",
         "sections": [
@@ -163,7 +163,7 @@
         ]
       },
       "eatthis": {
-        "card": "See what one serving gives before you pick it.",
+        "card": "Worth knowing: some questions get flagged for a doctor instead of answered with a food, and it can point out a cheap pick.",
         "title": "Eat This and the numbers behind one serving",
         "intro": "Eat This lets you look for food by nutrient, by how you feel or by time of day. It shows how much of a nutrient one serving gives.",
         "sections": [
@@ -191,7 +191,7 @@
         ]
       },
       "empora": {
-        "card": "WooCommerce modules you switch on one by one.",
+        "card": "Worth knowing: modules stay off until the merchant chooses to switch them on.",
         "title": "Empora with only the modules a store uses",
         "intro": "Empora puts WooCommerce store modules in one WordPress plugin. A merchant decides which modules are switched on.",
         "sections": [
@@ -219,7 +219,7 @@
         ]
       },
       "habitforge": {
-        "card": "A habit record that shows the exact day it stopped.",
+        "card": "Worth knowing: one account carries your rope between the web and Android.",
         "title": "HabitForge and the gap you can see",
         "intro": "HabitForge draws consistency as a rope. It thickens with each check-in and frays where you stopped.",
         "sections": [
@@ -248,7 +248,7 @@
         ]
       },
       "labflow": {
-        "card": "Lab results that move from draft to released, step by step.",
+        "card": "Worth knowing: billing and inventory live in the same system as the lab's patients and samples.",
         "title": "LabFlow and the path a result takes",
         "intro": "LabFlow runs a diagnostic lab from patient and order to sample and result. A result passes a validation workflow before it is released.",
         "sections": [
@@ -277,7 +277,7 @@
         ]
       },
       "lifewell": {
-        "card": "Vitals, water, meds and sleep logged in one record.",
+        "card": "Worth knowing: the health, mind and life-stage sections are optional; the pages for your people work without them.",
         "title": "LifeWell, one record for several health logs",
         "intro": "LifeWell keeps vitals, water, medication, sleep and nutrition in one app. It runs on the web and Android and syncs between them.",
         "sections": [
@@ -305,7 +305,7 @@
         ]
       },
       "macleanup": {
-        "card": "The same section catalogue, on a Mac.",
+        "card": "Worth knowing: its 28 sections don't all behave alike, so read which ones use the Trash before you count on getting a file back.",
         "title": "macleanup for the Mac on the next desk",
         "intro": "macleanup is the macOS counterpart of linux-cleanup. It uses the same section catalogue and runs a real dry run before anything is removed.",
         "sections": [
@@ -333,7 +333,7 @@
         ]
       },
       "native-update": {
-        "card": "Ship a web-layer fix to Capacitor apps without the store wait.",
+        "card": "Worth knowing: beyond Capacitor, a Flutter SDK updates images and config on Android, and a React Native SDK updates the JavaScript bundle.",
         "title": "Native Update for the fix that cannot wait for review",
         "intro": "Native Update delivers live over-the-air bundle updates to Capacitor apps. It also shows in-app prompts for store updates and reviews.",
         "sections": [
@@ -362,7 +362,7 @@
         ]
       },
       "netcage": {
-        "card": "Take one Android app offline on the days you choose.",
+        "card": "Worth knowing: profiles group several apps under one set of days and times.",
         "title": "NetCage for one app, not the whole phone",
         "intro": "NetCage can refuse Wi-Fi and mobile data for a selected Android app while the rest of the phone stays online.",
         "sections": [
@@ -390,7 +390,7 @@
         ]
       },
       "pregnancypal": {
-        "card": "A pregnancy record that exports as a PDF for your doctor.",
+        "card": "Worth knowing: the doctor-visit report and the PDF record come with the Plus and Family plans.",
         "title": "PregnancyPal and the export you take to an appointment",
         "intro": "PregnancyPal tracks a pregnancy week by week, with nutrition and exercise. Vitals, symptoms, mood and appointments go into the same record.",
         "sections": [
@@ -418,7 +418,7 @@
         ]
       },
       "rentparty": {
-        "card": "A property-trading game night on one passed-around phone.",
+        "card": "Worth knowing: nobody has to play banker, because the game runs the bank itself.",
         "title": "RentParty when the game has to stop for dinner",
         "intro": "RentParty is a property-trading game that can be paused. Players can pass one phone around, play against CPU characters or open an online room.",
         "sections": [
@@ -446,7 +446,7 @@
         ]
       },
       "smsapp": {
-        "card": "Scheduled SMS batches sent from your own Android SIM.",
+        "card": "Worth knowing: it is built for ordinary Pakistani mobile numbers, and the phone spaces the messages out rather than firing them at once.",
         "title": "SMS App for messages from your own number",
         "intro": "SMS App sends SMS at scale from your own Android device. Messages go one at a time, in batches or on a schedule.",
         "sections": [
@@ -475,7 +475,7 @@
         ]
       },
       "strata-storage": {
-        "card": "Keychain and Keystore behind one storage interface.",
+        "card": "Worth knowing: secure values go to the iOS Keychain and Android's encrypted preferences.",
         "title": "Strata Storage for the secret that should not sit in localStorage",
         "intro": "Strata Storage is one storage API over localStorage, IndexedDB, cookies and native storage. On iOS and Android it reaches Keychain and Keystore.",
         "sections": [
@@ -504,7 +504,7 @@
         ]
       },
       "tilawah": {
-        "card": "Live Quran recitation sessions booked in your own timezone.",
+        "card": "Worth knowing: the self-paced lessons keep track of your progress between sittings.",
         "title": "Tilawah and a teacher at a time that suits you",
         "intro": "Tilawah offers recorded Tajweed and Tafseer lessons and live one-on-one recitation sessions. Sessions are booked in the learner's timezone.",
         "sections": [
@@ -532,7 +532,7 @@
         ]
       },
       "trizlink": {
-        "card": "Branded short links with the clicks counted.",
+        "card": "Worth knowing: social posts can be drafted there, but publishing them isn't switched on.",
         "title": "Trizlink and what happens after a link is shared",
         "intro": "Trizlink makes branded short links with custom slugs and counts the clicks. It also builds link-in-bio pages on custom domains.",
         "sections": [
@@ -561,7 +561,7 @@
         ]
       },
       "video-controls-plus": {
-        "card": "Frame-step and A–B loop for studying any HTML5 video.",
+        "card": "Worth knowing: audio can be boosted to 400%, and it has filters and colour correction too.",
         "title": "Video Controls Plus for watching one part again",
         "intro": "Video Controls Plus is a browser extension that controls any HTML5 video. It loops an A–B section, steps frame by frame and sets speed from 0.1× to 16×.",
         "sections": [
@@ -590,7 +590,7 @@
         ]
       },
       "waylock": {
-        "card": "Keep the chosen route on screen after a wrong turn.",
+        "card": "Worth knowing: there is no public install yet; it is in internal testing on Android.",
         "title": "Waylock and the route you already decided on",
         "intro": "Waylock is an Android planning layer over Google Maps for drivers and couriers. A driver holds chosen stops in place and orders the rest around them.",
         "sections": [
@@ -618,7 +618,7 @@
         ]
       },
       "windowsweep": {
-        "card": "Windows cleanup with personal files chosen row by row.",
+        "card": "Worth knowing: it names every path before it touches one, so read the list before you confirm.",
         "title": "windowsweep for the Windows machine beside your Linux one",
         "intro": "windowsweep is a Windows cleanup tool that runs a dry run first. Personal files are chosen row by row, never swept as a group.",
         "sections": [
@@ -647,7 +647,7 @@
         ]
       },
       "ztools": {
-        "card": "Developer utilities that run in the browser and upload nothing.",
+        "card": "Worth knowing: check the label on a tool before pasting anything private, since some of them send the text to a server.",
         "title": "ZTools when the input should not leave your machine",
         "intro": "ZTools is a toolbox of developer and creator utilities. Each one runs in the browser, so your input is not uploaded.",
         "sections": [

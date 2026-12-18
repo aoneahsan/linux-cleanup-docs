@@ -50,7 +50,7 @@
     },
     "products": {
       "achat": {
-        "card": "与您选择的人聊天，无需交出手机号。",
+        "card": "值得了解：别人要找到你时，邀请链接或二维码和用户名一样管用。",
         "title": "AchatAI：不用留号码也能聊",
         "intro": "AchatAI 是一款面向您所选之人的消息应用，支持网页和 Android。别人可以通过用户名、邀请链接或二维码找到您。",
         "sections": [
@@ -78,7 +78,7 @@
         ]
       },
       "callvault": {
-        "card": "通话录音留在手机上，除非您另作选择。",
+        "card": "值得了解：它通过手机提供的通话音频源录音，所以能录到什么取决于机型。",
         "title": "CallVault 与录音存放的位置",
         "intro": "CallVault 通过手机提供的音频源，在 Android 上录制通话。除非您开启私有云备份，录音只保存在这部手机上。",
         "sections": [
@@ -106,7 +106,7 @@
         ]
       },
       "capacitor-auth-manager": {
-        "card": "Capacitor 应用的 Google 登录，不依赖 Firebase。",
+        "card": "值得了解：4.x 版本中只启用了 Google 这一个登录方式。",
         "title": "Capacitor Auth Manager：不依赖 Firebase",
         "intro": "Capacitor Auth Manager 是一个 npm 软件包，用一次 Google 登录调用覆盖网页、Android 和 iOS，并且不引入 Firebase。",
         "sections": [
@@ -134,7 +134,7 @@
         ]
       },
       "clearhire": {
-        "card": "投递之前，先按 ATS 规则检查简历。",
+        "card": "值得了解：它还有一个私密的求职申请记录，记下你投过的职位。",
         "title": "ClearHire：在申请发出之前",
         "intro": "ClearHire 是一款简历生成工具，用结构化资料保存信息，并提供 50 多种求职工具，其中一种会按申请人跟踪系统（ATS）检查简历。",
         "sections": [
@@ -162,7 +162,7 @@
         ]
       },
       "eatthis": {
-        "card": "选择之前，先看一份能提供多少。",
+        "card": "值得了解：有些问题会被标记为该问医生，而不是用某种食物来回答；它也能指出便宜的选择。",
         "title": "Eat This：一份背后的数字",
         "intro": "Eat This 让您按营养素、身体感受或一天中的时间查找食物，并显示一份食物能提供多少某种营养素。",
         "sections": [
@@ -190,7 +190,7 @@
         ]
       },
       "empora": {
-        "card": "WooCommerce 模块，逐个开启。",
+        "card": "值得了解：模块默认关闭，直到店主决定打开。",
         "title": "Empora：只开启店铺需要的模块",
         "intro": "Empora 把多个 WooCommerce 店铺模块放进一个 WordPress 插件里，由商家决定开启哪些模块。",
         "sections": [
@@ -218,7 +218,7 @@
         ]
       },
       "habitforge": {
-        "card": "一份能清楚显示从哪天中断的习惯记录。",
+        "card": "值得了解：同一个账户让你的绳子在网页和 Android 之间同步。",
         "title": "HabitForge：看得见的空档",
         "intro": "HabitForge 把坚持画成一根绳子。每次打卡它就变粗，在您停下的地方开始磨损。",
         "sections": [
@@ -247,7 +247,7 @@
         ]
       },
       "labflow": {
-        "card": "化验结果从草稿到发布，一步一步走。",
+        "card": "值得了解：账单和库存与实验室的患者、样本在同一个系统里。",
         "title": "LabFlow：一份结果走过的路",
         "intro": "LabFlow 把一间诊断实验室从患者和医嘱，到样本和结果，完整地管起来。结果在发布前要经过验证流程。",
         "sections": [
@@ -276,7 +276,7 @@
         ]
       },
       "lifewell": {
-        "card": "生命体征、饮水、用药和睡眠，记在同一份记录里。",
+        "card": "值得了解：健康、心理和人生阶段部分是可选的；没有它们，每个人的页面照样能用。",
         "title": "LifeWell：多种健康记录合而为一",
         "intro": "LifeWell 把生命体征、饮水、用药、睡眠和营养放在一个应用里。它支持网页和 Android，并在两者之间同步。",
         "sections": [
@@ -304,7 +304,7 @@
         ]
       },
       "macleanup": {
-        "card": "同样的分区目录，用在 Mac 上。",
+        "card": "值得了解：它的 28 个部分行为并不一样，指望找回文件之前，先看清哪些会移到废纸篓。",
         "title": "macleanup：给旁边那台 Mac",
         "intro": "macleanup 是 linux-cleanup 的 macOS 版本。它使用同样的分区目录，在删除任何东西之前都会先做一次真正的试运行。",
         "sections": [
@@ -332,7 +332,7 @@
         ]
       },
       "native-update": {
-        "card": "把网页层修复推给 Capacitor 应用，无需等待商店审核。",
+        "card": "值得了解：除了 Capacitor，Flutter SDK 能在 Android 上更新图片和配置，React Native SDK 能更新 JavaScript 包。",
         "title": "Native Update：等不及审核的修复",
         "intro": "Native Update 为 Capacitor 应用提供实时的空中（OTA）包更新，还能在应用内提示用户安装商店更新或留下评价。",
         "sections": [
@@ -361,7 +361,7 @@
         ]
       },
       "netcage": {
-        "card": "在您选定的日子里，让一个 Android 应用断网。",
+        "card": "值得了解：配置文件可以把多个应用归到同一套日期和时间规则下。",
         "title": "NetCage：只管一个应用，不管整部手机",
         "intro": "NetCage 可以拒绝某个选定 Android 应用的 Wi-Fi 和移动网络连接，手机的其他部分照常在线。",
         "sections": [
@@ -389,7 +389,7 @@
         ]
       },
       "pregnancypal": {
-        "card": "一份可以导出 PDF、交给医生的孕期记录。",
+        "card": "值得了解：就诊报告和 PDF 记录包含在 Plus 和 Family 方案里。",
         "title": "PregnancyPal：带去产检的那份导出",
         "intro": "PregnancyPal 按周记录孕期，包括营养和运动。生命体征、症状、情绪和预约也都记在同一份记录里。",
         "sections": [
@@ -417,7 +417,7 @@
         ]
       },
       "rentparty": {
-        "card": "一部手机轮流传，一晚上的地产交易游戏。",
+        "card": "值得了解：没人需要当银行，游戏自己管银行。",
         "title": "RentParty：晚饭时可以暂停的游戏",
         "intro": "RentParty 是一款可以暂停的地产交易游戏。玩家可以轮流传一部手机、和电脑角色对战，或者开一个在线房间。",
         "sections": [
@@ -445,7 +445,7 @@
         ]
       },
       "smsapp": {
-        "card": "从您自己的 Android SIM 卡定时批量发送短信。",
+        "card": "值得了解：它面向巴基斯坦的普通手机号码，手机会把短信隔开发送，而不是一次全发出去。",
         "title": "SMS App：用您自己的号码发消息",
         "intro": "SMS App 用您自己的 Android 设备大规模发送短信。可以单条发送、批量发送或定时发送。",
         "sections": [
@@ -474,7 +474,7 @@
         ]
       },
       "strata-storage": {
-        "card": "Keychain 和 Keystore，统一在一个存储接口之后。",
+        "card": "值得了解：需要保密的值会存进 iOS 钥匙串和 Android 的加密偏好设置。",
         "title": "Strata Storage：不该放进 localStorage 的机密",
         "intro": "Strata Storage 是一个覆盖 localStorage、IndexedDB、Cookie 和原生存储的统一存储 API。在 iOS 和 Android 上，它能使用 Keychain 和 Keystore。",
         "sections": [
@@ -503,7 +503,7 @@
         ]
       },
       "tilawah": {
-        "card": "按您所在时区预约的《古兰经》诵读直播课。",
+        "card": "值得了解：自学课程会记住你上次学到哪里。",
         "title": "Tilawah：在合适的时间遇到老师",
         "intro": "Tilawah 提供录制好的诵读规则（Tajweed）和经注（Tafseer）课程，以及一对一的诵读直播课。直播课按学习者所在时区预约。",
         "sections": [
@@ -531,7 +531,7 @@
         ]
       },
       "trizlink": {
-        "card": "带品牌的短链接，点击都有统计。",
+        "card": "值得了解：可以在那里起草社交媒体帖子，但发布功能还没有开启。",
         "title": "Trizlink：链接分享出去之后",
         "intro": "Trizlink 用自定义后缀生成带品牌的短链接并统计点击，还能在自定义域名上搭建个人简介链接页。",
         "sections": [
@@ -560,7 +560,7 @@
         ]
       },
       "video-controls-plus": {
-        "card": "逐帧步进和 A–B 循环，用来研究任何 HTML5 视频。",
+        "card": "值得了解：音量最高可增强到 400%，还有滤镜和色彩校正。",
         "title": "Video Controls Plus：把一段再看一遍",
         "intro": "Video Controls Plus 是一款控制任意 HTML5 视频的浏览器扩展。它可以循环 A–B 片段、逐帧步进，速度可设为 0.1× 到 16×。",
         "sections": [
@@ -589,7 +589,7 @@
         ]
       },
       "waylock": {
-        "card": "走错一个路口后，选好的路线仍留在屏幕上。",
+        "card": "值得了解：目前还没有公开安装，正在 Android 上进行内部测试。",
         "title": "Waylock：已经定好的路线",
         "intro": "Waylock 是给司机和快递员用的 Android 规划层，建立在 Google Maps 之上。司机可以固定选中的站点，其余站点围绕它们排序。",
         "sections": [
@@ -617,7 +617,7 @@
         ]
       },
       "windowsweep": {
-        "card": "Windows 清理，个人文件逐行选择。",
+        "card": "值得了解：它在动任何路径之前都会先列出来，确认之前请读一遍清单。",
         "title": "windowsweep：给您 Linux 旁边那台 Windows",
         "intro": "windowsweep 是一款先做试运行的 Windows 清理工具。个人文件逐行选择，从不整组清扫。",
         "sections": [
@@ -646,7 +646,7 @@
         ]
       },
       "ztools": {
-        "card": "在浏览器里运行、什么都不上传的开发者工具。",
+        "card": "值得了解：有些工具会把文本发送到服务器，粘贴私密内容前先看清工具上的标注。",
         "title": "ZTools：输入不该离开您的电脑时",
         "intro": "ZTools 是一个面向开发者和创作者的工具箱。每个工具都在浏览器里运行，所以您的输入不会被上传。",
         "sections": [

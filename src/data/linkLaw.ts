@@ -4,6 +4,8 @@
  * step, so a new page can never ship a followed third-party link.
  */
 
+import roster from './ecosystem.json';
+
 /** Hosts and path prefixes we own (ecosystem/owner-profile.json `ownedHosts`). */
 const OWNED: readonly RegExp[] = [
   /^(?:[a-z0-9-]+\.)*aoneahsan\.com$/,
@@ -17,6 +19,8 @@ const OWNED_PREFIXES: readonly string[] = [
   'www.npmjs.com/~aoneahsan',
   'www.npmjs.com/package/linux-cleanup',
   'play.google.com/store/apps/details?id=com.aoneahsan.',
+  // Our other products' own addresses (their npm packages and repositories), from the vendored roster.
+  ...roster.products.flatMap((p) => [p.liveUrl, p.docsUrl]).filter((u): u is string => typeof u === 'string' && u !== '').map((u) => u.replace(/^https?:\/\//, '')),
 ];
 
 /** True when `href` points at a site we own. Relative and non-http links are internal. */

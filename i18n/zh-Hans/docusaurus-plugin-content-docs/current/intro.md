@@ -4,13 +4,19 @@ description: 一个 Bash 命令行工具，在路径白名单、闲置阈值和�
 slug: /
 sidebar_label: 简介
 sidebar_position: 1
+last_update:
+  date: 2026-12-18
 ---
 
 # linux-cleanup
 
-**linux-cleanup 在删除 Linux 上可再生成的缓存之前，先把路径给您看。** 它涵盖包管理器、浏览器和构建工具的缓存，系统维护和个人文件候选项各有独立的模式。在选择实际清理之前，先做一次只读扫描或试运行。
+**这是 linux-cleanup 的使用手册。linux-cleanup 是一个用 Bash 写的命令行工具，用来删除 Linux 上可重新生成的缓存、日志和残留文件；桌面应用则在窗口中运行它的 all-safe 清理。** 这个工具会永久删除文件，所以这些页面是为真正运行之前的那一刻写的：当你想知道某个模式会检查哪些路径、哪些东西它拒绝碰、以及运行后报告会记录什么。
 
-获取 linux-cleanup：[npm](https://www.npmjs.com/package/linux-cleanup) · [网站](https://linux-cleanup.aoneahsan.com) · [所有渠道](/apps)
+这份文档写给在自己的电脑或服务器上运行它的人：Gradle、pnpm 或 Playwright 缓存越积越多的开发者，用 cron 安排每周 all-safe 运行的管理员，以及下载了桌面应用、想了解它遵循哪些规则的人。每一页描述的都是已发布的 CLI 和桌面应用，从不描述未发布的代码。
+
+在这里你可以查到每个模式和参数，阅读完整的受保护路径清单，按指南设置别名、cron 任务或卸载，查看每个版本改了什么，以及在运行出问题时该怎么办。“从这里开始”下的五页都很短，应当最先读。
+
+获取 linux-cleanup：[npm 上](https://www.npmjs.com/package/linux-cleanup) · [官网](https://linux-cleanup.aoneahsan.com/zh-Hans/) · [方案与价格](https://linux-cleanup.aoneahsan.com/zh-Hans/pricing) · [下载桌面应用](https://linux-cleanup.aoneahsan.com/zh-Hans/download) · [所有获取渠道](/apps)
 
 这是一个**会删除数据的工具**。每次删除都是永久的，无法撤销。它的安全来自一开始就拒绝触碰不该碰的东西，而不是事后能把东西放回去。
 
@@ -28,18 +34,32 @@ sidebar_position: 1
 | **网络访问** | 联网时启动会请求一次公开的版本记录；安装或更新时还会用到 npm 或 GitHub |
 | **作者** | [Ahsan Mahmood](https://aoneahsan.com) · [aoneahsan@gmail.com](mailto:aoneahsan@gmail.com) |
 
-## 请按顺序阅读 {#read-this-in-order}
+## 从这里开始 {#start-here}
 
-这份文档是为一个会擦除数据的工具刻意排好顺序的。前三页能让您避开麻烦。
+这份文档是为一个会删除数据的工具有意按顺序编排的。第一次真正运行之前，请按顺序读完这五页。
 
 | 步骤 | 页面 | 原因 |
 |---|---|---|
 | 1 | [会删除什么](./safety/what-it-deletes.md) | 按类别列出的完整目标清单 |
 | 2 | [删除前先预览](./safety/preview-first.md) | 先只读扫描，再对所选模式做试运行 |
 | 3 | [安全防护](./safety/guards.md) | 路径被删除前必须通过的四道关卡 |
-| 4 | [删除是永久的](./safety/irreversibility.md) | “无法撤销”在实际中意味着什么 |
-| 5 | [安装](./getting-started/installation.md) | `npx`、全局 `npm` 或 `git clone` |
-| 6 | [快速开始](./getting-started/quick-start.md) | 您的第一次实际清理 |
+| 4 | [安装](./getting-started/installation.md) | `npx`、全局 `npm` 或 `git clone` |
+| 5 | [快速开始](./getting-started/quick-start.md) | 您的第一次实际清理 |
+
+## 常用指南 {#popular-guides}
+
+- [腾出最多空间](./guides/reclaim-the-most-space.md)：先查看磁盘占用，再在选择路径之前预览每个模式。
+- [别名与每周 cron](./guides/alias-and-cron.md)：安装程序会写入什么，以及如何再把它去掉。
+- [all-safe 模式](./modes/all-safe.md)：一次处理所有可重新生成的缓存，专为无人值守运行设计。
+- [闲置的 node_modules](./modes/node-modules-finder.md)：N 天没动过的项目，在你确认后逐个删除。
+- [系统清理](./modes/system-cleanup.md)：apt、journal、Snap 修订版和 `/tmp` 中的旧文件，需要 sudo，适用于 Debian 和 Ubuntu。
+- [受保护路径](./reference/protected-paths.md)：它拒绝删除的全部位置清单。
+- [CLI 参数](./reference/cli-flags.md)：所有模式、选项、别名和默认值，集中在一页。
+- [删除不可撤销](./safety/irreversibility.md)：真正运行结束后，“没有撤销”意味着什么。
+- [桌面应用](./desktop/overview.md)：应用如何运行 CLI，以及哪些数据会离开你的电脑。
+- [恢复](./recovery.md)：误删之后应采取的步骤。
+- [卸载](./guides/uninstall.md)：移除软件包、别名、cron 条目和日志。
+- [更新日志](./changelog.md)：CLI 每个版本改了什么。
 
 ## 它擅长什么 {#what-it-is-good-at}
 
@@ -75,9 +95,24 @@ npx linux-cleanup
 
 第 3 步是默认模式。它会依次走过十个类别，每个类别前都会询问，显示已回收字节的累计数，并在最后写一份报告。见[引导流程](./modes/walkthrough.md)。
 
-## 接下来去哪里 {#where-to-go-next}
+## 关于这份文档的问题 {#faq}
 
-- 想尽快拿回空间？→ [回收最多的空间](./guides/reclaim-the-most-space.md)
-- 出了问题？→ 先看[恢复](./recovery.md)，再看[故障排查](./troubleshooting.md)
-- 想看所有参数？→ [命令行参数](./reference/cli-flags.md)
-- 想知道改了什么？→ [更新日志](./changelog.md)
+### 第一次运行前需要读完所有页面吗？ {#read-every-page}
+
+不需要。“从这里开始”下的五页已经涵盖它删除什么、如何预览、保护机制、安装和第一次运行。其余页面是参考资料，用到某个模式或参数时再查。
+
+### 这些页面描述的是哪个版本？ {#which-version}
+
+npm 上已发布的 CLI 和官网上已发布的桌面应用。当某个版本改变了页面所描述的行为时，页面才会更新；更新日志列出了所有版本。
+
+### linux-cleanup 需要 root 吗？ {#need-root}
+
+不需要。它以普通用户身份运行。只有 `--system` 模式会请求 sudo，而且该模式面向 Debian 和 Ubuntu。
+
+### 桌面应用的方案和下载在哪里？ {#plans-and-download}
+
+在官网上：[下载页面](https://linux-cleanup.aoneahsan.com/zh-Hans/download)提供 AppImage 和 .deb，[价格页面](https://linux-cleanup.aoneahsan.com/zh-Hans/pricing)列出 Free、Pro 和 Team 方案。[账户与方案](./desktop/accounts-and-plans.md)说明登录后有什么变化。
+
+### 出了问题，该看哪里？ {#something-went-wrong}
+
+遇到拒绝、缺少依赖或 cron 失败，先看[故障排查](./troubleshooting.md)。如果误删了需要的文件，在向那块磁盘写入任何东西之前，先读[恢复](./recovery.md)。

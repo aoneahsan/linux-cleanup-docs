@@ -1,6 +1,6 @@
 {
   "$schema": "owner-profile",
-  "lastUpdated": "2026-11-25",
+  "lastUpdated": "2026-11-27",
   "source": "owner's words 2026-11-25 + the master links JSON (ahsan-notebook static/assets/personal/projects-info-as-portfolio-item/PROJECT-LINKS-IDENTIFIERS-CONTACT.json)",
   "person": {
     "name": "Ahsan Mahmood",
@@ -17,7 +17,10 @@
       "https://aoneahsan.com",
       "https://zaions.com",
       "https://github.com/aoneahsan",
-      "https://www.linkedin.com/in/aoneahsan"
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://www.npmjs.com/~aoneahsan",
+      "https://www.upwork.com/freelancers/aoneahsan",
+      "https://orcid.org/0009-0006-2311-8687"
     ],
     "jobTitle": "Founder and developer, Zaions"
   },
@@ -28,6 +31,7 @@
       "Zaions projects"
     ],
     "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png",
     "founder": "Ahsan Mahmood",
     "sameAs": [
       "https://zaions.com",

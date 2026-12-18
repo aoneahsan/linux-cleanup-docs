@@ -52,7 +52,7 @@
     },
     "products": {
       "achat": {
-        "card": "Mensajes con las personas que eligió, sin dar su número.",
+        "card": "Conviene saber: un enlace de invitación o un código QR sirven igual que un nombre de usuario cuando alguien necesita encontrarte.",
         "title": "AchatAI, para hablar sin dar su número",
         "intro": "AchatAI es una aplicación de mensajería en la web y en Android para las personas que usted elige. Pueden encontrarle por nombre de usuario, enlace de invitación o código QR.",
         "sections": [
@@ -80,7 +80,7 @@
         ]
       },
       "callvault": {
-        "card": "Grabaciones de llamadas que se quedan en el teléfono hasta que usted decida.",
+        "card": "Conviene saber: graba a través de la fuente de audio de llamadas que ofrezca el teléfono, así que lo que puede captar depende del modelo.",
         "title": "CallVault y dónde quedan sus grabaciones",
         "intro": "CallVault graba llamadas en Android mediante la fuente de audio que el teléfono pone a disposición. Las grabaciones se quedan en ese teléfono salvo que active la copia de seguridad privada en la nube.",
         "sections": [
@@ -108,7 +108,7 @@
         ]
       },
       "capacitor-auth-manager": {
-        "card": "Inicio de sesión con Google para apps de Capacitor, sin depender de Firebase.",
+        "card": "Conviene saber: Google es el único proveedor activado en la versión 4.x.",
         "title": "Capacitor Auth Manager sin la dependencia de Firebase",
         "intro": "Capacitor Auth Manager es un paquete de npm con una sola llamada de inicio de sesión con Google para web, Android e iOS. No incorpora Firebase.",
         "sections": [
@@ -136,7 +136,7 @@
         ]
       },
       "clearhire": {
-        "card": "Revise su currículum según las reglas ATS antes de enviarlo.",
+        "card": "Conviene saber: también lleva un registro privado de las ofertas a las que te has postulado.",
         "title": "ClearHire antes de enviar la postulación",
         "intro": "ClearHire es un creador de currículums con perfiles estructurados y más de 50 herramientas profesionales. Una de ellas revisa el currículum frente a los sistemas de seguimiento de candidatos (ATS).",
         "sections": [
@@ -164,7 +164,7 @@
         ]
       },
       "eatthis": {
-        "card": "Vea cuánto aporta una porción antes de elegirla.",
+        "card": "Conviene saber: algunas preguntas se marcan para un médico en lugar de responderse con un alimento, y puede señalar una opción barata.",
         "title": "Eat This y los números detrás de una porción",
         "intro": "Eat This le permite buscar alimentos por nutriente, por cómo se siente o por la hora del día. Muestra cuánto de un nutriente aporta una porción.",
         "sections": [
@@ -192,7 +192,7 @@
         ]
       },
       "empora": {
-        "card": "Módulos de WooCommerce que se activan uno por uno.",
+        "card": "Conviene saber: los módulos quedan apagados hasta que el comerciante decide activarlos.",
         "title": "Empora, con solo los módulos que usa la tienda",
         "intro": "Empora reúne módulos de tienda WooCommerce en un solo plugin de WordPress. El comerciante decide qué módulos se activan.",
         "sections": [
@@ -220,7 +220,7 @@
         ]
       },
       "habitforge": {
-        "card": "Un registro de hábitos que muestra el día exacto en que se cortó.",
+        "card": "Conviene saber: una sola cuenta lleva tu cuerda entre la web y Android.",
         "title": "HabitForge y el hueco que se ve",
         "intro": "HabitForge dibuja la constancia como una cuerda. Se engrosa con cada registro y se deshilacha donde usted se detuvo.",
         "sections": [
@@ -249,7 +249,7 @@
         ]
       },
       "labflow": {
-        "card": "Resultados de laboratorio que pasan de borrador a publicado, paso a paso.",
+        "card": "Conviene saber: la facturación y el inventario están en el mismo sistema que los pacientes y las muestras del laboratorio.",
         "title": "LabFlow y el camino de un resultado",
         "intro": "LabFlow gestiona un laboratorio de diagnóstico de principio a fin, del paciente y la orden a la muestra y el resultado. Cada resultado pasa por un flujo de validación antes de publicarse.",
         "sections": [
@@ -278,7 +278,7 @@
         ]
       },
       "lifewell": {
-        "card": "Signos vitales, agua, medicamentos y sueño en un solo registro.",
+        "card": "Conviene saber: las secciones de salud, mente y etapas de la vida son opcionales; las páginas de tus personas funcionan sin ellas.",
         "title": "LifeWell, un registro para varios controles de salud",
         "intro": "LifeWell reúne signos vitales, agua, medicamentos, sueño y nutrición en una sola app. Funciona en la web y en Android, y se sincroniza entre ambos.",
         "sections": [
@@ -306,7 +306,7 @@
         ]
       },
       "macleanup": {
-        "card": "El mismo catálogo de secciones, en un Mac.",
+        "card": "Conviene saber: sus 28 secciones no se comportan igual, así que mira cuáles usan la Papelera antes de contar con recuperar un archivo.",
         "title": "macleanup para el Mac de al lado",
         "intro": "macleanup es la contraparte para macOS de linux-cleanup. Usa el mismo catálogo de secciones y hace una simulación real antes de eliminar nada.",
         "sections": [
@@ -334,7 +334,7 @@
         ]
       },
       "native-update": {
-        "card": "Una corrección de la capa web para apps de Capacitor, sin esperar a la tienda.",
+        "card": "Conviene saber: además de Capacitor, un SDK de Flutter actualiza imágenes y configuración en Android, y un SDK de React Native actualiza el paquete JavaScript.",
         "title": "Native Update para la corrección que no puede esperar la revisión",
         "intro": "Native Update entrega actualizaciones de paquetes en vivo, por aire (OTA), a apps de Capacitor. También muestra avisos dentro de la app para instalar actualizaciones de la tienda y dejar reseñas.",
         "sections": [
@@ -363,7 +363,7 @@
         ]
       },
       "netcage": {
-        "card": "Deje sin internet una app de Android en los días que elija.",
+        "card": "Conviene saber: los perfiles agrupan varias apps bajo un mismo horario de días y horas.",
         "title": "NetCage para una app, no para todo el teléfono",
         "intro": "NetCage puede bloquear el Wi-Fi y los datos móviles de una app de Android elegida mientras el resto del teléfono sigue conectado.",
         "sections": [
@@ -391,7 +391,7 @@
         ]
       },
       "pregnancypal": {
-        "card": "Un registro del embarazo que se exporta en PDF para su médico.",
+        "card": "Conviene saber: el informe para la visita médica y el registro en PDF vienen con los planes Plus y Family.",
         "title": "PregnancyPal y la exportación que lleva a la consulta",
         "intro": "PregnancyPal sigue el embarazo semana a semana, con nutrición y ejercicio. Los signos vitales, síntomas, el ánimo y las citas van al mismo registro.",
         "sections": [
@@ -419,7 +419,7 @@
         ]
       },
       "rentparty": {
-        "card": "Una noche de juego inmobiliario en un solo teléfono que pasa de mano en mano.",
+        "card": "Conviene saber: nadie tiene que hacer de banca, porque el juego lleva la banca él solo.",
         "title": "RentParty cuando hay que parar para cenar",
         "intro": "RentParty es un juego de compraventa de propiedades que se puede pausar. Se puede pasar un teléfono, jugar contra personajes de la CPU o abrir una sala en línea.",
         "sections": [
@@ -447,7 +447,7 @@
         ]
       },
       "smsapp": {
-        "card": "Lotes de SMS programados que salen de la SIM de su propio Android.",
+        "card": "Conviene saber: está hecho para números móviles normales de Pakistán, y el teléfono espacia los mensajes en vez de enviarlos todos a la vez.",
         "title": "SMS App para mensajes desde su propio número",
         "intro": "SMS App envía SMS a gran escala desde su propio dispositivo Android. Los mensajes salen uno a uno, en lotes o programados.",
         "sections": [
@@ -476,7 +476,7 @@
         ]
       },
       "strata-storage": {
-        "card": "Keychain y Keystore detrás de una sola interfaz de almacenamiento.",
+        "card": "Conviene saber: los valores seguros van al Llavero de iOS y a las preferencias cifradas de Android.",
         "title": "Strata Storage para el secreto que no debería estar en localStorage",
         "intro": "Strata Storage es una sola API de almacenamiento sobre localStorage, IndexedDB, cookies y el almacenamiento nativo. En iOS y Android llega a Keychain y Keystore.",
         "sections": [
@@ -505,7 +505,7 @@
         ]
       },
       "tilawah": {
-        "card": "Sesiones de recitación del Corán en vivo, reservadas en su zona horaria.",
+        "card": "Conviene saber: las lecciones a tu ritmo guardan tu progreso entre una sesión y otra.",
         "title": "Tilawah y un maestro a la hora que le conviene",
         "intro": "Tilawah ofrece lecciones grabadas de Tajweed y Tafseer y sesiones de recitación en vivo, uno a uno. Las sesiones se reservan en la zona horaria del estudiante.",
         "sections": [
@@ -533,7 +533,7 @@
         ]
       },
       "trizlink": {
-        "card": "Enlaces cortos con su marca y los clics contados.",
+        "card": "Conviene saber: puedes redactar publicaciones para redes allí, pero la publicación no está activada.",
         "title": "Trizlink y lo que pasa después de compartir un enlace",
         "intro": "Trizlink crea enlaces cortos con su marca y slugs personalizados, y cuenta los clics. También crea páginas de enlace en la biografía con dominios propios.",
         "sections": [
@@ -562,7 +562,7 @@
         ]
       },
       "video-controls-plus": {
-        "card": "Avance cuadro a cuadro y bucle A–B para estudiar cualquier video HTML5.",
+        "card": "Conviene saber: el audio se puede amplificar hasta el 400 %, y también tiene filtros y corrección de color.",
         "title": "Video Controls Plus para volver a ver una parte",
         "intro": "Video Controls Plus es una extensión de navegador que controla cualquier video HTML5. Repite un tramo A–B, avanza cuadro a cuadro y ajusta la velocidad de 0.1× a 16×.",
         "sections": [
@@ -591,7 +591,7 @@
         ]
       },
       "waylock": {
-        "card": "La ruta elegida sigue en pantalla después de un giro equivocado.",
+        "card": "Conviene saber: todavía no hay instalación pública; está en pruebas internas en Android.",
         "title": "Waylock y la ruta que usted ya decidió",
         "intro": "Waylock es una capa de planificación para Android sobre Google Maps, para conductores y repartidores. El conductor fija las paradas elegidas y ordena el resto a su alrededor.",
         "sections": [
@@ -619,7 +619,7 @@
         ]
       },
       "windowsweep": {
-        "card": "Limpieza de Windows eligiendo los archivos personales fila por fila.",
+        "card": "Conviene saber: nombra cada ruta antes de tocarla, así que lee la lista antes de confirmar.",
         "title": "windowsweep para el Windows junto a su Linux",
         "intro": "windowsweep es una herramienta de limpieza para Windows que hace primero una simulación. Los archivos personales se eligen fila por fila, nunca en bloque.",
         "sections": [
@@ -648,7 +648,7 @@
         ]
       },
       "ztools": {
-        "card": "Utilidades para desarrolladores que funcionan en el navegador y no suben nada.",
+        "card": "Conviene saber: mira la etiqueta de una herramienta antes de pegar algo privado, porque algunas envían el texto a un servidor.",
         "title": "ZTools cuando la entrada no debe salir de su equipo",
         "intro": "ZTools es una caja de herramientas para desarrolladores y creadores. Cada herramienta funciona en el navegador, así que lo que usted escribe no se sube.",
         "sections": [

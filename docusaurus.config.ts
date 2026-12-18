@@ -405,6 +405,8 @@ const config: Config = {
           title: 'Get linux-cleanup',
           items: [
             ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
+            // The desktop plans live on the website; every docs page links them (aoneahsan/projects-finalization-record#2, B).
+            { label: 'Pricing', href: 'https://linux-cleanup.aoneahsan.com/pricing' },
             { label: 'All places', to: '/apps' },
           ],
         },

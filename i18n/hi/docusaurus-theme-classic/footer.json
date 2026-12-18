@@ -114,5 +114,9 @@
   "link.item.label.Site map": {
     "message": "साइट मैप",
     "description": "The label of footer link with label=Site map linking to /sitemap"
+  },
+  "link.item.label.Pricing": {
+    "message": "प्लान और कीमतें",
+    "description": "The label of footer link with label=Pricing linking to https://linux-cleanup.aoneahsan.com/pricing"
   }
 }

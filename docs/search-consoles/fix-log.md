@@ -2,6 +2,28 @@
 
 Newest first. One section per issue. Never published (excluded in `docusaurus.config.ts`).
 
+## linux-cleanup-docs#1 (2026-12-18 boxes) + projects-finalization-record#2 (A, B) — docs home and cross-links · 2026-12-18
+
+Status: fixed in source and in the built output; live proof pending deploy.
+
+| Box | SA | Evidence (before) | Root fix (file) | Contract check | Live proof |
+|---|---|---|---|---|---|
+| (A) docs home distinct from the product home: intro, Start here, Popular guides | SA-P32 | 85-word lead, "Read this in order" table, no guide list | `docs/intro.md` + nine `i18n/*/docusaurus-plugin-content-docs/current/intro.md`: 192-word intro, `#start-here` (5 steps), `#popular-guides` (12, one line each) | `an intro, Start here (3-5 steps) and Popular guides (8-12), and in English 500+ visible words` | pending deploy |
+| (A) docs-home FAQ + FAQPage JSON-LD | AI-03 | no questions on the home page | `#faq` with five `###` questions in ten locales; `src/plugins/faqJsonLd.ts` `homeFaqFromHtml()` adds the FAQPage from the rendered headings | `4-6 visible questions, word for word in its FAQPage JSON-LD` | pending deploy |
+| (A) last-updated date | — | the date followed the file's git history | `last_update: { date: 2026-12-18 }` in all ten intro files (`showLastUpdateTime` renders `<time datetime>`) | `shows its last-updated date` | pending deploy |
+| (B) links to the product home, /pricing and download | — | no /pricing link anywhere on the docs | intro "Get linux-cleanup" line (website, pricing, download per locale); `docusaurus.config.ts` footer item "Pricing" + `i18n/*/docusaurus-theme-classic/footer.json` | `footer links to /ecosystem/ and pricing on every page`, `links to the website's pricing and download pages` | pending deploy |
+| (B) Person + Zaions on every page; "More from Zaions" band | — | present; band lines rewritten per the uniqueness check ("Worth knowing: …"); roster re-vendored (`sourceCommit` 155f8cf, `vendoredOn` 2026-12-18) | `src/data/ecosystem.json`, `src/data/ecosystem/*.json`, `src/data/owner-profile.json` | `names the owner and Zaions`, `shows the "More from Zaions" band` | pending deploy |
+| (B) link law | — | our npm packages in the band were outside the owned list | `src/data/linkLaw.ts` adds the roster's product and docs URLs | `follows our own links and nofollows everyone else` | pending deploy |
+| Prevention | — | contract ran only by hand | `package.json` `build` ends with `yarn test:seo`; local-path check over `build/assets/js` | 43 checks; 31 failed on the previous build, 43 pass on this one; a planted `hidden`/`noscript` wrapper (3 home checks) and a removed pricing link (2 checks) fail it | — |
+
+### Pending
+
+| Item | Reason | Who | Next |
+|---|---|---|---|
+| Live proof, IndexNow | gh-pages publish is run by the main session | main session | publish `build/` to `gh-pages`, probe `/`, `/ar/` (FAQPage, `<time>`, pricing link) and send IndexNow |
+| `/ecosystem/<id>/` detail copy | 12 products changed in the roster since 2026-11-26; the detail pages still carry the old angle | next ecosystem pass | rewrite `src/data/ecosystem/*.json` detail copy from the new facts |
+| Comparison hub refresh | competitors last checked 2026-11-22, past the 14-day refresh | comparison-hub pass | re-check the rivals |
+
 ## linux-cleanup-docs#1 — indexing issues found in Google/Bing/Yandex audit 2026-11-26 · 2026-11-27 · docs 1.2.1, source `be76542`, gh-pages `ef22da4`
 
 Status: live-verified, google-pending.
