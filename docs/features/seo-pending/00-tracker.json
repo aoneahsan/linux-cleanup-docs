@@ -1,0 +1,56 @@
+{
+  "$schema": "seo-pending-tracker",
+  "description": "Resumable tracker for pending SEO/AEO work on linux-cleanup-docs.aoneahsan.com and linux-cleanup.aoneahsan.com (the website repo has Issues turned off, so its work is tracked here). Phases = source issue + section; sub-tasks = each unchecked checklist item.",
+  "module": "seo-pending",
+  "repo": "aoneahsan/linux-cleanup-docs",
+  "createdAt": "2026-12-18",
+  "lastUpdated": "2026-12-18",
+  "priority": "urgent",
+  "sourceIssues": [
+    "aoneahsan/linux-cleanup-docs#1",
+    "aoneahsan/projects-finalization-record#2"
+  ],
+  "masterTracker": "aoneahsan/projects-finalization-record#1",
+  "userDecisions": [
+    "2026-12-18: fix unindexed home pages in this order: (A) home-page content, (B) cross-linking, (C) off-page."
+  ],
+  "knownRisks": [],
+  "phases": [
+    {
+      "id": "phase-2026-12-18-homes",
+      "title": "Home pages Google won't index: (A) content, (B) cross-linking (aoneahsan/projects-finalization-record#2)",
+      "status": "pending",
+      "subTasks": [
+        {
+          "id": "phase-2026-12-18-homes.1",
+          "title": "(A) Add an FAQ (5-8 real questions) with FAQPage JSON-LD, a 'Compared with' section naming 2-3 real alternatives, and a last-updated date to the home page",
+          "status": "pending",
+          "note": "The home page has enough words but no FAQ / comparison block. Spec in projects-finalization-record#2 section (A). Page: https://linux-cleanup.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase-2026-12-18-homes.2",
+          "title": "(A) Make the docs home distinct from the product home: unique intro, 'Start here' steps, 'Popular guides' list, FAQ + FAQPage JSON-LD",
+          "status": "pending",
+          "note": "Word count is fine, links are fine, still not indexed: check the docs home isn't repeating the product home's copy and acts as a real hub. Spec in projects-finalization-record#2 section (A). Page: https://linux-cleanup-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase-2026-12-18-homes.3",
+          "title": "(B) Docs footer/sidebar: links to the product home, /pricing and the download page",
+          "status": "pending",
+          "note": "Page: https://linux-cleanup-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
+          "awaitingUser": false
+        }
+      ]
+    }
+  ],
+  "runHistory": [
+    {
+      "date": "2026-12-18",
+      "phase": "phase-2026-12-18-homes",
+      "summary": "Tracker created. Owner decision: fix unindexed home pages via content, then cross-linking, then off-page; master issue aoneahsan/projects-finalization-record#2."
+    }
+  ],
+  "resumeInstructions": "1) git pull. 2) Find the first pending sub-task here. 3) Check the live URL; fix it if still broken. 4) Build, deploy, and re-check the live HTML (curl -A Googlebot). 5) Mark the sub-task complete with the deploy commit and comment on the source issue."
+}
