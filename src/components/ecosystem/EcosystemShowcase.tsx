@@ -1,24 +1,24 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import Link from '@docusaurus/Link';
-import { fill, useBand } from './shared';
+import { fill, useBand, type BandProduct } from './shared';
 
 const SLIDE_MS = 10_000;
 
 /** One card: the product's own logo, its kind, this site's line about it, Visit (new tab, followed) and Details. */
-export function EcosystemCard({ p }: { p: { id: string; name: string; category: string; liveUrl: string; card: string } }): React.JSX.Element {
+export function EcosystemCard({ p }: { p: BandProduct }): React.JSX.Element {
   const { band, kind } = useBand();
   return (
     <article className="eco-card">
       <div className="eco-card-top">
         <img src={`/ecosystem/${p.id}.svg`} alt="" width={44} height={44} loading="lazy" />
         <div>
-          <small>{kind[p.category] ?? p.category}</small>
+          <small>{kind[p.kind] ?? p.kind}</small>
           <strong><bdi>{p.name}</bdi></strong>
         </div>
       </div>
       <p>{p.card}</p>
       <div className="eco-actions">
-        <a href={p.liveUrl} target="_blank" rel="noopener">{fill(band.visit, { product: p.name })} <span aria-hidden="true">↗</span></a>
+        <a href={p.liveUrl} target="_blank" rel="noopener">{fill(band.visit, { product: p.visitName })} <span aria-hidden="true">↗</span></a>
         <Link to={`/ecosystem/${p.id}`}>{band.details}</Link>
       </div>
     </article>
@@ -26,11 +26,12 @@ export function EcosystemCard({ p }: { p: { id: string; name: string; category: 
 }
 
 /**
- * "More from Zaions" before the footer on every docs page: one card each 10 s; hover, keyboard focus and the pause
+ * "More from Zaions" before the footer on every docs page: the owner's main products in his order, one card each 10 s; hover, keyboard focus and the pause
  * button hold it; with reduced motion it never moves on its own. The track scrolls in reading direction.
  */
 export default function EcosystemShowcase(): React.JSX.Element | null {
-  const { band, products } = useBand();
+  const { band, products: all } = useBand();
+  const products = all.filter((p) => p.main);
   const track = useRef<HTMLUListElement>(null);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);

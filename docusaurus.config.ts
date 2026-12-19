@@ -416,6 +416,7 @@ const config: Config = {
             { label: 'About the developer', to: '/about-developer' },
             { label: 'More from Zaions', to: '/ecosystem' },
             { label: 'aoneahsan.com', href: 'https://aoneahsan.com' },
+            { label: 'The linux-cleanup project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.linuxcleanup' },
             { label: 'LinkedIn', href: 'https://linkedin.com/in/aoneahsan' },
             { label: 'GitHub', href: 'https://github.com/aoneahsan' },
             { label: 'npm packages', href: 'https://www.npmjs.com/~aoneahsan' },

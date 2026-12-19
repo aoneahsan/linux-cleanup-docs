@@ -32,7 +32,8 @@
     },
     "detail": {
       "back": "All products from Zaions",
-      "facts": "From the product's own pages, checked {date}."
+      "facts": "From the product's own pages, checked {date}.",
+      "factsPerson": "From his own site, checked {date}."
     },
     "kind": {
       "web-app": "Web app",
@@ -41,7 +42,9 @@
       "desktop-app-cli": "Desktop app + CLI",
       "browser-extension": "Browser extension",
       "wordpress-plugin-saas": "WordPress plugin",
-      "saas-package": "Service + npm package"
+      "saas-package": "Service + npm package",
+      "person": "Developer",
+      "slack-app": "Slack app"
     },
     "footer": {
       "credit": "linux-cleanup — developed with love by the Zaions team",
@@ -76,6 +79,37 @@
           "achat-1",
           "achat-2",
           "achat-3"
+        ]
+      },
+      "aoneahsan-portfolio": {
+        "card": "Worth knowing: every engagement ends with the repository, its history and thirty days of bug fixes at no charge.",
+        "title": "Ahsan Mahmood, the developer behind linux-cleanup",
+        "intro": "Ahsan Mahmood builds full-stack software from Lahore, Pakistan, for clients anywhere in the world. Nine engineering services are open to hire, and 29 products of his own are live.",
+        "sections": [
+          {
+            "heading": "What has he shipped so far?",
+            "body": "29 products, each one his own design, build and release. They run on the web and on Google Play, and as extensions for Chrome, Firefox and Edge. npm carries 25 packages. His production work goes back to January 2018."
+          },
+          {
+            "heading": "How does a job with him start?",
+            "body": "With a call. The work is scoped first and quoted after. A small feature with a clear definition starts at $800."
+          },
+          {
+            "heading": "What do you keep when the work ends?",
+            "body": "The repository, with every commit in it, and a README another developer can pick up from. After that, bugs are fixed free for thirty days."
+          },
+          {
+            "heading": "Can one build cover the web and a phone?",
+            "body": "Yes. React and TypeScript, one codebase: it ships as a web app, as an Android app and as a browser extension."
+          }
+        ],
+        "facts": [
+          "aoneahsan-portfolio-1",
+          "aoneahsan-portfolio-2",
+          "aoneahsan-portfolio-3",
+          "aoneahsan-portfolio-4",
+          "aoneahsan-portfolio-5",
+          "aoneahsan-portfolio-6"
         ]
       },
       "callvault": {
@@ -443,6 +477,36 @@
           "rentparty-1",
           "rentparty-2",
           "rentparty-3"
+        ]
+      },
+      "slackvault": {
+        "card": "Worth knowing: a sync runs only while the browser is open, and the next run collects anything it missed.",
+        "title": "SlackVault, for keeping Slack history instead of clearing it",
+        "intro": "SlackVault copies what your Slack plan still returns, from messages and threads to reactions, into a Firebase project your team owns. It reads from Slack and changes nothing there.",
+        "sections": [
+          {
+            "heading": "What can it do inside Slack?",
+            "body": "Read, and nothing else. Every permission it asks for is read-only; none of them would let it post, edit or delete. A linux-cleanup --scan keeps to the same rule: it reads and removes nothing."
+          },
+          {
+            "heading": "How current is the copy?",
+            "body": "It syncs every 15 minutes while the browser is open. Close the browser and it stops; the next run picks up what it missed."
+          },
+          {
+            "heading": "How do you get the messages out again?",
+            "body": "As an export: one channel, or everything, in JSON, CSV, HTML or Markdown. It also imports the official export file from Slack."
+          },
+          {
+            "heading": "What does it cost?",
+            "body": "$0, on one plan. There is no paid tier, no trial and no seat count."
+          }
+        ],
+        "facts": [
+          "slackvault-1",
+          "slackvault-2",
+          "slackvault-3",
+          "slackvault-4",
+          "slackvault-5"
         ]
       },
       "smsapp": {

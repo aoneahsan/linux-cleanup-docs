@@ -2,6 +2,28 @@
 
 Newest first. One section per issue. Never published (excluded in `docusaurus.config.ts`).
 
+## 2026-12-19 — the product band was unreadable in light mode
+
+In light mode the "More from Zaions" band took the theme's pale footer colour, so its cream heading, text and buttons could not be read. It is now dark in both themes with the dark theme's yellow (`src/css/custom.css`, `.eco-band`). The active view tab on `/ecosystem` also got a readable text colour. Looked at in light and dark at 1440 and in light at 390.
+
+## 2026-12-19 — "More from Zaions" follows the owner's order; aoneahsan.com and SlackVault added
+
+**What changed.** The band before the footer shows the 19 main products in the owner's order (was all 22, by id); `/ecosystem/` lists all 24, main products first. Two new detail pages in ten locales, `/ecosystem/aoneahsan-portfolio/` (a `WebSite` about a `Person` in its JSON-LD, never an app) and `/ecosystem/slackvault/`: 20 new URLs in the sitemaps. Roster re-vendored from record commit `18807c9f5a7b28f8b6c7b84b58fdb7d8580b6363`, public fields only. The one sort is in `src/plugins/ecosystem.ts`.
+
+**Contract.** `src/test/seo-contract.test.ts` now requires the exact band order on every page, all rows in order on `/ecosystem/`, and the person record on the portfolio page. A swapped pair in `build/changelog/index.html`, a missing card on `build/ja/ecosystem/` and an app type on the `ur` portfolio page each fail it; restored, 45/45 pass.
+
+**Live proof.** pending deploy (gh-pages); send IndexNow for the 20 new URLs.
+
+## 2026-12-19 — aoneahsan/linux-cleanup-docs#1 (raise indexing odds, part 3): link to the aoneahsan.com project page
+
+**Why.** The search audit's "raise indexing odds" box asks that product, docs and the aoneahsan.com project page link each other both ways with descriptive anchors. The docs had no link to `https://aoneahsan.com/projects/com.aoneahsan.linuxcleanup`.
+
+**Fix.** Footer column "Built by Ahsan Mahmood": "The linux-cleanup project page" (`docusaurus.config.ts:419`), on every page, do-follow. Translated in the nine other locales (`i18n/<locale>/docusaurus-theme-classic/footer.json`).
+
+**Contract.** `src/test/seo-contract.test.ts:28`, `:161-164` (`yarn test:seo`, chained after the build) requires the footer link on every page in every locale and refuses nofollow/ugc/sponsored. Replacing it in `build/ur/index.html` fails ("ur/index.html: no footer link to the project page", exit 1); restored, 43/43 pass.
+
+**Live proof.** pending deploy (gh-pages).
+
 ## linux-cleanup-docs#1 (2026-12-18 boxes) + projects-finalization-record#2 (A, B) — docs home and cross-links · 2026-12-18
 
 Status: live-verified 2026-12-19 (commit `520ccad2`, gh-pages `6fb1d2ef`). `/`, `/ar/`, `/ecosystem/` and `sitemap.xml` byte-identical to `build/`; rendered live at 1440 and 390, no overflow, no errors; IndexNow 200 (100 URLs). Added after review: roster facts vendored without `source`; the contract rejects private record folder names in client JS (a planted file fails it).

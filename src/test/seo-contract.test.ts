@@ -8,8 +8,8 @@
  * - every removed path (the old tag pages) is a redirect page in every locale;
  * - the config keeps `trailingSlash: true` and throws on broken links;
  * - (2026-12-18, aoneahsan/projects-finalization-record#2) every page names the owner and Zaions in its JSON-LD and
- *   carries the "More from Zaions" band (10+ followed product links) and footer links to /ecosystem/ and the
- *   website's /pricing, except /ecosystem/ itself; external links follow the link law; no client script holds the
+ *   carries the "More from Zaions" band (the main products, in the owner's order, followed) and footer links to /ecosystem/ and the
+ *   website's /pricing, except /ecosystem/ itself, which lists every row; external links follow the link law; no client script holds the
  *   site's local path; and each locale's home passes the docs-home rules, counted only from what a reader sees.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
@@ -24,6 +24,11 @@ import { isOwnedLink } from '../data/linkLaw';
 const ROOT = path.resolve(__dirname, '../..');
 const BUILD = path.join(ROOT, 'build');
 const ORIGIN = 'https://linux-cleanup-docs.aoneahsan.com';
+/** linux-cleanup on the builder's portfolio. */
+const PROJECT_PAGE_URL = 'https://aoneahsan.com/projects/com.aoneahsan.linuxcleanup';
+/** The owner's order (2026-12-19): main products by `mainOrder`, then, on /ecosystem only, the rest by id. */
+const MAIN = roster.products.flatMap((p) => (typeof p.mainOrder === 'number' ? [{ id: p.id, at: p.mainOrder }] : [])).sort((a, b) => a.at - b.at).map((p) => p.id);
+const ALL = [...MAIN, ...roster.products.map((p) => p.id).filter((id) => !MAIN.includes(id)).sort()];
 /** Pages that are not content: the 404 page and the local search results page. */
 const NOT_CONTENT = new Set(['404.html', 'search/index.html']);
 
@@ -57,6 +62,10 @@ const words = (s: string): number => s.replace(/\s+/g, ' ').trim().split(' ').fi
 function urlOf(rel: string): string {
   return `${ORIGIN}/${rel.replace(/index\.html$/, '').replace(/\.html$/, '/')}`;
 }
+
+/** The product ids a list of cards shows, in order, read from each card's Details link. */
+const cardIds = ($: CheerioAPI, scope: string): string[] =>
+  $(`${scope} a`).toArray().flatMap((a) => /\/ecosystem\/([a-z0-9-]+)\/$/.exec($(a).attr('href') ?? '')?.[1] ?? []);
 
 describe('docs build output', () => {
   it('is a full build', () => {
@@ -156,14 +165,42 @@ describe('docs build output', () => {
       const footer = $('footer.footer');
       if (!footer.find('a').toArray().some((a) => /^(\/[a-zA-Z-]+)?\/ecosystem\/$/.test($(a).attr('href') ?? ''))) bad.push(`${p.rel}: no footer link to /ecosystem/`);
       if (!footer.find('a[href="https://linux-cleanup.aoneahsan.com/pricing"]').length) bad.push(`${p.rel}: no footer link to pricing`);
+      // Search-audit "raise indexing odds", part 3: the aoneahsan.com project page, followed, on every page.
+      const projectLinks = footer.find(`a[href="${PROJECT_PAGE_URL}"]`).toArray();
+      if (!projectLinks.length) bad.push(`${p.rel}: no footer link to the project page`);
+      else if (projectLinks.some((a) => /nofollow|ugc|sponsored/.test($(a).attr('rel') ?? ''))) bad.push(`${p.rel}: the project page link is not followed`);
       if (/(^|\/)ecosystem\/index\.html$/.test(p.rel)) continue;
       const followed = $('section.eco-band a')
         .toArray()
         .filter((a) => productUrls.has($(a).attr('href') ?? '') && !/nofollow/.test($(a).attr('rel') ?? ''));
-      if (followed.length < 10) bad.push(`${p.rel}: band has ${String(followed.length)} followed product links`);
+      if (followed.length !== MAIN.length) bad.push(`${p.rel}: band has ${String(followed.length)} followed product links, not ${String(MAIN.length)}`);
+      const order = cardIds($, 'section.eco-band');
+      if (order.join() !== MAIN.join()) bad.push(`${p.rel}: band order ${order.join(' ')}`);
     }
     expect(bad).toEqual([]);
   }, PARSE_ALL_MS);
+
+  it('lists every roster row on /ecosystem/, main products first, and never linux-cleanup itself', () => {
+    expect(ALL).not.toContain('linux-cleanup');
+    const lists = pages.filter((p) => /(^|\/)ecosystem\/index\.html$/.test(p.rel));
+    expect(lists.length).toBe(LOCALES.length + 1);
+    for (const p of lists) expect(cardIds(visible(p.text), 'ul.eco-grid'), p.rel).toEqual(ALL);
+  });
+
+  it('describes the builder as a person, not an app, with a button that names his address', () => {
+    const own = pages.filter((p) => /(^|\/)ecosystem\/aoneahsan-portfolio\/index\.html$/.test(p.rel));
+    expect(own.length).toBe(LOCALES.length + 1);
+    for (const p of own) {
+      expect(p.text, p.rel).toMatch(/"@type":"WebSite","about":\{"@type":"Person","@id":"https:\/\/aoneahsan\.com\/#person"/);
+      // The site-wide graph names linux-cleanup as the app on every page; only a record of his own address counts here.
+      const types = [...p.text.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)]
+        .map((m) => JSON.parse(m[1] ?? '{}') as { '@type'?: string; url?: string })
+        .filter((d) => d.url === 'https://aoneahsan.com')
+        .map((d) => d['@type']);
+      expect(types, p.rel).toEqual(['WebSite']);
+      expect(visible(p.text)('main a.button--primary[href="https://aoneahsan.com"]').first().text(), p.rel).toContain('aoneahsan.com');
+    }
+  });
 
   it('follows our own links and nofollows everyone else', () => {
     const bad = new Set<string>();

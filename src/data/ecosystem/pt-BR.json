@@ -33,7 +33,8 @@
     },
     "detail": {
       "back": "Todos os produtos da Zaions",
-      "facts": "Com base nas páginas do próprio produto, verificado em {date}."
+      "facts": "Com base nas páginas do próprio produto, verificado em {date}.",
+      "factsPerson": "Com base no site dele, verificado em {date}."
     },
     "kind": {
       "web-app": "Aplicativo web",
@@ -42,7 +43,9 @@
       "desktop-app-cli": "Aplicativo para desktop + CLI",
       "browser-extension": "Extensão de navegador",
       "wordpress-plugin-saas": "Plugin para WordPress",
-      "saas-package": "Serviço + pacote npm"
+      "saas-package": "Serviço + pacote npm",
+      "person": "Desenvolvedor",
+      "slack-app": "Aplicativo para Slack"
     },
     "footer": {
       "credit": "linux-cleanup — feito com carinho pela equipe Zaions",
@@ -77,6 +80,37 @@
           "achat-1",
           "achat-2",
           "achat-3"
+        ]
+      },
+      "aoneahsan-portfolio": {
+        "card": "Vale saber: todo projeto termina com o repositório, o histórico e trinta dias de correção de bugs sem custo.",
+        "title": "Ahsan Mahmood, o desenvolvedor por trás do linux-cleanup",
+        "intro": "Ahsan Mahmood é desenvolvedor full-stack em Lahore, no Paquistão, e trabalha com clientes do mundo todo. Oferece nove serviços de engenharia e tem 29 produtos próprios no ar.",
+        "sections": [
+          {
+            "heading": "O que ele já lançou?",
+            "body": "29 produtos, no ar na web, no Google Play e nas lojas de extensões do Chrome, Firefox e Edge. Ele mesmo projetou, desenvolveu e lançou cada um. No npm são 25 pacotes. Ele lança software em produção desde janeiro de 2018."
+          },
+          {
+            "heading": "Como começa um trabalho com ele?",
+            "body": "Com uma chamada. Primeiro se define o escopo, depois vem o orçamento. Recursos pequenos e bem definidos partem de $800."
+          },
+          {
+            "heading": "O que fica com você no final?",
+            "body": "O repositório com todo o histórico, um README do qual outro desenvolvedor consegue partir e trinta dias de correção de bugs sem custo."
+          },
+          {
+            "heading": "Um só desenvolvimento cobre a web e o celular?",
+            "body": "Sim. Uma única base de código em React e TypeScript vira aplicativo web, aplicativo Android e extensão de navegador."
+          }
+        ],
+        "facts": [
+          "aoneahsan-portfolio-1",
+          "aoneahsan-portfolio-2",
+          "aoneahsan-portfolio-3",
+          "aoneahsan-portfolio-4",
+          "aoneahsan-portfolio-5",
+          "aoneahsan-portfolio-6"
         ]
       },
       "callvault": {
@@ -444,6 +478,36 @@
           "rentparty-1",
           "rentparty-2",
           "rentparty-3"
+        ]
+      },
+      "slackvault": {
+        "card": "Vale saber: a sincronização só roda com o navegador aberto, e a execução seguinte busca o que ficou faltando.",
+        "title": "SlackVault, para guardar o histórico do Slack em vez de limpar",
+        "intro": "O SlackVault copia para um projeto do Firebase da sua própria equipe as mensagens, threads e reações que o seu plano do Slack ainda devolve. Ele lê o Slack e não muda nada lá.",
+        "sections": [
+          {
+            "heading": "O que ele pode fazer dentro do Slack?",
+            "body": "Ler, e mais nada. Toda permissão que ele pede é somente leitura, então ele não consegue publicar, editar nem apagar nada. O --scan do linux-cleanup segue a mesma regra: lê e não remove nada."
+          },
+          {
+            "heading": "A cópia fica atualizada?",
+            "body": "Ela sincroniza a cada 15 minutos enquanto o navegador está aberto. Com o navegador fechado ela para, e a execução seguinte busca o que ficou faltando."
+          },
+          {
+            "heading": "Como tirar as mensagens de lá depois?",
+            "body": "Exporte um canal ou o arquivo inteiro em JSON, CSV, HTML ou Markdown. Também dá para importar uma exportação oficial do Slack."
+          },
+          {
+            "heading": "Quanto custa?",
+            "body": "$0, em um plano único. Sem nível pago, sem período de teste e sem contagem de usuários."
+          }
+        ],
+        "facts": [
+          "slackvault-1",
+          "slackvault-2",
+          "slackvault-3",
+          "slackvault-4",
+          "slackvault-5"
         ]
       },
       "smsapp": {

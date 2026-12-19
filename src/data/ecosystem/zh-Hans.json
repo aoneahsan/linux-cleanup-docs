@@ -31,7 +31,8 @@
     },
     "detail": {
       "back": "Zaions 的全部产品",
-      "facts": "依据该产品自己的页面，核实于 {date}。"
+      "facts": "依据该产品自己的页面，核实于 {date}。",
+      "factsPerson": "依据他自己的网站，核实于 {date}。"
     },
     "kind": {
       "web-app": "网页应用",
@@ -40,7 +41,9 @@
       "desktop-app-cli": "桌面应用 + 命令行",
       "browser-extension": "浏览器扩展",
       "wordpress-plugin-saas": "WordPress 插件",
-      "saas-package": "服务 + npm 软件包"
+      "saas-package": "服务 + npm 软件包",
+      "person": "开发者",
+      "slack-app": "Slack 应用"
     },
     "footer": {
       "credit": "linux-cleanup — 由 Zaions 团队用心打造",
@@ -75,6 +78,37 @@
           "achat-1",
           "achat-2",
           "achat-3"
+        ]
+      },
+      "aoneahsan-portfolio": {
+        "card": "值得了解：每次合作结束时，您会拿到代码仓库和它的历史记录，外加三十天免费修复缺陷。",
+        "title": "Ahsan Mahmood：linux-cleanup 背后的开发者",
+        "intro": "Ahsan Mahmood 是一位全栈开发者，身在巴基斯坦拉合尔，客户遍布全球。他提供九项工程服务，自己的产品已有 29 款上线。",
+        "sections": [
+          {
+            "heading": "他至今发布过什么？",
+            "body": "29 款产品，已在网页、Google Play 以及 Chrome、Firefox 和 Edge 扩展商店上线，每一款都由他亲自设计、开发并发布。npm 上有 25 个软件包。从 2018 年 1 月起，他一直在交付生产环境的软件。"
+          },
+          {
+            "heading": "和他合作从哪里开始？",
+            "body": "从一次通话开始。先确定范围，再报价。范围明确的小功能 $800 起。"
+          },
+          {
+            "heading": "工作结束后，您能留下什么？",
+            "body": "带完整历史记录的代码仓库、一份能让另一位开发者直接上手的 README，以及三十天免费修复缺陷。"
+          },
+          {
+            "heading": "一次开发能同时覆盖网页和手机吗？",
+            "body": "可以。同一套 React 和 TypeScript 代码可以变成网页应用、Android 应用和浏览器扩展。"
+          }
+        ],
+        "facts": [
+          "aoneahsan-portfolio-1",
+          "aoneahsan-portfolio-2",
+          "aoneahsan-portfolio-3",
+          "aoneahsan-portfolio-4",
+          "aoneahsan-portfolio-5",
+          "aoneahsan-portfolio-6"
         ]
       },
       "callvault": {
@@ -442,6 +476,36 @@
           "rentparty-1",
           "rentparty-2",
           "rentparty-3"
+        ]
+      },
+      "slackvault": {
+        "card": "值得了解：只有浏览器开着时才会同步，错过的内容会在下一次运行时补上。",
+        "title": "SlackVault：把 Slack 记录留下来，而不是清掉",
+        "intro": "SlackVault 把您的 Slack 套餐仍能返回的消息、消息列和表情回应，复制到团队自己拥有的 Firebase 项目里。它只从 Slack 读取，不改动那里的任何内容。",
+        "sections": [
+          {
+            "heading": "它能在 Slack 里做什么？",
+            "body": "只能读取。它申请的每一项权限都是只读的，因此无法发帖、编辑或删除任何内容。linux-cleanup 的 --scan 也守着同一条规则：只读取，不删除。"
+          },
+          {
+            "heading": "副本有多新？",
+            "body": "浏览器开着时，每 15 分钟同步一次。关闭浏览器后同步停止，下一次运行会补上错过的内容。"
+          },
+          {
+            "heading": "怎样把消息取出来？",
+            "body": "可以把单个频道或整个存档导出为 JSON、CSV、HTML 或 Markdown，也可以导入 Slack 的官方导出文件。"
+          },
+          {
+            "heading": "它要多少钱？",
+            "body": "$0，只有一种方案。没有付费档，没有试用期，也不按席位计费。"
+          }
+        ],
+        "facts": [
+          "slackvault-1",
+          "slackvault-2",
+          "slackvault-3",
+          "slackvault-4",
+          "slackvault-5"
         ]
       },
       "smsapp": {

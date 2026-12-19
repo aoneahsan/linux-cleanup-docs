@@ -31,7 +31,8 @@
     },
     "detail": {
       "back": "Zaions のすべての製品",
-      "facts": "製品自身のページをもとに、{date} 確認。"
+      "facts": "製品自身のページをもとに、{date} 確認。",
+      "factsPerson": "本人のサイトをもとに、{date} 確認。"
     },
     "kind": {
       "web-app": "ウェブアプリ",
@@ -40,7 +41,9 @@
       "desktop-app-cli": "デスクトップアプリ + CLI",
       "browser-extension": "ブラウザー拡張機能",
       "wordpress-plugin-saas": "WordPress プラグイン",
-      "saas-package": "サービス + npm パッケージ"
+      "saas-package": "サービス + npm パッケージ",
+      "person": "開発者",
+      "slack-app": "Slack アプリ"
     },
     "footer": {
       "credit": "linux-cleanup — Zaions チームが心を込めて開発",
@@ -75,6 +78,37 @@
           "achat-1",
           "achat-2",
           "achat-3"
+        ]
+      },
+      "aoneahsan-portfolio": {
+        "card": "知っておくと良いこと：どの案件も、リポジトリとその履歴の引き渡しと、30 日間の無償バグ修正で締めくくられます。",
+        "title": "Ahsan Mahmood：linux-cleanup をつくった開発者",
+        "intro": "Ahsan Mahmood は、パキスタンのラホールを拠点に世界中のクライアントと仕事をするフルスタック開発者です。9 種類のエンジニアリングサービスを提供し、自身の製品も 29 本公開しています。",
+        "sections": [
+          {
+            "heading": "これまでに何を公開した？",
+            "body": "29 の製品です。ウェブ、Google Play、Chrome・Firefox・Edge の拡張機能ストアで公開中で、どれも本人が設計、開発、リリースしました。npm には 25 のパッケージがあります。2018 年 1 月から、本番で使われるソフトウェアを出し続けています。"
+          },
+          {
+            "heading": "仕事はどう始まる？",
+            "body": "通話から始まります。先に範囲を決め、見積もりはその後です。小さく、範囲のはっきりした機能は $800 からです。"
+          },
+          {
+            "heading": "終わったあとに何が残る？",
+            "body": "全履歴つきのリポジトリ、別の開発者がそこから始められる README、そして 30 日間の無償バグ修正です。"
+          },
+          {
+            "heading": "ひとつの開発でウェブとスマホの両方に対応できる？",
+            "body": "はい。React と TypeScript のひとつのコードベースが、ウェブアプリ、Android アプリ、ブラウザー拡張機能になります。"
+          }
+        ],
+        "facts": [
+          "aoneahsan-portfolio-1",
+          "aoneahsan-portfolio-2",
+          "aoneahsan-portfolio-3",
+          "aoneahsan-portfolio-4",
+          "aoneahsan-portfolio-5",
+          "aoneahsan-portfolio-6"
         ]
       },
       "callvault": {
@@ -442,6 +476,36 @@
           "rentparty-1",
           "rentparty-2",
           "rentparty-3"
+        ]
+      },
+      "slackvault": {
+        "card": "知っておくと良いこと：同期が動くのはブラウザーを開いている間だけで、取りこぼした分は次の実行で回収します。",
+        "title": "SlackVault：Slack の履歴を消すのではなく残す",
+        "intro": "SlackVault は、いまの Slack プランで取得できるメッセージ、スレッド、リアクションを、チームが所有する Firebase プロジェクトにコピーします。Slack からは読み取るだけで、何も変更しません。",
+        "sections": [
+          {
+            "heading": "Slack の中で何ができる？",
+            "body": "読み取りだけです。求める権限はすべて読み取り専用なので、投稿も編集も削除もできません。linux-cleanup の --scan も同じ決まりで、読むだけで何も削除しません。"
+          },
+          {
+            "heading": "コピーはどのくらい新しい？",
+            "body": "ブラウザーを開いている間、15 分ごとに同期します。閉じると止まり、取りこぼした分は次の実行で回収します。"
+          },
+          {
+            "heading": "メッセージはどうやって取り出す？",
+            "body": "チャンネルひとつ、またはアーカイブ全体を JSON、CSV、HTML、Markdown で書き出せます。Slack 公式のエクスポートを取り込むこともできます。"
+          },
+          {
+            "heading": "費用は？",
+            "body": "$0 で、プランはひとつだけです。有料プランも試用期間もなく、人数で数えることもありません。"
+          }
+        ],
+        "facts": [
+          "slackvault-1",
+          "slackvault-2",
+          "slackvault-3",
+          "slackvault-4",
+          "slackvault-5"
         ]
       },
       "smsapp": {

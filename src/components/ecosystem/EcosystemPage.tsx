@@ -10,7 +10,7 @@ const VIEWS: View[] = ['grid', 'list', 'table'];
 
 interface Copy { ecosystem: { page: Record<string, string>; view: Record<string, string>; table: Record<string, string>; band: Record<string, string> } }
 
-/** /ecosystem: every other product from the team, as cards, a list or a table (the view lives in the URL). */
+/** /ecosystem: every other product from the team, main products first, as cards, a list or a table (the view lives in the URL). */
 export default function EcosystemPage({ copy }: { copy: Copy }): React.JSX.Element {
   const { products } = useBand();
   const row = useLocaleRow();
@@ -66,7 +66,7 @@ export default function EcosystemPage({ copy }: { copy: Copy }): React.JSX.Eleme
                 <tr key={p.id}>
                   <td><Link to={`/ecosystem/${p.id}`}><bdi>{p.name}</bdi></Link></td>
                   <td>{p.card}</td>
-                  <td><a href={p.liveUrl} target="_blank" rel="noopener">{e.band.visit.replace('{product}', p.name)} ↗</a></td>
+                  <td><a href={p.liveUrl} target="_blank" rel="noopener">{e.band.visit.replace('{product}', p.visitName)} ↗</a></td>
                 </tr>
               ))}
             </tbody>

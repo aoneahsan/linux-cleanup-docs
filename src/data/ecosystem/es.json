@@ -33,7 +33,8 @@
     },
     "detail": {
       "back": "Todos los productos de Zaions",
-      "facts": "Según las páginas del propio producto, revisado el {date}."
+      "facts": "Según las páginas del propio producto, revisado el {date}.",
+      "factsPerson": "Según su propio sitio, revisado el {date}."
     },
     "kind": {
       "web-app": "Aplicación web",
@@ -42,7 +43,9 @@
       "desktop-app-cli": "Aplicación de escritorio + CLI",
       "browser-extension": "Extensión de navegador",
       "wordpress-plugin-saas": "Plugin de WordPress",
-      "saas-package": "Servicio + paquete de npm"
+      "saas-package": "Servicio + paquete de npm",
+      "person": "Desarrollador",
+      "slack-app": "Aplicación para Slack"
     },
     "footer": {
       "credit": "linux-cleanup — hecho con cariño por el equipo de Zaions",
@@ -77,6 +80,37 @@
           "achat-1",
           "achat-2",
           "achat-3"
+        ]
+      },
+      "aoneahsan-portfolio": {
+        "card": "Conviene saber: cada proyecto termina con el repositorio, su historial y treinta días de corrección de errores sin costo.",
+        "title": "Ahsan Mahmood, el desarrollador detrás de linux-cleanup",
+        "intro": "Ahsan Mahmood es desarrollador full-stack en Lahore, Pakistán, y trabaja con clientes de todo el mundo. Ofrece nueve servicios de ingeniería y tiene 29 productos propios en línea.",
+        "sections": [
+          {
+            "heading": "¿Qué ha publicado hasta ahora?",
+            "body": "29 productos, disponibles en la web, en Google Play y en las tiendas de extensiones de Chrome, Firefox y Edge. Él mismo diseñó, desarrolló y publicó cada uno. En npm hay 25 paquetes. Publica software en producción desde enero de 2018."
+          },
+          {
+            "heading": "¿Cómo empieza un trabajo con él?",
+            "body": "Con una llamada. Primero se define el alcance y después llega el presupuesto. Las funciones pequeñas y bien definidas parten de $800."
+          },
+          {
+            "heading": "¿Con qué se queda usted al terminar?",
+            "body": "Con el repositorio y todo su historial, un README del que puede partir otro desarrollador y treinta días de corrección de errores sin costo."
+          },
+          {
+            "heading": "¿Puede un solo desarrollo cubrir la web y el teléfono?",
+            "body": "Sí. Una misma base de código en React y TypeScript se convierte en aplicación web, aplicación para Android y extensión de navegador."
+          }
+        ],
+        "facts": [
+          "aoneahsan-portfolio-1",
+          "aoneahsan-portfolio-2",
+          "aoneahsan-portfolio-3",
+          "aoneahsan-portfolio-4",
+          "aoneahsan-portfolio-5",
+          "aoneahsan-portfolio-6"
         ]
       },
       "callvault": {
@@ -444,6 +478,36 @@
           "rentparty-1",
           "rentparty-2",
           "rentparty-3"
+        ]
+      },
+      "slackvault": {
+        "card": "Conviene saber: la sincronización solo funciona con el navegador abierto, y la siguiente ejecución recoge lo que haya faltado.",
+        "title": "SlackVault, para conservar el historial de Slack en vez de limpiarlo",
+        "intro": "SlackVault copia a un proyecto de Firebase de su propio equipo los mensajes, hilos y reacciones que su plan de Slack todavía entrega. Lee de Slack y no cambia nada allí.",
+        "sections": [
+          {
+            "heading": "¿Qué puede hacer dentro de Slack?",
+            "body": "Leer y nada más. Todos los permisos que pide son de solo lectura, así que no puede publicar, editar ni borrar nada. El --scan de linux-cleanup sigue la misma regla: lee y no elimina nada."
+          },
+          {
+            "heading": "¿Qué tan al día está la copia?",
+            "body": "Se sincroniza cada 15 minutos mientras el navegador está abierto. Al cerrarlo se detiene, y la siguiente ejecución recoge lo que haya faltado."
+          },
+          {
+            "heading": "¿Cómo se sacan los mensajes después?",
+            "body": "Se puede exportar un canal o todo el archivo en JSON, CSV, HTML o Markdown. También se puede importar una exportación oficial de Slack."
+          },
+          {
+            "heading": "¿Cuánto cuesta?",
+            "body": "$0, con un único plan. No hay nivel de pago, ni período de prueba, ni conteo de usuarios."
+          }
+        ],
+        "facts": [
+          "slackvault-1",
+          "slackvault-2",
+          "slackvault-3",
+          "slackvault-4",
+          "slackvault-5"
         ]
       },
       "smsapp": {

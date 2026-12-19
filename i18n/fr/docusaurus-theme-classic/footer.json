@@ -95,6 +95,10 @@
     "message": "aoneahsan.com",
     "description": "The label of footer link with label=aoneahsan.com linking to https://aoneahsan.com"
   },
+  "link.item.label.The linux-cleanup project page": {
+    "message": "Page du projet linux-cleanup",
+    "description": "The label of footer link with label=The linux-cleanup project page linking to https://aoneahsan.com/projects/com.aoneahsan.linuxcleanup"
+  },
   "link.item.label.LinkedIn": {
     "message": "LinkedIn",
     "description": "The label of footer link with label=LinkedIn linking to https://linkedin.com/in/aoneahsan"

@@ -7,7 +7,20 @@ export interface BandData {
   band: Record<string, string>;
   footer: Record<string, string>;
   kind: Record<string, string>;
-  products: { id: string; name: string; category: string; liveUrl: string; card: string }[];
+  products: BandProduct[];
+}
+
+/** One roster row as the cards show it, in the order src/plugins/ecosystem.ts sets. */
+export interface BandProduct {
+  id: string;
+  name: string;
+  /** The name on the "Visit …" button. */
+  visitName: string;
+  kind: string;
+  /** One of the owner's main products: shown in the band before the footer. */
+  main: boolean;
+  liveUrl: string;
+  card: string;
 }
 
 /** Fills `{name}` placeholders (the website catalogue's single-brace form). */

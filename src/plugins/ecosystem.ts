@@ -16,8 +16,24 @@ export interface RosterProduct {
   readonly id: string;
   readonly name: string;
   readonly category: string;
+  /** The owner's own order (projects-finalization-record/ecosystem/README.md, "Two lists, two places"). */
+  readonly mainOrder?: number;
+  /** The name after "Visit" when it is not `name` (the portfolio's button names its address). */
+  readonly visitName?: string;
   readonly liveUrl: string;
   readonly facts: readonly { readonly id: string; readonly checked: string }[];
+}
+
+/** The one place this site orders the roster: main products by `mainOrder`, then the rest by id; never this one. */
+function ordered(rows: readonly RosterProduct[]): RosterProduct[] {
+  const order = (p: RosterProduct) => p.mainOrder ?? Infinity;
+  return rows.filter((p) => p.id !== CURRENT_PRODUCT_ID).sort((a, b) => (order(a) === order(b) ? a.id.localeCompare(b.id, 'en') : order(a) - order(b)));
+}
+
+/** The copy's `kind` key: the roster category, except the two rows whose category is not a reader's word. */
+function kindOf(p: RosterProduct): string {
+  if (p.id === 'aoneahsan-portfolio') return 'person';
+  return p.id === 'slackvault' ? 'slack-app' : p.category;
 }
 
 export default function ecosystemPages(context: LoadContext): Plugin {
@@ -25,7 +41,7 @@ export default function ecosystemPages(context: LoadContext): Plugin {
     name: 'ecosystem-pages',
     async contentLoaded({ actions }) {
       const read = (p: string) => JSON.parse(readFileSync(path.join(context.siteDir, p), 'utf8')) as Record<string, unknown>;
-      const roster = (read('src/data/ecosystem.json').products as RosterProduct[]).filter((p) => p.id !== CURRENT_PRODUCT_ID);
+      const roster = ordered(read('src/data/ecosystem.json').products as RosterProduct[]).map((p) => ({ ...p, kind: kindOf(p), visitName: p.visitName ?? p.name }));
       const copy = read(`src/data/ecosystem/${context.i18n.currentLocale}.json`) as {
         ecosystem: { band: Record<string, string>; footer: Record<string, string>; kind: Record<string, string>; products: Record<string, { card: string }> };
       };
@@ -34,7 +50,8 @@ export default function ecosystemPages(context: LoadContext): Plugin {
         band: e.band,
         footer: e.footer,
         kind: e.kind,
-        products: roster.map((p) => ({ id: p.id, name: p.name, category: p.category, liveUrl: p.liveUrl, card: e.products[p.id]?.card ?? '' })),
+        // `main` rows fill the band before the footer; /ecosystem lists them all.
+        products: roster.map((p) => ({ id: p.id, name: p.name, visitName: p.visitName, kind: p.kind, main: p.mainOrder !== undefined, liveUrl: p.liveUrl, card: e.products[p.id]?.card ?? '' })),
       });
       // Generated data is referenced as @site/… (never an absolute path, which would ship this machine's folders).
       const data = async (name: string, value: unknown) => aliasedSitePath(await actions.createData(name, JSON.stringify(value)), context.siteDir);
