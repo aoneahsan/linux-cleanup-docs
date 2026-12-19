@@ -12,7 +12,7 @@ In light mode the "More from Zaions" band took the theme's pale footer colour, s
 
 **Contract.** `src/test/seo-contract.test.ts` now requires the exact band order on every page, all rows in order on `/ecosystem/`, and the person record on the portfolio page. A swapped pair in `build/changelog/index.html`, a missing card on `build/ja/ecosystem/` and an app type on the `ur` portfolio page each fail it; restored, 45/45 pass.
 
-**Live proof.** pending deploy (gh-pages); send IndexNow for the 20 new URLs.
+**Live proof.** live 2026-12-19 (gh-pages); send IndexNow for the 20 new URLs.
 
 ## 2026-12-19 — aoneahsan/linux-cleanup-docs#1 (raise indexing odds, part 3): link to the aoneahsan.com project page
 
@@ -22,7 +22,7 @@ In light mode the "More from Zaions" band took the theme's pale footer colour, s
 
 **Contract.** `src/test/seo-contract.test.ts:28`, `:161-164` (`yarn test:seo`, chained after the build) requires the footer link on every page in every locale and refuses nofollow/ugc/sponsored. Replacing it in `build/ur/index.html` fails ("ur/index.html: no footer link to the project page", exit 1); restored, 43/43 pass.
 
-**Live proof.** pending deploy (gh-pages).
+**Live proof.** live 2026-12-19 (gh-pages).
 
 ## linux-cleanup-docs#1 (2026-12-18 boxes) + projects-finalization-record#2 (A, B) — docs home and cross-links · 2026-12-18
 
