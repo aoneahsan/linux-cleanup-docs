@@ -1,16 +1,16 @@
 ---
 sidebar_position: 6
 title: linux-cleanup と CleanMate
-description: "linux-cleanup と CleanMate の違い。それぞれの公式ページをもとに 2026-11-22 に確認。"
+description: "linux-cleanup と CleanMate の違い。それぞれの公式ページをもとに 2026-12-20 に確認。"
 ---
 
 # linux-cleanup と CleanMate
 
-*2026-11-22 に<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">CleanMate の公式ページ</a>で確認。*
+*2026-12-20 に<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">CleanMate の公式ページ</a>で確認。*
 
 **概要：**デスクトップアプリ、ターミナルアプリ、削除前の確認フローを備えた macOS と Ubuntu 向けのクリーナー。
 
-**先方の価格：**無料（<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>、2026-11-22 確認）。**こちらの価格：**コマンドラインは MIT ライセンスで無料です。デスクトップアプリのプランは[料金ページ](https://linux-cleanup.aoneahsan.com/ja/pricing)をご覧ください。
+**先方の価格：**無料（<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>、2026-12-20 確認）。**こちらの価格：**コマンドラインは MIT ライセンスで無料です。デスクトップアプリのプランは[料金ページ](https://linux-cleanup.aoneahsan.com/ja/pricing)をご覧ください。
 
 | | linux-cleanup | CleanMate |
 |---|---|---|

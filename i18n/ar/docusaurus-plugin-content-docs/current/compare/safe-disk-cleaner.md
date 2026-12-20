@@ -1,12 +1,12 @@
 ---
 sidebar_position: 11
 title: linux-cleanup وSafe Disk Cleaner
-description: "كيف يختلف linux-cleanup عن Safe Disk Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-11-22."
+description: "كيف يختلف linux-cleanup عن Safe Disk Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20."
 ---
 
 # linux-cleanup وSafe Disk Cleaner
 
-*آخر تحقق في 2026-11-22 مقابل <a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Safe Disk Cleaner</a>.*
+*آخر تحقق في 2026-12-20 مقابل <a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Safe Disk Cleaner</a>.*
 
 **ما هو:** تطبيق GTK 4 يشرح فئات القرص ويسأل قبل الحذف.
 

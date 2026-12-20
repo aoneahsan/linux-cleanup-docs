@@ -1,12 +1,12 @@
 ---
 sidebar_position: 7
 title: linux-cleanup وTuxCleaner
-description: "كيف يختلف linux-cleanup عن TuxCleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-11-22."
+description: "كيف يختلف linux-cleanup عن TuxCleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20."
 ---
 
 # linux-cleanup وTuxCleaner
 
-*آخر تحقق في 2026-11-22 مقابل <a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ TuxCleaner</a>.*
+*آخر تحقق في 2026-12-20 مقابل <a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ TuxCleaner</a>.*
 
 **ما هو:** سطر أوامر لنظام Linux للتنظيف وإلغاء تثبيت التطبيقات وتحليل القرص وعرض الحالة.
 

@@ -1,12 +1,12 @@
 ---
 sidebar_position: 3
 title: linux-cleanup と Stacer
-description: "linux-cleanup と Stacer の違い。それぞれの公式ページをもとに 2026-11-22 に確認。"
+description: "linux-cleanup と Stacer の違い。それぞれの公式ページをもとに 2026-12-20 に確認。"
 ---
 
 # linux-cleanup と Stacer
 
-*2026-11-22 に<a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">Stacer の公式ページ</a>で確認。*
+*2026-12-20 に<a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">Stacer の公式ページ</a>で確認。*
 
 **概要：**システムクリーナーを備えた Linux のシステムモニター兼最適化ツール。
 

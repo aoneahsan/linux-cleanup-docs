@@ -453,8 +453,8 @@
       },
       "rentparty": {
         "card": "Worth knowing: nobody has to play banker, because the game runs the bank itself.",
-        "title": "RentParty when the game has to stop for dinner",
-        "intro": "RentParty is a property-trading game that can be paused. Players can pass one phone around, play against CPU characters or open an online room.",
+        "title": "Rent Party when the game has to stop for dinner",
+        "intro": "Rent Party is a property-trading game that can be paused. Players can pass one phone around, play against CPU characters or open an online room.",
         "sections": [
           {
             "heading": "How many devices does it need?",

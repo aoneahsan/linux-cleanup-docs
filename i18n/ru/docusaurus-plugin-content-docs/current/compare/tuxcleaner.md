@@ -1,12 +1,12 @@
 ---
 sidebar_position: 7
 title: linux-cleanup и TuxCleaner
-description: "Чем отличаются linux-cleanup и TuxCleaner, по их собственным страницам, проверено 2026-11-22."
+description: "Чем отличаются linux-cleanup и TuxCleaner, по их собственным страницам, проверено 2026-12-20."
 ---
 
 # linux-cleanup и TuxCleaner
 
-*Проверено 2026-11-22 по <a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">странице TuxCleaner</a>.*
+*Проверено 2026-12-20 по <a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">странице TuxCleaner</a>.*
 
 **Что это:** CLI для Linux: очистка, удаление приложений, анализ диска и состояние системы.
 

@@ -1,12 +1,12 @@
 ---
 sidebar_position: 8
 title: linux-cleanup et Ubuntu Cleaner
-description: "Ce qui distingue linux-cleanup et Ubuntu Cleaner, d’après leurs propres pages, vérifié le 2026-11-22."
+description: "Ce qui distingue linux-cleanup et Ubuntu Cleaner, d’après leurs propres pages, vérifié le 2026-12-20."
 ---
 
 # linux-cleanup et Ubuntu Cleaner
 
-*Vérifié le 2026-11-22 sur la <a href="https://github.com/basantmandal/ubuntu-cleaner" target="_blank" rel="noopener noreferrer nofollow">page officielle de Ubuntu Cleaner</a>.*
+*Vérifié le 2026-12-20 sur la <a href="https://github.com/basantmandal/ubuntu-cleaner" target="_blank" rel="noopener noreferrer nofollow">page officielle de Ubuntu Cleaner</a>.*
 
 **Ce que c’est :** Un nettoyeur Bash pour Ubuntu, Debian et Linux Mint, avec maintenance des paquets et des caches de développement.
 

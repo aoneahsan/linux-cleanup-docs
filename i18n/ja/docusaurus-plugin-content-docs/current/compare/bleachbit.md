@@ -1,16 +1,16 @@
 ---
 sidebar_position: 2
 title: linux-cleanup と BleachBit
-description: "linux-cleanup と BleachBit の違い。それぞれの公式ページをもとに 2026-11-22 に確認。"
+description: "linux-cleanup と BleachBit の違い。それぞれの公式ページをもとに 2026-12-20 に確認。"
 ---
 
 # linux-cleanup と BleachBit
 
-*2026-11-22 に<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">BleachBit の公式ページ</a>で確認。*
+*2026-12-20 に<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">BleachBit の公式ページ</a>で確認。*
 
 **概要：**ディスク容量とプライバシーのためのオープンソースのクリーナー。グラフィカルなプレビューと CLI を備えています。
 
-**先方の価格：**無料（<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">出典</a>、2026-11-22 確認）。**こちらの価格：**コマンドラインは MIT ライセンスで無料です。デスクトップアプリのプランは[料金ページ](https://linux-cleanup.aoneahsan.com/ja/pricing)をご覧ください。
+**先方の価格：**無料（<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">出典</a>、2026-12-20 確認）。**こちらの価格：**コマンドラインは MIT ライセンスで無料です。デスクトップアプリのプランは[料金ページ](https://linux-cleanup.aoneahsan.com/ja/pricing)をご覧ください。
 
 | | linux-cleanup | BleachBit |
 |---|---|---|

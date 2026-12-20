@@ -1,12 +1,12 @@
 ---
 sidebar_position: 7
 title: linux-cleanup 与 TuxCleaner
-description: "linux-cleanup 与 TuxCleaner 有何不同，依据各自的页面，核对于 2026-11-22。"
+description: "linux-cleanup 与 TuxCleaner 有何不同，依据各自的页面，核对于 2026-12-20。"
 ---
 
 # linux-cleanup 与 TuxCleaner
 
-*2026-11-22 对照<a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">TuxCleaner 的官方页面</a>核对。*
+*2026-12-20 对照<a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">TuxCleaner 的官方页面</a>核对。*
 
 **是什么：**一款用于清理、卸载应用、磁盘分析和状态查看的 Linux 命令行工具。
 

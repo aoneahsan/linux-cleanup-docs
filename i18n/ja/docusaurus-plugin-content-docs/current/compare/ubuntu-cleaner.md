@@ -1,12 +1,12 @@
 ---
 sidebar_position: 8
 title: linux-cleanup と Ubuntu Cleaner
-description: "linux-cleanup と Ubuntu Cleaner の違い。それぞれの公式ページをもとに 2026-11-22 に確認。"
+description: "linux-cleanup と Ubuntu Cleaner の違い。それぞれの公式ページをもとに 2026-12-20 に確認。"
 ---
 
 # linux-cleanup と Ubuntu Cleaner
 
-*2026-11-22 に<a href="https://github.com/basantmandal/ubuntu-cleaner" target="_blank" rel="noopener noreferrer nofollow">Ubuntu Cleaner の公式ページ</a>で確認。*
+*2026-12-20 に<a href="https://github.com/basantmandal/ubuntu-cleaner" target="_blank" rel="noopener noreferrer nofollow">Ubuntu Cleaner の公式ページ</a>で確認。*
 
 **概要：**パッケージと開発用キャッシュの保守を行う、Ubuntu、Debian、Linux Mint 向けの Bash クリーナー。
 

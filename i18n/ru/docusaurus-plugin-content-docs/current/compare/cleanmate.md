@@ -1,16 +1,16 @@
 ---
 sidebar_position: 6
 title: linux-cleanup и CleanMate
-description: "Чем отличаются linux-cleanup и CleanMate, по их собственным страницам, проверено 2026-11-22."
+description: "Чем отличаются linux-cleanup и CleanMate, по их собственным страницам, проверено 2026-12-20."
 ---
 
 # linux-cleanup и CleanMate
 
-*Проверено 2026-11-22 по <a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">странице CleanMate</a>.*
+*Проверено 2026-12-20 по <a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">странице CleanMate</a>.*
 
 **Что это:** Очиститель для macOS и Ubuntu с настольным приложением, терминальным приложением и проверкой перед удалением.
 
-**Цена у них:** Бесплатно (<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">источник</a>, проверено 2026-11-22). **Цена здесь:** Командная строка бесплатна по лицензии MIT. Тарифы настольного приложения — на [странице цен](https://linux-cleanup.aoneahsan.com/ru/pricing).
+**Цена у них:** Бесплатно (<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">источник</a>, проверено 2026-12-20). **Цена здесь:** Командная строка бесплатна по лицензии MIT. Тарифы настольного приложения — на [странице цен](https://linux-cleanup.aoneahsan.com/ru/pricing).
 
 | | linux-cleanup | CleanMate |
 |---|---|---|

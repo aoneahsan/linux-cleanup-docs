@@ -1,12 +1,12 @@
 ---
 sidebar_position: 11
 title: linux-cleanup 与 Safe Disk Cleaner
-description: "linux-cleanup 与 Safe Disk Cleaner 有何不同，依据各自的页面，核对于 2026-11-22。"
+description: "linux-cleanup 与 Safe Disk Cleaner 有何不同，依据各自的页面，核对于 2026-12-20。"
 ---
 
 # linux-cleanup 与 Safe Disk Cleaner
 
-*2026-11-22 对照<a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">Safe Disk Cleaner 的官方页面</a>核对。*
+*2026-12-20 对照<a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">Safe Disk Cleaner 的官方页面</a>核对。*
 
 **是什么：**一款 GTK 4 应用，会解释磁盘类别并在删除前询问。
 

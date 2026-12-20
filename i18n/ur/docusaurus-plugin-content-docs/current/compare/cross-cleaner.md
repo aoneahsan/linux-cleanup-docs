@@ -1,16 +1,16 @@
 ---
 sidebar_position: 5
 title: linux-cleanup اور Cross Cleaner
-description: "linux-cleanup اور Cross Cleaner میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-11-22 کو جانچا گیا۔"
+description: "linux-cleanup اور Cross Cleaner میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔"
 ---
 
 # linux-cleanup اور Cross Cleaner
 
-*2026-11-22 کو <a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">Cross Cleaner کا اپنا صفحہ</a> سے جانچا گیا۔*
+*2026-12-20 کو <a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">Cross Cleaner کا اپنا صفحہ</a> سے جانچا گیا۔*
 
 **یہ کیا ہے:** ونڈو، ٹرمینل اور کمانڈ لائن ایڈیشنز والا کراس پلیٹ فارم کلینر۔
 
-**وہاں قیمت:** مفت (<a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>، جانچ 2026-11-22)۔ **یہاں قیمت:** کمانڈ لائن MIT لائسنس کے تحت مفت ہے۔ ڈیسک ٹاپ ایپ کے پلانز [قیمتوں کے صفحے](https://linux-cleanup.aoneahsan.com/ur/pricing) پر ہیں۔
+**وہاں قیمت:** مفت (<a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>، جانچ 2026-12-20)۔ **یہاں قیمت:** کمانڈ لائن MIT لائسنس کے تحت مفت ہے۔ ڈیسک ٹاپ ایپ کے پلانز [قیمتوں کے صفحے](https://linux-cleanup.aoneahsan.com/ur/pricing) پر ہیں۔
 
 | | linux-cleanup | Cross Cleaner |
 |---|---|---|

@@ -1,12 +1,12 @@
 ---
 sidebar_position: 3
 title: linux-cleanup e Stacer
-description: "Como linux-cleanup e Stacer diferem, pelas próprias páginas, conferido em 2026-11-22."
+description: "Como linux-cleanup e Stacer diferem, pelas próprias páginas, conferido em 2026-12-20."
 ---
 
 # linux-cleanup e Stacer
 
-*Conferido em 2026-11-22 com a <a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">página oficial do Stacer</a>.*
+*Conferido em 2026-12-20 com a <a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">página oficial do Stacer</a>.*
 
 **O que é:** Um monitor e otimizador de sistema para Linux com limpador incluído.
 

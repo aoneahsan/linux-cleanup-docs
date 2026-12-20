@@ -1,12 +1,12 @@
 ---
 sidebar_position: 11
 title: linux-cleanup と Safe Disk Cleaner
-description: "linux-cleanup と Safe Disk Cleaner の違い。それぞれの公式ページをもとに 2026-11-22 に確認。"
+description: "linux-cleanup と Safe Disk Cleaner の違い。それぞれの公式ページをもとに 2026-12-20 に確認。"
 ---
 
 # linux-cleanup と Safe Disk Cleaner
 
-*2026-11-22 に<a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">Safe Disk Cleaner の公式ページ</a>で確認。*
+*2026-12-20 に<a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">Safe Disk Cleaner の公式ページ</a>で確認。*
 
 **概要：**ディスクのカテゴリを説明し、削除の前に確認する GTK 4 アプリ。
 

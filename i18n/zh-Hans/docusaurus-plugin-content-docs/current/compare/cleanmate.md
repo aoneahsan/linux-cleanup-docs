@@ -1,16 +1,16 @@
 ---
 sidebar_position: 6
 title: linux-cleanup 与 CleanMate
-description: "linux-cleanup 与 CleanMate 有何不同，依据各自的页面，核对于 2026-11-22。"
+description: "linux-cleanup 与 CleanMate 有何不同，依据各自的页面，核对于 2026-12-20。"
 ---
 
 # linux-cleanup 与 CleanMate
 
-*2026-11-22 对照<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">CleanMate 的官方页面</a>核对。*
+*2026-12-20 对照<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">CleanMate 的官方页面</a>核对。*
 
 **是什么：**一款 macOS 和 Ubuntu 清理工具，有桌面应用、终端应用和“删除前先审核”流程。
 
-**对方价格：**免费（<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>、核实于 2026-11-22）。**本产品价格：**命令行按 MIT 许可证免费。桌面应用的套餐见[价格页面](https://linux-cleanup.aoneahsan.com/zh-Hans/pricing)。
+**对方价格：**免费（<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>、核实于 2026-12-20）。**本产品价格：**命令行按 MIT 许可证免费。桌面应用的套餐见[价格页面](https://linux-cleanup.aoneahsan.com/zh-Hans/pricing)。
 
 | | linux-cleanup | CleanMate |
 |---|---|---|

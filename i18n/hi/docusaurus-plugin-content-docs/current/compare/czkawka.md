@@ -1,12 +1,12 @@
 ---
 sidebar_position: 10
 title: linux-cleanup और Czkawka
-description: "linux-cleanup और Czkawka में क्या अंतर है, उनके अपने पेजों से, 2026-11-22 को जाँचा गया।"
+description: "linux-cleanup और Czkawka में क्या अंतर है, उनके अपने पेजों से, 2026-12-20 को जाँचा गया।"
 ---
 
 # linux-cleanup और Czkawka
 
-*2026-11-22 को <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">Czkawka का अपना पेज</a> से जाँचा गया।*
+*2026-12-20 को <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">Czkawka का अपना पेज</a> से जाँचा गया।*
 
 **यह क्या है:** डुप्लिकेट, ख़ाली फ़ोल्डर, मिलते-जुलते मीडिया और दूसरे कबाड़ ढूँढने वाली यूटिलिटी।
 

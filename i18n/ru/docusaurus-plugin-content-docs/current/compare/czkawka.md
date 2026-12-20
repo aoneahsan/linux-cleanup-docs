@@ -1,12 +1,12 @@
 ---
 sidebar_position: 10
 title: linux-cleanup и Czkawka
-description: "Чем отличаются linux-cleanup и Czkawka, по их собственным страницам, проверено 2026-11-22."
+description: "Чем отличаются linux-cleanup и Czkawka, по их собственным страницам, проверено 2026-12-20."
 ---
 
 # linux-cleanup и Czkawka
 
-*Проверено 2026-11-22 по <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">странице Czkawka</a>.*
+*Проверено 2026-12-20 по <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">странице Czkawka</a>.*
 
 **Что это:** Утилита для поиска дубликатов, пустых папок, похожих медиафайлов и прочего мусора.
 

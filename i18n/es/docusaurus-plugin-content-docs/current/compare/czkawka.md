@@ -1,12 +1,12 @@
 ---
 sidebar_position: 10
 title: linux-cleanup y Czkawka
-description: "En qué se diferencian linux-cleanup y Czkawka, según sus propias páginas, revisado el 2026-11-22."
+description: "En qué se diferencian linux-cleanup y Czkawka, según sus propias páginas, revisado el 2026-12-20."
 ---
 
 # linux-cleanup y Czkawka
 
-*Revisado el 2026-11-22 con la <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">página propia de Czkawka</a>.*
+*Revisado el 2026-12-20 con la <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">página propia de Czkawka</a>.*
 
 **Qué es:** Una utilidad para encontrar duplicados, carpetas vacías, medios similares y otro desorden.
 

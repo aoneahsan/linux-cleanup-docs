@@ -1,12 +1,12 @@
 ---
 sidebar_position: 7
 title: linux-cleanup と TuxCleaner
-description: "linux-cleanup と TuxCleaner の違い。それぞれの公式ページをもとに 2026-11-22 に確認。"
+description: "linux-cleanup と TuxCleaner の違い。それぞれの公式ページをもとに 2026-12-20 に確認。"
 ---
 
 # linux-cleanup と TuxCleaner
 
-*2026-11-22 に<a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">TuxCleaner の公式ページ</a>で確認。*
+*2026-12-20 に<a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">TuxCleaner の公式ページ</a>で確認。*
 
 **概要：**掃除、アプリのアンインストール、ディスク分析、状態確認のための Linux CLI。
 

@@ -1,12 +1,12 @@
 ---
 sidebar_position: 11
 title: linux-cleanup और Safe Disk Cleaner
-description: "linux-cleanup और Safe Disk Cleaner में क्या अंतर है, उनके अपने पेजों से, 2026-11-22 को जाँचा गया।"
+description: "linux-cleanup और Safe Disk Cleaner में क्या अंतर है, उनके अपने पेजों से, 2026-12-20 को जाँचा गया।"
 ---
 
 # linux-cleanup और Safe Disk Cleaner
 
-*2026-11-22 को <a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">Safe Disk Cleaner का अपना पेज</a> से जाँचा गया।*
+*2026-12-20 को <a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">Safe Disk Cleaner का अपना पेज</a> से जाँचा गया।*
 
 **यह क्या है:** GTK 4 ऐप जो डिस्क की श्रेणियाँ समझाता है और हटाने से पहले पूछता है।
 

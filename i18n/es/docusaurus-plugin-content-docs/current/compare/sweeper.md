@@ -1,12 +1,12 @@
 ---
 sidebar_position: 4
 title: linux-cleanup y Sweeper
-description: "En qué se diferencian linux-cleanup y Sweeper, según sus propias páginas, revisado el 2026-11-22."
+description: "En qué se diferencian linux-cleanup y Sweeper, según sus propias páginas, revisado el 2026-12-20."
 ---
 
 # linux-cleanup y Sweeper
 
-*Revisado el 2026-11-22 con la <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">página propia de Sweeper</a>.*
+*Revisado el 2026-12-20 con la <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">página propia de Sweeper</a>.*
 
 **Qué es:** Una utilidad de KDE para borrar cookies, cachés y otros rastros de uso.
 

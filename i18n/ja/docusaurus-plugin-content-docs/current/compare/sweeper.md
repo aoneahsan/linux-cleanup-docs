@@ -1,12 +1,12 @@
 ---
 sidebar_position: 4
 title: linux-cleanup と Sweeper
-description: "linux-cleanup と Sweeper の違い。それぞれの公式ページをもとに 2026-11-22 に確認。"
+description: "linux-cleanup と Sweeper の違い。それぞれの公式ページをもとに 2026-12-20 に確認。"
 ---
 
 # linux-cleanup と Sweeper
 
-*2026-11-22 に<a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">Sweeper の公式ページ</a>で確認。*
+*2026-12-20 に<a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">Sweeper の公式ページ</a>で確認。*
 
 **概要：**Cookie、キャッシュ、そのほかの利用の痕跡を消す KDE のユーティリティ。
 

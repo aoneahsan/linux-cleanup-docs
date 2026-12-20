@@ -1,12 +1,12 @@
 ---
 sidebar_position: 3
 title: linux-cleanup وStacer
-description: "كيف يختلف linux-cleanup عن Stacer، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-11-22."
+description: "كيف يختلف linux-cleanup عن Stacer، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20."
 ---
 
 # linux-cleanup وStacer
 
-*آخر تحقق في 2026-11-22 مقابل <a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Stacer</a>.*
+*آخر تحقق في 2026-12-20 مقابل <a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Stacer</a>.*
 
 **ما هو:** أداة لمراقبة نظام Linux وتحسينه مع منظّف للنظام.
 

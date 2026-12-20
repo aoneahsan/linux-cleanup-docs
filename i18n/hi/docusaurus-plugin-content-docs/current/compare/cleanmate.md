@@ -1,16 +1,16 @@
 ---
 sidebar_position: 6
 title: linux-cleanup और CleanMate
-description: "linux-cleanup और CleanMate में क्या अंतर है, उनके अपने पेजों से, 2026-11-22 को जाँचा गया।"
+description: "linux-cleanup और CleanMate में क्या अंतर है, उनके अपने पेजों से, 2026-12-20 को जाँचा गया।"
 ---
 
 # linux-cleanup और CleanMate
 
-*2026-11-22 को <a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">CleanMate का अपना पेज</a> से जाँचा गया।*
+*2026-12-20 को <a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">CleanMate का अपना पेज</a> से जाँचा गया।*
 
 **यह क्या है:** macOS और Ubuntu क्लीनर, डेस्कटॉप ऐप, टर्मिनल ऐप और हटाने से पहले समीक्षा वाले फ़्लो के साथ।
 
-**वहाँ कीमत:** मुफ़्त (<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">स्रोत</a>, जाँच 2026-11-22). **यहाँ कीमत:** कमांड लाइन MIT लाइसेंस के तहत मुफ़्त है। डेस्कटॉप ऐप के प्लान [कीमतों वाले पेज](https://linux-cleanup.aoneahsan.com/hi/pricing) पर हैं।
+**वहाँ कीमत:** मुफ़्त (<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">स्रोत</a>, जाँच 2026-12-20). **यहाँ कीमत:** कमांड लाइन MIT लाइसेंस के तहत मुफ़्त है। डेस्कटॉप ऐप के प्लान [कीमतों वाले पेज](https://linux-cleanup.aoneahsan.com/hi/pricing) पर हैं।
 
 | | linux-cleanup | CleanMate |
 |---|---|---|

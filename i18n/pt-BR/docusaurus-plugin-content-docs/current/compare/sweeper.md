@@ -1,12 +1,12 @@
 ---
 sidebar_position: 4
 title: linux-cleanup e Sweeper
-description: "Como linux-cleanup e Sweeper diferem, pelas próprias páginas, conferido em 2026-11-22."
+description: "Como linux-cleanup e Sweeper diferem, pelas próprias páginas, conferido em 2026-12-20."
 ---
 
 # linux-cleanup e Sweeper
 
-*Conferido em 2026-11-22 com a <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">página oficial do Sweeper</a>.*
+*Conferido em 2026-12-20 com a <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">página oficial do Sweeper</a>.*
 
 **O que é:** Um utilitário do KDE para apagar cookies, caches e outros rastros de uso.
 

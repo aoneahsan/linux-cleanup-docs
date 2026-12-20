@@ -1,12 +1,12 @@
 ---
 sidebar_position: 7
 title: linux-cleanup et TuxCleaner
-description: "Ce qui distingue linux-cleanup et TuxCleaner, d’après leurs propres pages, vérifié le 2026-11-22."
+description: "Ce qui distingue linux-cleanup et TuxCleaner, d’après leurs propres pages, vérifié le 2026-12-20."
 ---
 
 # linux-cleanup et TuxCleaner
 
-*Vérifié le 2026-11-22 sur la <a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">page officielle de TuxCleaner</a>.*
+*Vérifié le 2026-12-20 sur la <a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">page officielle de TuxCleaner</a>.*
 
 **Ce que c’est :** Une CLI Linux pour le nettoyage, la désinstallation d’applications, l’analyse du disque et l’état du système.
 

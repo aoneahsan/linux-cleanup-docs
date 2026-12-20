@@ -1,12 +1,12 @@
 ---
 sidebar_position: 11
 title: linux-cleanup и Safe Disk Cleaner
-description: "Чем отличаются linux-cleanup и Safe Disk Cleaner, по их собственным страницам, проверено 2026-11-22."
+description: "Чем отличаются linux-cleanup и Safe Disk Cleaner, по их собственным страницам, проверено 2026-12-20."
 ---
 
 # linux-cleanup и Safe Disk Cleaner
 
-*Проверено 2026-11-22 по <a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">странице Safe Disk Cleaner</a>.*
+*Проверено 2026-12-20 по <a href="https://github.com/cyb3rl00m/safe-disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">странице Safe Disk Cleaner</a>.*
 
 **Что это:** Приложение на GTK 4, которое объясняет категории диска и спрашивает перед удалением.
 

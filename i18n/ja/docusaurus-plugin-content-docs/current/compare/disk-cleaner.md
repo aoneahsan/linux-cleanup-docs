@@ -1,12 +1,12 @@
 ---
 sidebar_position: 9
 title: linux-cleanup と Disk Cleaner
-description: "linux-cleanup と Disk Cleaner の違い。それぞれの公式ページをもとに 2026-11-22 に確認。"
+description: "linux-cleanup と Disk Cleaner の違い。それぞれの公式ページをもとに 2026-12-20 に確認。"
 ---
 
 # linux-cleanup と Disk Cleaner
 
-*2026-11-22 に<a href="https://github.com/codechu/disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">Disk Cleaner の公式ページ</a>で確認。*
+*2026-12-20 に<a href="https://github.com/codechu/disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">Disk Cleaner の公式ページ</a>で確認。*
 
 **概要：**ディスクの可視化と掃除の提案を備えた Linux の GTK クリーナー。
 

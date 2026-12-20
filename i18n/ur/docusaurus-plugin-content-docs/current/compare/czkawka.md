@@ -1,12 +1,12 @@
 ---
 sidebar_position: 10
 title: linux-cleanup اور Czkawka
-description: "linux-cleanup اور Czkawka میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-11-22 کو جانچا گیا۔"
+description: "linux-cleanup اور Czkawka میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔"
 ---
 
 # linux-cleanup اور Czkawka
 
-*2026-11-22 کو <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">Czkawka کا اپنا صفحہ</a> سے جانچا گیا۔*
+*2026-12-20 کو <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">Czkawka کا اپنا صفحہ</a> سے جانچا گیا۔*
 
 **یہ کیا ہے:** ڈپلیکیٹس، خالی فولڈرز، ملتے جلتے میڈیا اور دوسری بے ترتیبی ڈھونڈنے والی یوٹیلٹی۔
 

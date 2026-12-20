@@ -1,12 +1,12 @@
 ---
 sidebar_position: 3
 title: linux-cleanup et Stacer
-description: "Ce qui distingue linux-cleanup et Stacer, d’après leurs propres pages, vérifié le 2026-11-22."
+description: "Ce qui distingue linux-cleanup et Stacer, d’après leurs propres pages, vérifié le 2026-12-20."
 ---
 
 # linux-cleanup et Stacer
 
-*Vérifié le 2026-11-22 sur la <a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">page officielle de Stacer</a>.*
+*Vérifié le 2026-12-20 sur la <a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">page officielle de Stacer</a>.*
 
 **Ce que c’est :** Un moniteur et optimiseur système pour Linux, avec un nettoyeur.
 

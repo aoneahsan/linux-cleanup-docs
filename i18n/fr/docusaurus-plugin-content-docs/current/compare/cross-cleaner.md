@@ -1,16 +1,16 @@
 ---
 sidebar_position: 5
 title: linux-cleanup et Cross Cleaner
-description: "Ce qui distingue linux-cleanup et Cross Cleaner, d’après leurs propres pages, vérifié le 2026-11-22."
+description: "Ce qui distingue linux-cleanup et Cross Cleaner, d’après leurs propres pages, vérifié le 2026-12-20."
 ---
 
 # linux-cleanup et Cross Cleaner
 
-*Vérifié le 2026-11-22 sur la <a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">page officielle de Cross Cleaner</a>.*
+*Vérifié le 2026-12-20 sur la <a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">page officielle de Cross Cleaner</a>.*
 
 **Ce que c’est :** Un nettoyeur multiplateforme avec des éditions fenêtrée, terminal et ligne de commande.
 
-**Prix chez lui :** Gratuit (<a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">source</a>, vérifié le 2026-11-22). **Prix ici :** La ligne de commande est gratuite sous licence MIT. Les offres de l’application de bureau figurent sur la [page des tarifs](https://linux-cleanup.aoneahsan.com/fr/pricing).
+**Prix chez lui :** Gratuit (<a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">source</a>, vérifié le 2026-12-20). **Prix ici :** La ligne de commande est gratuite sous licence MIT. Les offres de l’application de bureau figurent sur la [page des tarifs](https://linux-cleanup.aoneahsan.com/fr/pricing).
 
 | | linux-cleanup | Cross Cleaner |
 |---|---|---|

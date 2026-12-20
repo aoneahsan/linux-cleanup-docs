@@ -1,12 +1,12 @@
 ---
 sidebar_position: 3
 title: linux-cleanup اور Stacer
-description: "linux-cleanup اور Stacer میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-11-22 کو جانچا گیا۔"
+description: "linux-cleanup اور Stacer میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔"
 ---
 
 # linux-cleanup اور Stacer
 
-*2026-11-22 کو <a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">Stacer کا اپنا صفحہ</a> سے جانچا گیا۔*
+*2026-12-20 کو <a href="https://stacer.quentium.fr/" target="_blank" rel="noopener noreferrer nofollow">Stacer کا اپنا صفحہ</a> سے جانچا گیا۔*
 
 **یہ کیا ہے:** سسٹم کلینر والا Linux سسٹم مانیٹر اور آپٹیمائزر۔
 

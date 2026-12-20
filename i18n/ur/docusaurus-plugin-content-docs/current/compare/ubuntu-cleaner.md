@@ -1,12 +1,12 @@
 ---
 sidebar_position: 8
 title: linux-cleanup اور Ubuntu Cleaner
-description: "linux-cleanup اور Ubuntu Cleaner میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-11-22 کو جانچا گیا۔"
+description: "linux-cleanup اور Ubuntu Cleaner میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔"
 ---
 
 # linux-cleanup اور Ubuntu Cleaner
 
-*2026-11-22 کو <a href="https://github.com/basantmandal/ubuntu-cleaner" target="_blank" rel="noopener noreferrer nofollow">Ubuntu Cleaner کا اپنا صفحہ</a> سے جانچا گیا۔*
+*2026-12-20 کو <a href="https://github.com/basantmandal/ubuntu-cleaner" target="_blank" rel="noopener noreferrer nofollow">Ubuntu Cleaner کا اپنا صفحہ</a> سے جانچا گیا۔*
 
 **یہ کیا ہے:** Ubuntu، Debian اور Linux Mint کے لیے Bash کلینر، پیکیج اور ڈیولپر کیش کی دیکھ بھال کے ساتھ۔
 

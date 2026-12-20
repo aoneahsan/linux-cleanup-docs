@@ -1,12 +1,12 @@
 ---
 sidebar_position: 8
 title: linux-cleanup 与 Ubuntu Cleaner
-description: "linux-cleanup 与 Ubuntu Cleaner 有何不同，依据各自的页面，核对于 2026-11-22。"
+description: "linux-cleanup 与 Ubuntu Cleaner 有何不同，依据各自的页面，核对于 2026-12-20。"
 ---
 
 # linux-cleanup 与 Ubuntu Cleaner
 
-*2026-11-22 对照<a href="https://github.com/basantmandal/ubuntu-cleaner" target="_blank" rel="noopener noreferrer nofollow">Ubuntu Cleaner 的官方页面</a>核对。*
+*2026-12-20 对照<a href="https://github.com/basantmandal/ubuntu-cleaner" target="_blank" rel="noopener noreferrer nofollow">Ubuntu Cleaner 的官方页面</a>核对。*
 
 **是什么：**一款面向 Ubuntu、Debian 和 Linux Mint 的 Bash 清理工具，可维护软件包和开发者缓存。
 

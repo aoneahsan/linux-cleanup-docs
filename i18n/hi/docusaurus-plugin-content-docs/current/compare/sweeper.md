@@ -1,12 +1,12 @@
 ---
 sidebar_position: 4
 title: linux-cleanup और Sweeper
-description: "linux-cleanup और Sweeper में क्या अंतर है, उनके अपने पेजों से, 2026-11-22 को जाँचा गया।"
+description: "linux-cleanup और Sweeper में क्या अंतर है, उनके अपने पेजों से, 2026-12-20 को जाँचा गया।"
 ---
 
 # linux-cleanup और Sweeper
 
-*2026-11-22 को <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">Sweeper का अपना पेज</a> से जाँचा गया।*
+*2026-12-20 को <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">Sweeper का अपना पेज</a> से जाँचा गया।*
 
 **यह क्या है:** कुकीज़, कैश और दूसरे उपयोग-निशान साफ़ करने वाली KDE यूटिलिटी।
 

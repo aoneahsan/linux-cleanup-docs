@@ -1,16 +1,16 @@
 ---
 sidebar_position: 5
 title: linux-cleanup وCross Cleaner
-description: "كيف يختلف linux-cleanup عن Cross Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-11-22."
+description: "كيف يختلف linux-cleanup عن Cross Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20."
 ---
 
 # linux-cleanup وCross Cleaner
 
-*آخر تحقق في 2026-11-22 مقابل <a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Cross Cleaner</a>.*
+*آخر تحقق في 2026-12-20 مقابل <a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Cross Cleaner</a>.*
 
 **ما هو:** أداة تنظيف متعددة المنصات بإصدارات نافذة وطرفية وسطر أوامر.
 
-**السعر هناك:** مجاني (<a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>، تحقّق 2026-11-22). **السعر هنا:** سطر الأوامر مجاني بترخيص MIT. وخطط تطبيق سطح المكتب في [صفحة الأسعار](https://linux-cleanup.aoneahsan.com/ar/pricing).
+**السعر هناك:** مجاني (<a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>، تحقّق 2026-12-20). **السعر هنا:** سطر الأوامر مجاني بترخيص MIT. وخطط تطبيق سطح المكتب في [صفحة الأسعار](https://linux-cleanup.aoneahsan.com/ar/pricing).
 
 | | linux-cleanup | Cross Cleaner |
 |---|---|---|

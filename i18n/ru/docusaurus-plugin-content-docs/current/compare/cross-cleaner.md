@@ -1,16 +1,16 @@
 ---
 sidebar_position: 5
 title: linux-cleanup и Cross Cleaner
-description: "Чем отличаются linux-cleanup и Cross Cleaner, по их собственным страницам, проверено 2026-11-22."
+description: "Чем отличаются linux-cleanup и Cross Cleaner, по их собственным страницам, проверено 2026-12-20."
 ---
 
 # linux-cleanup и Cross Cleaner
 
-*Проверено 2026-11-22 по <a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">странице Cross Cleaner</a>.*
+*Проверено 2026-12-20 по <a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">странице Cross Cleaner</a>.*
 
 **Что это:** Кроссплатформенный очиститель с оконной, терминальной и консольной версиями.
 
-**Цена у них:** Бесплатно (<a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">источник</a>, проверено 2026-11-22). **Цена здесь:** Командная строка бесплатна по лицензии MIT. Тарифы настольного приложения — на [странице цен](https://linux-cleanup.aoneahsan.com/ru/pricing).
+**Цена у них:** Бесплатно (<a href="https://cross-cleaner.github.io/" target="_blank" rel="noopener noreferrer nofollow">источник</a>, проверено 2026-12-20). **Цена здесь:** Командная строка бесплатна по лицензии MIT. Тарифы настольного приложения — на [странице цен](https://linux-cleanup.aoneahsan.com/ru/pricing).
 
 | | linux-cleanup | Cross Cleaner |
 |---|---|---|

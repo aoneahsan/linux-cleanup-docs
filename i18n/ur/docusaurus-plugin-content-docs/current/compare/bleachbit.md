@@ -1,16 +1,16 @@
 ---
 sidebar_position: 2
 title: linux-cleanup اور BleachBit
-description: "linux-cleanup اور BleachBit میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-11-22 کو جانچا گیا۔"
+description: "linux-cleanup اور BleachBit میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔"
 ---
 
 # linux-cleanup اور BleachBit
 
-*2026-11-22 کو <a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">BleachBit کا اپنا صفحہ</a> سے جانچا گیا۔*
+*2026-12-20 کو <a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">BleachBit کا اپنا صفحہ</a> سے جانچا گیا۔*
 
 **یہ کیا ہے:** ڈسک کی جگہ اور پرائیویسی کے لیے اوپن سورس کلینر، گرافیکل پری ویو اور CLI کے ساتھ۔
 
-**وہاں قیمت:** مفت (<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>، جانچ 2026-11-22)۔ **یہاں قیمت:** کمانڈ لائن MIT لائسنس کے تحت مفت ہے۔ ڈیسک ٹاپ ایپ کے پلانز [قیمتوں کے صفحے](https://linux-cleanup.aoneahsan.com/ur/pricing) پر ہیں۔
+**وہاں قیمت:** مفت (<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>، جانچ 2026-12-20)۔ **یہاں قیمت:** کمانڈ لائن MIT لائسنس کے تحت مفت ہے۔ ڈیسک ٹاپ ایپ کے پلانز [قیمتوں کے صفحے](https://linux-cleanup.aoneahsan.com/ur/pricing) پر ہیں۔
 
 | | linux-cleanup | BleachBit |
 |---|---|---|

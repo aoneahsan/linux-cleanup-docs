@@ -1,12 +1,12 @@
 ---
 sidebar_position: 10
 title: linux-cleanup と Czkawka
-description: "linux-cleanup と Czkawka の違い。それぞれの公式ページをもとに 2026-11-22 に確認。"
+description: "linux-cleanup と Czkawka の違い。それぞれの公式ページをもとに 2026-12-20 に確認。"
 ---
 
 # linux-cleanup と Czkawka
 
-*2026-11-22 に<a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">Czkawka の公式ページ</a>で確認。*
+*2026-12-20 に<a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">Czkawka の公式ページ</a>で確認。*
 
 **概要：**重複ファイル、空のフォルダー、似たメディアなどを見つけるユーティリティ。
 

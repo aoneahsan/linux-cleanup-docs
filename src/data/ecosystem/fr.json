@@ -454,8 +454,8 @@
       },
       "rentparty": {
         "card": "Bon à savoir : personne n'a à tenir la banque, le jeu s'en charge lui-même.",
-        "title": "RentParty quand il faut s’arrêter pour dîner",
-        "intro": "RentParty est un jeu d’échange de propriétés que l’on peut mettre en pause. On peut se passer un téléphone, jouer contre des personnages gérés par l’ordinateur ou ouvrir un salon en ligne.",
+        "title": "Rent Party quand il faut s’arrêter pour dîner",
+        "intro": "Rent Party est un jeu d’échange de propriétés que l’on peut mettre en pause. On peut se passer un téléphone, jouer contre des personnages gérés par l’ordinateur ou ouvrir un salon en ligne.",
         "sections": [
           {
             "heading": "Combien d’appareils faut-il ?",

@@ -1,12 +1,12 @@
 ---
 sidebar_position: 7
 title: linux-cleanup और TuxCleaner
-description: "linux-cleanup और TuxCleaner में क्या अंतर है, उनके अपने पेजों से, 2026-11-22 को जाँचा गया।"
+description: "linux-cleanup और TuxCleaner में क्या अंतर है, उनके अपने पेजों से, 2026-12-20 को जाँचा गया।"
 ---
 
 # linux-cleanup और TuxCleaner
 
-*2026-11-22 को <a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">TuxCleaner का अपना पेज</a> से जाँचा गया।*
+*2026-12-20 को <a href="https://github.com/debba/tuxcleaner" target="_blank" rel="noopener noreferrer nofollow">TuxCleaner का अपना पेज</a> से जाँचा गया।*
 
 **यह क्या है:** सफ़ाई, ऐप अनइंस्टॉल, डिस्क विश्लेषण और स्थिति के लिए Linux CLI।
 

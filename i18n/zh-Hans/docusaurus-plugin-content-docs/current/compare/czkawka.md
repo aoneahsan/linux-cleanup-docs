@@ -1,12 +1,12 @@
 ---
 sidebar_position: 10
 title: linux-cleanup 与 Czkawka
-description: "linux-cleanup 与 Czkawka 有何不同，依据各自的页面，核对于 2026-11-22。"
+description: "linux-cleanup 与 Czkawka 有何不同，依据各自的页面，核对于 2026-12-20。"
 ---
 
 # linux-cleanup 与 Czkawka
 
-*2026-11-22 对照<a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">Czkawka 的官方页面</a>核对。*
+*2026-12-20 对照<a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">Czkawka 的官方页面</a>核对。*
 
 **是什么：**一款查找重复文件、空文件夹、相似媒体和其他杂物的工具。
 

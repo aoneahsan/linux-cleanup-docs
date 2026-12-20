@@ -1,12 +1,12 @@
 ---
 sidebar_position: 4
 title: linux-cleanup 与 Sweeper
-description: "linux-cleanup 与 Sweeper 有何不同，依据各自的页面，核对于 2026-11-22。"
+description: "linux-cleanup 与 Sweeper 有何不同，依据各自的页面，核对于 2026-12-20。"
 ---
 
 # linux-cleanup 与 Sweeper
 
-*2026-11-22 对照<a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">Sweeper 的官方页面</a>核对。*
+*2026-12-20 对照<a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">Sweeper 的官方页面</a>核对。*
 
 **是什么：**一款用于清除 Cookie、缓存和其他使用痕迹的 KDE 工具。
 

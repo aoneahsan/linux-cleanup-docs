@@ -1,16 +1,16 @@
 ---
 sidebar_position: 6
 title: linux-cleanup y CleanMate
-description: "En qué se diferencian linux-cleanup y CleanMate, según sus propias páginas, revisado el 2026-11-22."
+description: "En qué se diferencian linux-cleanup y CleanMate, según sus propias páginas, revisado el 2026-12-20."
 ---
 
 # linux-cleanup y CleanMate
 
-*Revisado el 2026-11-22 con la <a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">página propia de CleanMate</a>.*
+*Revisado el 2026-12-20 con la <a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">página propia de CleanMate</a>.*
 
 **Qué es:** Un limpiador para macOS y Ubuntu con aplicación de escritorio, aplicación de terminal y un flujo de revisión antes de eliminar.
 
-**Precio allí:** Gratis (<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">fuente</a>, revisado el 2026-11-22). **Precio aquí:** La línea de comandos es gratuita bajo la licencia MIT. Los planes de la aplicación de escritorio están en la [página de precios](https://linux-cleanup.aoneahsan.com/es/pricing).
+**Precio allí:** Gratis (<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">fuente</a>, revisado el 2026-12-20). **Precio aquí:** La línea de comandos es gratuita bajo la licencia MIT. Los planes de la aplicación de escritorio están en la [página de precios](https://linux-cleanup.aoneahsan.com/es/pricing).
 
 | | linux-cleanup | CleanMate |
 |---|---|---|

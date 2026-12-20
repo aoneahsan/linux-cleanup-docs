@@ -1,16 +1,16 @@
 ---
 sidebar_position: 2
 title: linux-cleanup и BleachBit
-description: "Чем отличаются linux-cleanup и BleachBit, по их собственным страницам, проверено 2026-11-22."
+description: "Чем отличаются linux-cleanup и BleachBit, по их собственным страницам, проверено 2026-12-20."
 ---
 
 # linux-cleanup и BleachBit
 
-*Проверено 2026-11-22 по <a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">странице BleachBit</a>.*
+*Проверено 2026-12-20 по <a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">странице BleachBit</a>.*
 
 **Что это:** Открытый очиститель для места на диске и приватности, с графическим предпросмотром и CLI.
 
-**Цена у них:** Бесплатно (<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">источник</a>, проверено 2026-11-22). **Цена здесь:** Командная строка бесплатна по лицензии MIT. Тарифы настольного приложения — на [странице цен](https://linux-cleanup.aoneahsan.com/ru/pricing).
+**Цена у них:** Бесплатно (<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">источник</a>, проверено 2026-12-20). **Цена здесь:** Командная строка бесплатна по лицензии MIT. Тарифы настольного приложения — на [странице цен](https://linux-cleanup.aoneahsan.com/ru/pricing).
 
 | | linux-cleanup | BleachBit |
 |---|---|---|

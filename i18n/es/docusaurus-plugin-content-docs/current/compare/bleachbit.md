@@ -1,16 +1,16 @@
 ---
 sidebar_position: 2
 title: linux-cleanup y BleachBit
-description: "En qué se diferencian linux-cleanup y BleachBit, según sus propias páginas, revisado el 2026-11-22."
+description: "En qué se diferencian linux-cleanup y BleachBit, según sus propias páginas, revisado el 2026-12-20."
 ---
 
 # linux-cleanup y BleachBit
 
-*Revisado el 2026-11-22 con la <a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">página propia de BleachBit</a>.*
+*Revisado el 2026-12-20 con la <a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">página propia de BleachBit</a>.*
 
 **Qué es:** Un limpiador de código abierto para espacio en disco y privacidad, con vista previa gráfica y CLI.
 
-**Precio allí:** Gratis (<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">fuente</a>, revisado el 2026-11-22). **Precio aquí:** La línea de comandos es gratuita bajo la licencia MIT. Los planes de la aplicación de escritorio están en la [página de precios](https://linux-cleanup.aoneahsan.com/es/pricing).
+**Precio allí:** Gratis (<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">fuente</a>, revisado el 2026-12-20). **Precio aquí:** La línea de comandos es gratuita bajo la licencia MIT. Los planes de la aplicación de escritorio están en la [página de precios](https://linux-cleanup.aoneahsan.com/es/pricing).
 
 | | linux-cleanup | BleachBit |
 |---|---|---|

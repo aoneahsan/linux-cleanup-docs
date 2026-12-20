@@ -1,12 +1,12 @@
 ---
 sidebar_position: 9
 title: linux-cleanup وDisk Cleaner
-description: "كيف يختلف linux-cleanup عن Disk Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-11-22."
+description: "كيف يختلف linux-cleanup عن Disk Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20."
 ---
 
 # linux-cleanup وDisk Cleaner
 
-*آخر تحقق في 2026-11-22 مقابل <a href="https://github.com/codechu/disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Disk Cleaner</a>.*
+*آخر تحقق في 2026-12-20 مقابل <a href="https://github.com/codechu/disk-cleaner" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Disk Cleaner</a>.*
 
 **ما هو:** أداة تنظيف GTK لنظام Linux مع تصوّرات للقرص ومهام تنظيف مقترحة.
 

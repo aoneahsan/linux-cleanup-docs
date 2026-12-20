@@ -1,12 +1,12 @@
 ---
 sidebar_position: 4
 title: linux-cleanup وSweeper
-description: "كيف يختلف linux-cleanup عن Sweeper، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-11-22."
+description: "كيف يختلف linux-cleanup عن Sweeper، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20."
 ---
 
 # linux-cleanup وSweeper
 
-*آخر تحقق في 2026-11-22 مقابل <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Sweeper</a>.*
+*آخر تحقق في 2026-12-20 مقابل <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Sweeper</a>.*
 
 **ما هو:** أداة من KDE لمسح ملفات تعريف الارتباط وذاكرات التخزين المؤقت وآثار الاستخدام الأخرى.
 

@@ -1,16 +1,16 @@
 ---
 sidebar_position: 6
 title: linux-cleanup وCleanMate
-description: "كيف يختلف linux-cleanup عن CleanMate، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-11-22."
+description: "كيف يختلف linux-cleanup عن CleanMate، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20."
 ---
 
 # linux-cleanup وCleanMate
 
-*آخر تحقق في 2026-11-22 مقابل <a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ CleanMate</a>.*
+*آخر تحقق في 2026-12-20 مقابل <a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ CleanMate</a>.*
 
 **ما هو:** أداة تنظيف لنظامي macOS وUbuntu مع تطبيق سطح مكتب وتطبيق طرفية ومسار مراجعة قبل الحذف.
 
-**السعر هناك:** مجاني (<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>، تحقّق 2026-11-22). **السعر هنا:** سطر الأوامر مجاني بترخيص MIT. وخطط تطبيق سطح المكتب في [صفحة الأسعار](https://linux-cleanup.aoneahsan.com/ar/pricing).
+**السعر هناك:** مجاني (<a href="https://cleanmate.homielab.com/" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>، تحقّق 2026-12-20). **السعر هنا:** سطر الأوامر مجاني بترخيص MIT. وخطط تطبيق سطح المكتب في [صفحة الأسعار](https://linux-cleanup.aoneahsan.com/ar/pricing).
 
 | | linux-cleanup | CleanMate |
 |---|---|---|

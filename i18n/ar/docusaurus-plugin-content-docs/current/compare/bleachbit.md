@@ -1,16 +1,16 @@
 ---
 sidebar_position: 2
 title: linux-cleanup وBleachBit
-description: "كيف يختلف linux-cleanup عن BleachBit، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-11-22."
+description: "كيف يختلف linux-cleanup عن BleachBit، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20."
 ---
 
 # linux-cleanup وBleachBit
 
-*آخر تحقق في 2026-11-22 مقابل <a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ BleachBit</a>.*
+*آخر تحقق في 2026-12-20 مقابل <a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ BleachBit</a>.*
 
 **ما هو:** أداة تنظيف مفتوحة المصدر لمساحة القرص والخصوصية، مع معاينة رسومية وسطر أوامر.
 
-**السعر هناك:** مجاني (<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>، تحقّق 2026-11-22). **السعر هنا:** سطر الأوامر مجاني بترخيص MIT. وخطط تطبيق سطح المكتب في [صفحة الأسعار](https://linux-cleanup.aoneahsan.com/ar/pricing).
+**السعر هناك:** مجاني (<a href="https://www.bleachbit.org/features" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>، تحقّق 2026-12-20). **السعر هنا:** سطر الأوامر مجاني بترخيص MIT. وخطط تطبيق سطح المكتب في [صفحة الأسعار](https://linux-cleanup.aoneahsan.com/ar/pricing).
 
 | | linux-cleanup | BleachBit |
 |---|---|---|

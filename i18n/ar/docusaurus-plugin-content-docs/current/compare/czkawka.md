@@ -1,12 +1,12 @@
 ---
 sidebar_position: 10
 title: linux-cleanup وCzkawka
-description: "كيف يختلف linux-cleanup عن Czkawka، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-11-22."
+description: "كيف يختلف linux-cleanup عن Czkawka، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20."
 ---
 
 # linux-cleanup وCzkawka
 
-*آخر تحقق في 2026-11-22 مقابل <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Czkawka</a>.*
+*آخر تحقق في 2026-12-20 مقابل <a href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer nofollow">الصفحة الرسمية لـ Czkawka</a>.*
 
 **ما هو:** أداة للعثور على الملفات المكرّرة والمجلدات الفارغة والوسائط المتشابهة وغيرها من الفوضى.
 

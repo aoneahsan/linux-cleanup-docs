@@ -1,12 +1,12 @@
 ---
 sidebar_position: 4
 title: linux-cleanup и Sweeper
-description: "Чем отличаются linux-cleanup и Sweeper, по их собственным страницам, проверено 2026-11-22."
+description: "Чем отличаются linux-cleanup и Sweeper, по их собственным страницам, проверено 2026-12-20."
 ---
 
 # linux-cleanup и Sweeper
 
-*Проверено 2026-11-22 по <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">странице Sweeper</a>.*
+*Проверено 2026-12-20 по <a href="https://apps.kde.org/en-gb/sweeper/" target="_blank" rel="noopener noreferrer nofollow">странице Sweeper</a>.*
 
 **Что это:** Утилита KDE для удаления cookie, кэша и других следов работы.
 
