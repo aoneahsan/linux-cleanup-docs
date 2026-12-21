@@ -130,3 +130,9 @@ Work in the main context window. Never start a custom `aoneahsan-ccca-*` sub-age
 this Claude Code or Codex session, in his own typed words; one approval covers that session only and a new session
 asks again. Never a default sub-agent, approved or not: default sub-agents cannot reach the custom skills.
 Law: `~/.claude/rules/subagent-orchestration.md`.
+
+## Owner-typed exceptions
+
+| Date | His words (verbatim) | Thing | Exception |
+| --- | --- | --- | --- |
+| 2026-12-21 | "DEPLOY EACH AS YOU FINISH IT AS BEST AS POSSIBLE, I APPROVE" | The long home pages (site and docs home, 3,000+ words) written in the SEO + AEO programme on 21 December 2026 (projects-finalization-record#4, `seo-aeo-fix/home-content-brief.md`) | GATE 4 (owner sign-off before publishing new reader-facing words) is waived for these home pages: each deploys as it is finished. Approved words elsewhere stay as they are. |
