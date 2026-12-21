@@ -95,3 +95,10 @@ curl -s https://linux-cleanup-docs.aoneahsan.com/faq/ | grep -c '"FAQPage"'
 curl -s https://linux-cleanup-docs.aoneahsan.com/tags/bashrc/ | grep -o 'http-equiv="refresh"[^>]*>'
 curl -s https://linux-cleanup-docs.aoneahsan.com/sitemap.xml | grep -c '/tags/\|/search/'    # 0
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 1020 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
