@@ -10,7 +10,7 @@ last_update:
 
 # linux-cleanup
 
-**This is the manual for linux-cleanup, a Bash command-line tool that removes regenerable caches, logs and
+linux-cleanup shows cache paths and their limits before a real removal. **This is the manual for linux-cleanup, a Bash command-line tool that removes regenerable caches, logs and
 leftovers on Linux, and for the desktop app that runs its all-safe cleanup in a window.** The tool deletes
 files for good, so these pages are written for the moment before a real run: when you want to know which
 paths a mode will visit, what it refuses to touch, and what the report records afterwards.

@@ -10,7 +10,7 @@ last_update:
 
 # linux-cleanup
 
-**Este es el manual de linux-cleanup, una herramienta de línea de comandos en Bash que elimina cachés regenerables, registros y restos en Linux, y de la app de escritorio que ejecuta su limpieza all-safe en una ventana.** La herramienta borra archivos para siempre, así que estas páginas están escritas para el momento previo a una ejecución real: cuando quieres saber qué rutas visitará un modo, qué se niega a tocar y qué registra el informe después.
+linux-cleanup muestra las rutas de caché y sus límites antes de una eliminación real. **Este es el manual de linux-cleanup, una herramienta de línea de comandos en Bash que elimina cachés regenerables, registros y restos en Linux, y de la app de escritorio que ejecuta su limpieza all-safe en una ventana.** La herramienta borra archivos para siempre, así que estas páginas están escritas para el momento previo a una ejecución real: cuando quieres saber qué rutas visitará un modo, qué se niega a tocar y qué registra el informe después.
 
 La documentación es para quien lo ejecuta en su propio equipo o en un servidor: desarrolladores cuyas cachés de Gradle, pnpm o Playwright han crecido, administradores que programan una ejecución all-safe semanal con cron y personas que descargaron la app de escritorio y quieren leer las reglas que sigue. Cada página describe la CLI y la app de escritorio publicadas, nunca código sin publicar.
 

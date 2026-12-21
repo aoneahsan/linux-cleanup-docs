@@ -10,7 +10,7 @@ last_update:
 
 # linux-cleanup
 
-**Voici le manuel de linux-cleanup, un outil en ligne de commande écrit en Bash qui supprime les caches régénérables, les journaux et les restes sous Linux, et de l'application de bureau qui lance son nettoyage all-safe dans une fenêtre.** L'outil efface des fichiers pour de bon ; ces pages sont donc écrites pour le moment qui précède une vraie exécution : quand vous voulez savoir quels chemins un mode va parcourir, ce qu'il refuse de toucher et ce que le rapport consigne ensuite.
+linux-cleanup montre les chemins de cache et leurs limites avant toute suppression réelle. **Voici le manuel de linux-cleanup, un outil en ligne de commande écrit en Bash qui supprime les caches régénérables, les journaux et les restes sous Linux, et de l'application de bureau qui lance son nettoyage all-safe dans une fenêtre.** L'outil efface des fichiers pour de bon ; ces pages sont donc écrites pour le moment qui précède une vraie exécution : quand vous voulez savoir quels chemins un mode va parcourir, ce qu'il refuse de toucher et ce que le rapport consigne ensuite.
 
 La documentation s'adresse à quiconque l'exécute sur sa propre machine ou sur un serveur : les développeurs dont les caches Gradle, pnpm ou Playwright ont grossi, les administrateurs qui planifient une exécution all-safe hebdomadaire avec cron, et les personnes qui ont téléchargé l'application de bureau et veulent lire les règles qu'elle suit. Chaque page décrit la CLI et l'application de bureau publiées, jamais du code non publié.
 

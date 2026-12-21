@@ -23,6 +23,8 @@ import { isOwnedLink } from '../data/linkLaw';
 
 const ROOT = path.resolve(__dirname, '../..');
 const BUILD = path.join(ROOT, 'build');
+/** The docs home's last_update date, from its front matter, so a real edit and this test move together. */
+const HOME_UPDATED = /\n\s+date:\s*(\d{4}-\d{2}-\d{2})/.exec(readFileSync(path.join(ROOT, 'docs/intro.md'), 'utf8'))?.[1] ?? 'missing';
 const ORIGIN = 'https://linux-cleanup-docs.aoneahsan.com';
 /** linux-cleanup on the builder's portfolio. */
 const PROJECT_PAGE_URL = 'https://aoneahsan.com/projects/com.aoneahsan.linuxcleanup';
@@ -260,7 +262,7 @@ describe('docs build output', () => {
       it(`${home.rel}: links to the website's pricing and download pages and shows its last-updated date`, () => {
         expect(article.find('a[href*="linux-cleanup.aoneahsan.com/"][href$="/pricing"]').length).toBeGreaterThan(0);
         expect(article.find('a[href*="linux-cleanup.aoneahsan.com/"][href$="/download"]').length).toBeGreaterThan(0);
-        expect($('time[datetime^="2026-12-18"]').length).toBeGreaterThan(0);
+        expect($(`time[datetime^="${HOME_UPDATED}"]`).length).toBeGreaterThan(0);
       });
     }
   });
