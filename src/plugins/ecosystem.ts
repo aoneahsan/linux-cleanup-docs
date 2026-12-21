@@ -5,6 +5,7 @@
  * /about-developer as real routes, so each is prerendered, in the sitemap and in every locale. This product never
  * lists itself: the vendored roster leaves it out, and the filter below drops it again.
  */
+import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import type { LoadContext, Plugin } from '@docusaurus/types';
@@ -36,6 +37,12 @@ function kindOf(p: RosterProduct): string {
   return p.id === 'slackvault' ? 'slack-app' : p.category;
 }
 
+/** The time (ms) of the newest commit touching any of `files`; undefined when Git has none, so no date is invented. */
+function lastChanged(siteDir: string, files: readonly string[]): number | undefined {
+  const out = execFileSync('git', ['log', '-1', '--format=%ct', '--', ...files], { cwd: siteDir, encoding: 'utf8' }).trim();
+  return out ? Number(out) * 1000 : undefined;
+}
+
 export default function ecosystemPages(context: LoadContext): Plugin {
   return {
     name: 'ecosystem-pages',
@@ -58,12 +65,14 @@ export default function ecosystemPages(context: LoadContext): Plugin {
       const copyModule = await data('ecosystem-copy.json', copy);
       const rosterModule = await data('ecosystem-roster.json', roster);
       const modules = { copy: copyModule, roster: rosterModule };
-      actions.addRoute({ path: `${context.baseUrl}ecosystem`, component: '@site/src/components/ecosystem/EcosystemPage', exact: true, modules });
+      // The pages' date for the sitemap: the newest commit of this locale's copy or the vendored roster.
+      const metadata = { lastUpdatedAt: lastChanged(context.siteDir, [`src/data/ecosystem/${context.i18n.currentLocale}.json`, 'src/data/ecosystem.json']) };
+      actions.addRoute({ path: `${context.baseUrl}ecosystem`, component: '@site/src/components/ecosystem/EcosystemPage', exact: true, modules, metadata });
       for (const p of roster) {
         const product = await data(`ecosystem-${p.id}.json`, p);
-        actions.addRoute({ path: `${context.baseUrl}ecosystem/${p.id}`, component: '@site/src/components/ecosystem/EcosystemProductPage', exact: true, modules: { ...modules, product } });
+        actions.addRoute({ path: `${context.baseUrl}ecosystem/${p.id}`, component: '@site/src/components/ecosystem/EcosystemProductPage', exact: true, modules: { ...modules, product }, metadata });
       }
-      actions.addRoute({ path: `${context.baseUrl}about-developer`, component: '@site/src/components/ecosystem/AboutDeveloperPage', exact: true, modules });
+      actions.addRoute({ path: `${context.baseUrl}about-developer`, component: '@site/src/components/ecosystem/AboutDeveloperPage', exact: true, modules, metadata });
     },
   };
 }

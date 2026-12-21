@@ -1,0 +1,215 @@
+{
+  "id": "linux-cleanup",
+  "name": "linux-cleanup",
+  "alternateNames": [],
+  "kind": "product",
+  "tagline": "See what stays before anything goes.",
+  "definition": "linux-cleanup shows cache paths and their limits before a real removal.",
+  "description": "Preview the cache paths linux-cleanup can remove. Inspect the limits, run a dry run, and decide what stays on your Linux machine. Free and open source.",
+  "primaryKeyword": "linux cleanup",
+  "secondaryKeywords": [
+    "linux cache cleaner",
+    "disk space",
+    "dry run"
+  ],
+  "audience": "People on Linux whose disk fills with caches, logs and leftovers, from developers with large package caches to administrators who schedule a cleanup.",
+  "category": "UtilitiesApplication",
+  "platforms": [
+    "Linux (x86_64, AppImage and .deb)",
+    "Node.js (npx)"
+  ],
+  "pages": {
+    "pricing": "/pricing",
+    "features": "/how-it-works",
+    "download": "/download",
+    "about": "https://linux-cleanup-docs.aoneahsan.com/about/",
+    "aboutDeveloper": "/about-developer",
+    "ecosystem": "/ecosystem",
+    "changelog": "/feed",
+    "compare": "/compare",
+    "faq": "/#questions",
+    "contact": "https://linux-cleanup-docs.aoneahsan.com/guides/send-a-bug-report/",
+    "privacy": "/privacy",
+    "terms": "/terms"
+  },
+  "pricing": [
+    {
+      "name": "Command line",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "the MIT-licensed command line, run with npx"
+    },
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "the desktop app with 15 real runs a month per computer, 15 more signed in, and unlimited dry runs"
+    },
+    {
+      "name": "Pro, monthly",
+      "price": 4,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "no monthly limit on real runs, synced receipts on up to 5 computers, schedules"
+    },
+    {
+      "name": "Pro, yearly",
+      "price": 36,
+      "currency": "USD",
+      "unit": "year",
+      "includes": "the Pro plan, billed once a year"
+    },
+    {
+      "name": "Team, monthly",
+      "price": 3,
+      "currency": "USD",
+      "unit": "seat per month",
+      "includes": "the Pro plan plus the team report, from 3 seats"
+    },
+    {
+      "name": "Team, yearly",
+      "price": 30,
+      "currency": "USD",
+      "unit": "seat per year",
+      "includes": "the Team plan, billed once a year, from 3 seats"
+    }
+  ],
+  "releaseDate": "2026-05-09",
+  "version": "2.1.1",
+  "themeColor": "#f6f4ed",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://zaions.com"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/icon-512.png",
+    "og": "/og/og-card.png",
+    "screenshots": [
+      "/walkthrough/01.webp",
+      "/walkthrough/02.webp",
+      "/walkthrough/03.webp"
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "BleachBit",
+      "comparePath": "/compare/bleachbit",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Stacer",
+      "comparePath": "/compare/stacer",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Sweeper",
+      "comparePath": "/compare/sweeper",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Cross Cleaner",
+      "comparePath": "/compare/cross-cleaner",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "CleanMate",
+      "comparePath": "/compare/cleanmate",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "TuxCleaner",
+      "comparePath": "/compare/tuxcleaner",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Ubuntu Cleaner",
+      "comparePath": "/compare/ubuntu-cleaner",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Disk Cleaner",
+      "comparePath": "/compare/disk-cleaner",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Czkawka",
+      "comparePath": "/compare/czkawka",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Safe Disk Cleaner",
+      "comparePath": "/compare/safe-disk-cleaner",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "linux-cleanup-1",
+      "value": "See what stays before anything goes.",
+      "source": "linux-cleanup.aoneahsan.com (home title)",
+      "checkedOn": "2026-11-26"
+    },
+    {
+      "label": "linux-cleanup-2",
+      "value": "Preview the cache paths it can remove, inspect the limits and run a dry run before a real removal.",
+      "source": "linux-cleanup-website/src/locales/en/meta.json homeDescription (GATE 4, 2026-11-22)",
+      "checkedOn": "2026-11-26"
+    },
+    {
+      "label": "linux-cleanup-3",
+      "value": "A desktop app for x86_64 Linux (AppImage and .deb) with a dry run before every real run and a receipt after it.",
+      "source": "linux-cleanup.aoneahsan.com/download; desktop-updater/latest.json",
+      "checkedOn": "2026-11-26"
+    },
+    {
+      "label": "linux-cleanup-4",
+      "value": "The MIT-licensed command line runs with npx; scan and dry run never delete.",
+      "source": "registry.npmjs.org linux-cleanup 2.1.1",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/white-label/thank-you"
+  ],
+  "locales": [
+    "en",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "pt-BR",
+    "ru",
+    "ja",
+    "ur"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://linux-cleanup.aoneahsan.com",
+      "indexNowKey": "16d124f954488ed806fbf8d7008d3fb4",
+      "touchIcon": "/icons/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://linux-cleanup-docs.aoneahsan.com",
+      "indexNowKey": "16d124f954488ed806fbf8d7008d3fb4",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

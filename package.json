@@ -24,7 +24,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start --port 5968 --host 0.0.0.0",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && cp build/feed/rss.xml build/feed.xml && yarn test:seo",
+    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && cp build/feed/rss.xml build/feed.xml && node seo/finish.mjs build docs && yarn test:seo",
     "swizzle": "docusaurus swizzle",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve --port 5969",
