@@ -13,6 +13,7 @@ import { robotsSitemaps, withAlternates } from './src/plugins/sitemapAlternates'
 import { missingPages } from './src/data/localeReady';
 import faqJsonLd from './src/plugins/faqJsonLd';
 import sitemapPage from './src/plugins/sitemapPage';
+import scriptFont from './src/plugins/scriptFont';
 import REMOVED_PATHS from './src/data/seo-removed-paths.json';
 
 // ---------------------------------------------------------------------------
@@ -80,13 +81,14 @@ const config: Config = {
     releaseChannel: process.env.RELEASE_CHANNEL?.trim() === 'test' ? 'test' : 'production',
   },
   // Relative to the site folder, never require.resolve(): a resolved path would ship this machine's folders.
-  clientModules: ['./src/clientModules/siteChrome.ts', './src/clientModules/scriptFont.ts'],
+  clientModules: ['./src/clientModules/siteChrome.ts'],
   plugins: [
     noLocalPaths,
     ecosystemPages,
     robotsSitemaps(READY.map((l) => l.code)),
     faqJsonLd,
     sitemapPage,
+    scriptFont,
     // Tag pages are switched off (owner, 2026-11-27: thin lists Google crawled and left out). Each old tag URL, in
     // every locale, redirects to the page that carried the tag; GitHub Pages cannot send a 301, so the plugin writes
     // a canonical + meta-refresh page, which search engines treat as a permanent redirect.

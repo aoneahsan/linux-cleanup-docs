@@ -217,6 +217,17 @@ describe('docs build output', () => {
     expect([...bad]).toEqual([]);
   }, PARSE_ALL_MS);
 
+  it('links each script locale\'s font in its static head, so the text never re-flows when a script adds it', () => {
+    const fonts: Record<string, string> = { ar: 'noto-sans-arabic', ur: 'noto-nastaliq-urdu', hi: 'noto-sans-devanagari', ja: 'noto-sans-jp', 'zh-Hans': 'noto-sans-sc' };
+    for (const [locale, font] of Object.entries(fonts).filter(([l]) => LOCALES.includes(l))) {
+      const $ = load(readFileSync(path.join(BUILD, locale, 'index.html'), 'utf8'));
+      expect($(`head link[rel="stylesheet"][href="/fonts/${font}/font.css"]`).length, locale).toBe(1);
+      if (!['ja', 'zh-Hans'].includes(locale)) expect($(`head link[rel="preload"][as="font"][href^="/fonts/${font}/"]`).length, locale).toBe(1);
+    }
+    const en = load(readFileSync(path.join(BUILD, 'index.html'), 'utf8'));
+    expect(en('head link[href^="/fonts/"]').length).toBe(0);
+  });
+
   it('keeps the local site path and private record folders out of the client scripts', () => {
     const js = path.join(BUILD, 'assets', 'js');
     const leaks = readdirSync(js).filter((f) => f.endsWith('.js') && (/production-projects\/|all-projects-brand-kits/.test(readFileSync(path.join(js, f), 'utf8')) || readFileSync(path.join(js, f), 'utf8').includes(ROOT)));
