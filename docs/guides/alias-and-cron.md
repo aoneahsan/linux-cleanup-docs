@@ -1,6 +1,6 @@
 ---
 title: Shell alias and weekly cron
-description: Install a cleanup shell alias and a weekly automated all-safe run, what each one writes, and how to remove them again.
+description: "Add a cleanup shell alias and a weekly unattended all-safe run with cron: what each one writes, why shell-init files stay safe, and how to remove both again."
 sidebar_position: 2
 ---
 

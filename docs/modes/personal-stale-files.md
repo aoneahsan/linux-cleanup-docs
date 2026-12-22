@@ -1,6 +1,6 @@
 ---
 title: Stale personal files
-description: The interactive-only mode that finds large, long-unused files in ~/Downloads and configured unprotected roots.
+description: "--stale finds files over about 10 MB in ~/Downloads and unprotected roots, unused for 100 days or more, and offers each for deletion. --yes is ignored here."
 sidebar_position: 9
 ---
 

@@ -1,7 +1,8 @@
 ---
-title: Output paths
+title: "Output paths: where files are written"
 description: Where linux-cleanup writes its logs, JSON session records, debug bundles and crash bundles — the layout, per-install defaults, retention and permissions.
 sidebar_position: 5
+sidebar_label: "Output paths"
 ---
 
 # Output paths

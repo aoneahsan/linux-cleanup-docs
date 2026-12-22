@@ -1,6 +1,6 @@
 ---
 title: Scan (read-only)
-description: Inspect cache roots, partial downloads and other Linux cleanup candidates without deleting files.
+description: "--scan lists cache roots, partial downloads, stale file candidates and system notes with their sizes, and deletes nothing. A root's size is not what is removed."
 sidebar_position: 3
 ---
 

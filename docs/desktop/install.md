@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Install and update
-description: Install the linux-cleanup desktop app as an AppImage or a .deb, and how it updates itself.
+description: "Install the linux-cleanup desktop app as an AppImage for any distribution or a .deb for Debian and Ubuntu, where releases are published, and how it updates."
 ---
 
 # Install and update

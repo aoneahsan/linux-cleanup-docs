@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: linux-cleanup and Cross Cleaner
-description: How linux-cleanup and Cross Cleaner differ, from their own pages, checked 2026-12-20.
+description: "A cross-platform cleaner with window, terminal and command-line editions. How it differs from linux-cleanup, from its own pages, checked 2026-12-20."
 ---
 
 # linux-cleanup and Cross Cleaner

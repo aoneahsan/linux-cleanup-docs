@@ -50,8 +50,8 @@ function Cards({ pages }: { readonly pages: readonly MapPage[] }): ReactNode {
 /** `/sitemap/`: every page of the manual and every release note, in this locale, with a search. */
 export default function SitemapPage({ data }: { readonly data: MapData }): ReactNode {
   const [query, setQuery] = useState('');
-  const title = translate({ id: 'sitemap.title', message: 'Site map' });
-  const description = translate({ id: 'sitemap.description', message: 'Every page of the linux-cleanup manual and every release note, on one page.' });
+  const title = translate({ id: 'sitemap.title', message: 'Site map of the manual and release notes' });
+  const description = translate({ id: 'sitemap.description', message: 'Every page of the linux-cleanup manual and every release note on one page, grouped by section, with a search box that narrows the list as you type.' });
   const groups = useMemo(
     () => data.groups.map((g) => ({ ...g, pages: query ? g.pages.filter((p) => matches(p, query)) : g.pages })).filter((g) => g.pages.length),
     [data, query],

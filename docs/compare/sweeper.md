@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: linux-cleanup and Sweeper
-description: How linux-cleanup and Sweeper differ, from their own pages, checked 2026-12-20.
+description: "A KDE utility for clearing cookies, caches and other user traces. How it differs from linux-cleanup, from its own pages, checked 2026-12-20."
 ---
 
 # linux-cleanup and Sweeper

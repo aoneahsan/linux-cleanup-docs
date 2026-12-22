@@ -1,7 +1,8 @@
 ---
-title: Doctor
-description: Detect runtimes installed on disk but missing from your shell init — nvm, pnpm, bun, deno, cargo — and append the canonical init block with your confirmation. Additive only.
+title: "Doctor mode: wire missing runtimes"
+description: "--doctor finds runtimes on disk your shell cannot see, such as nvm, pnpm, bun, deno or cargo, and appends the missing init block once you confirm. Nothing else."
 sidebar_position: 14
+sidebar_label: "Doctor"
 ---
 
 # Doctor

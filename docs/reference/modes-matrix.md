@@ -1,7 +1,8 @@
 ---
-title: Modes matrix
+title: "Modes matrix: what each mode does"
 description: Every linux-cleanup mode side by side — whether it deletes, whether it is interactive, whether it uses sudo, and whether it writes a session record.
 sidebar_position: 2
+sidebar_label: "Modes matrix"
 ---
 
 # Modes matrix

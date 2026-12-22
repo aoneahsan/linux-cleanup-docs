@@ -1,7 +1,8 @@
 ---
-title: Report schema
-description: The JSON structure a linux-cleanup guided walkthrough writes, with credits, meta, disk, memory, steps and totals.
+title: "Report schema for session records"
+description: "The JSON record a linux-cleanup walkthrough writes, schema version 1: credits, meta, disk, memory, steps and totals, plus an older shape it does not emit."
 sidebar_position: 7
+sidebar_label: "Report schema"
 ---
 
 # Report schema

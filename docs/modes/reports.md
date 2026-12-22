@@ -1,7 +1,8 @@
 ---
-title: Reports
-description: The guided walkthrough can write a JSON session record. List, view, convert to Markdown or HTML, and export those records.
+title: "Reports: session records and exports"
+description: "The guided walkthrough writes a JSON session record unless --no-report or --dry-run is set. List, view, convert to Markdown or HTML, and export those records."
 sidebar_position: 15
+sidebar_label: "Reports"
 ---
 
 # Reports

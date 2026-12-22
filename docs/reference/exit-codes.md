@@ -1,7 +1,8 @@
 ---
-title: Exit codes
-description: What each linux-cleanup exit code means, which ones trigger an automatic crash bundle, and how to branch on them from a script or cron job.
+title: "Exit codes and what each one means"
+description: "What each linux-cleanup exit code means, from 0 for a clean run to 130 for Ctrl-C, which ones write a crash bundle, and how to branch on them from cron."
 sidebar_position: 6
+sidebar_label: "Exit codes"
 ---
 
 # Exit codes

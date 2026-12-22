@@ -1,7 +1,8 @@
 ---
-title: Uninstall
-description: Remove linux-cleanup completely — the package, the shell alias, the cron entry, and its logs and session records.
+title: "Uninstall the command line"
+description: "Remove linux-cleanup completely, in order: the shell alias and cron entry first, then the npm package or clone, then its logs and session records."
 sidebar_position: 4
+sidebar_label: "Uninstall"
 ---
 
 # Uninstall

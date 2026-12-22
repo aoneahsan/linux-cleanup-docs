@@ -1,6 +1,6 @@
 ---
 title: Modes overview
-description: All linux-cleanup modes grouped by what they do — read-only inspection, guided and batch cleanup, interactive personal-data modes, and output and repair helpers.
+description: "Every linux-cleanup mode, grouped by what it does: read-only inspection, guided and batch cleanup, interactive personal-data modes, and output helpers."
 sidebar_position: 1
 ---
 

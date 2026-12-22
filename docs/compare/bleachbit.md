@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: linux-cleanup and BleachBit
-description: How linux-cleanup and BleachBit differ, from their own pages, checked 2026-12-20.
+description: "An open-source cleaner for disk space and privacy, with a graphical preview and CLI. How it differs from linux-cleanup, from its own pages, checked 2026-12-20."
 ---
 
 # linux-cleanup and BleachBit

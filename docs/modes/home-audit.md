@@ -1,7 +1,8 @@
 ---
-title: Home audit
-description: A read-only listing of the 20 largest entries in your home directory, whether or not linux-cleanup can clean them — the fastest way to find out what is actually using your disk.
+title: "Home audit: the 20 largest entries"
+description: "--audit lists the 20 largest entries in your home directory, whether or not linux-cleanup can clean them. It deletes nothing and shows what fills your disk."
 sidebar_position: 13
+sidebar_label: "Home audit"
 ---
 
 # Home audit

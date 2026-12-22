@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: linux-cleanup and TuxCleaner
-description: How linux-cleanup and TuxCleaner differ, from their own pages, checked 2026-12-20.
+description: "A Linux CLI for cleanup, app uninstall, disk analysis and status. How it differs from linux-cleanup, from its own pages, checked 2026-12-20."
 ---
 
 # linux-cleanup and TuxCleaner

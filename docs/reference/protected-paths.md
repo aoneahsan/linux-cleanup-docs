@@ -1,6 +1,6 @@
 ---
 title: Protected paths
-description: The complete verified list of paths linux-cleanup refuses to delete — system roots, personal directories, package-manager install roots, and shell-init filenames.
+description: "The full list of paths linux-cleanup refuses to delete: system roots, personal folders, package-manager roots and shell-init files. No flag overrides it."
 sidebar_position: 3
 ---
 

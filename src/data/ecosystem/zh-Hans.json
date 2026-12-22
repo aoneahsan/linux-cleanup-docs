@@ -55,7 +55,7 @@
       "achat": {
         "card": "值得了解：别人要找到你时，邀请链接或二维码和用户名一样管用。",
         "title": "AchatAI：不用留号码也能聊",
-        "intro": "AchatAI 是一款面向您所选之人的消息应用，支持网页和 Android。别人可以通过用户名、邀请链接或二维码找到您。",
+        "intro": "AchatAI 是一款面向您所选之人的消息应用，支持网页和 Android。别人可以通过用户名、邀请链接或二维码找到您。它还有匿名聊天室。",
         "sections": [
           {
             "heading": "AchatAI 适合谁？",
@@ -142,7 +142,7 @@
       "capacitor-auth-manager": {
         "card": "值得了解：4.x 版本中只启用了 Google 这一个登录方式。",
         "title": "Capacitor Auth Manager：不依赖 Firebase",
-        "intro": "Capacitor Auth Manager 是一个 npm 软件包，用一次 Google 登录调用覆盖网页、Android 和 iOS，并且不引入 Firebase。",
+        "intro": "Capacitor Auth Manager 是一个 npm 软件包，用一次 Google 登录调用覆盖网页、Android 和 iOS，并且不引入 Firebase。在 3.x 中，Google 是唯一的提供方。",
         "sections": [
           {
             "heading": "这个软件包做什么？",
@@ -198,7 +198,7 @@
       "eatthis": {
         "card": "值得了解：有些问题会被标记为该问医生，而不是用某种食物来回答；它也能指出便宜的选择。",
         "title": "Eat This：一份背后的数字",
-        "intro": "Eat This 让您按营养素、身体感受或一天中的时间查找食物，并显示一份食物能提供多少某种营养素。",
+        "intro": "Eat This 让您按营养素、身体感受或一天中的时间查找食物，并显示一份食物能提供多少某种营养素。它还会给出一个便宜的选择。",
         "sections": [
           {
             "heading": "在 Eat This 里怎么搜索？",
@@ -226,7 +226,7 @@
       "empora": {
         "card": "值得了解：模块默认关闭，直到店主决定打开。",
         "title": "Empora：只开启店铺需要的模块",
-        "intro": "Empora 把多个 WooCommerce 店铺模块放进一个 WordPress 插件里，由商家决定开启哪些模块。",
+        "intro": "Empora 把多个 WooCommerce 店铺模块放进一个 WordPress 插件里，由商家决定开启哪些模块。许可证在它的网页控制台中管理。",
         "sections": [
           {
             "heading": "Empora 是什么？",
@@ -254,7 +254,7 @@
       "habitforge": {
         "card": "值得了解：同一个账户让你的绳子在网页和 Android 之间同步。",
         "title": "HabitForge：看得见的空档",
-        "intro": "HabitForge 把坚持画成一根绳子。每次打卡它就变粗，在您停下的地方开始磨损。",
+        "intro": "HabitForge 把坚持画成一根绳子。每次打卡它就变粗，在您停下的地方开始磨损。它还有好友、挑战和可以退出的排行榜。",
         "sections": [
           {
             "heading": "HabitForge 怎么显示一个习惯？",
@@ -283,7 +283,7 @@
       "labflow": {
         "card": "值得了解：账单和库存与实验室的患者、样本在同一个系统里。",
         "title": "LabFlow：一份结果走过的路",
-        "intro": "LabFlow 把一间诊断实验室从患者和医嘱，到样本和结果，完整地管起来。结果在发布前要经过验证流程。",
+        "intro": "LabFlow 把一间诊断实验室从患者和医嘱，到样本和结果，完整地管起来。结果在发布前要经过验证流程。它也处理计费。",
         "sections": [
           {
             "heading": "LabFlow 管哪些事？",
@@ -312,7 +312,7 @@
       "lifewell": {
         "card": "值得了解：健康、心理和人生阶段部分是可选的；没有它们，每个人的页面照样能用。",
         "title": "LifeWell：多种健康记录合而为一",
-        "intro": "LifeWell 把生命体征、饮水、用药、睡眠和营养放在一个应用里。它支持网页和 Android，并在两者之间同步。",
+        "intro": "LifeWell 把生命体征、饮水、用药、睡眠和营养放在一个应用里。它支持网页和 Android，并在两者之间同步。宝宝的成长节点也在其中。",
         "sections": [
           {
             "heading": "LifeWell 可以记录什么？",
@@ -340,7 +340,7 @@
       "macleanup": {
         "card": "值得了解：它的 28 个部分行为并不一样，指望找回文件之前，先看清哪些会移到废纸篓。",
         "title": "macleanup：给旁边那台 Mac",
-        "intro": "macleanup 是 linux-cleanup 的 macOS 版本。它使用同样的分区目录，在删除任何东西之前都会先做一次真正的试运行。",
+        "intro": "macleanup 是 linux-cleanup 的 macOS 版本。它使用同样的分区目录，在删除任何东西之前都会先做一次真正的试运行。从不碰个人文件夹。",
         "sections": [
           {
             "heading": "它和 linux-cleanup 有多接近？",
@@ -368,7 +368,7 @@
       "native-update": {
         "card": "值得了解：除了 Capacitor，Flutter SDK 能在 Android 上更新图片和配置，React Native SDK 能更新 JavaScript 包。",
         "title": "Native Update：等不及审核的修复",
-        "intro": "Native Update 为 Capacitor 应用提供实时的空中（OTA）包更新，还能在应用内提示用户安装商店更新或留下评价。",
+        "intro": "Native Update 为 Capacitor 应用提供实时的空中（OTA）包更新，还能在应用内提示用户安装商店更新或留下评价。不必等待应用商店。",
         "sections": [
           {
             "heading": "它解决什么问题？",
@@ -397,7 +397,7 @@
       "netcage": {
         "card": "值得了解：配置文件可以把多个应用归到同一套日期和时间规则下。",
         "title": "NetCage：只管一个应用，不管整部手机",
-        "intro": "NetCage 可以拒绝某个选定 Android 应用的 Wi-Fi 和移动网络连接，手机的其他部分照常在线。",
+        "intro": "NetCage 可以拒绝某个选定 Android 应用的 Wi-Fi 和移动网络连接，手机的其他部分照常在线。配置文件可以在选定的日期和时间应用规则。",
         "sections": [
           {
             "heading": "NetCage 阻止什么？",
@@ -425,7 +425,7 @@
       "pregnancypal": {
         "card": "值得了解：就诊报告和 PDF 记录包含在 Plus 和 Family 方案里。",
         "title": "PregnancyPal：带去产检的那份导出",
-        "intro": "PregnancyPal 按周记录孕期，包括营养和运动。生命体征、症状、情绪和预约也都记在同一份记录里。",
+        "intro": "PregnancyPal 按周记录孕期，包括营养和运动。生命体征、症状、情绪和预约也都记在同一份记录里。可以导出为 PDF。",
         "sections": [
           {
             "heading": "PregnancyPal 记录什么？",
@@ -511,7 +511,7 @@
       "smsapp": {
         "card": "值得了解：它面向巴基斯坦的普通手机号码，手机会把短信隔开发送，而不是一次全发出去。",
         "title": "SMS App：用您自己的号码发消息",
-        "intro": "SMS App 用您自己的 Android 设备大规模发送短信。可以单条发送、批量发送或定时发送。",
+        "intro": "SMS App 用您自己的 Android 设备大规模发送短信。可以单条发送、批量发送或定时发送。多部手机可以加入志愿者池。",
         "sections": [
           {
             "heading": "消息从哪里发出？",
@@ -539,7 +539,7 @@
       },
       "strata-storage": {
         "card": "值得了解：需要保密的值会存进 iOS 钥匙串和 Android 的加密偏好设置。",
-        "title": "Strata Storage：不该放进 localStorage 的机密",
+        "title": "Strata Storage：让机密远离 localStorage",
         "intro": "Strata Storage 是一个覆盖 localStorage、IndexedDB、Cookie 和原生存储的统一存储 API。在 iOS 和 Android 上，它能使用 Keychain 和 Keystore。",
         "sections": [
           {
@@ -569,7 +569,7 @@
       "tilawah": {
         "card": "值得了解：自学课程会记住你上次学到哪里。",
         "title": "Tilawah：在合适的时间遇到老师",
-        "intro": "Tilawah 提供录制好的诵读规则（Tajweed）和经注（Tafseer）课程，以及一对一的诵读直播课。直播课按学习者所在时区预约。",
+        "intro": "Tilawah 提供录制好的诵读规则（Tajweed）和经注（Tafseer）课程，以及一对一的诵读直播课。直播课按学习者所在时区预约。学习进度会被记录。",
         "sections": [
           {
             "heading": "Tilawah 教什么？",
@@ -597,7 +597,7 @@
       "trizlink": {
         "card": "值得了解：可以在那里起草社交媒体帖子，但发布功能还没有开启。",
         "title": "Trizlink：链接分享出去之后",
-        "intro": "Trizlink 用自定义后缀生成带品牌的短链接并统计点击，还能在自定义域名上搭建个人简介链接页。",
+        "intro": "Trizlink 用自定义后缀生成带品牌的短链接并统计点击，还能在自定义域名上搭建个人简介链接页。链接的目标之后还能更改。",
         "sections": [
           {
             "heading": "可以缩短什么？",
@@ -683,7 +683,7 @@
       "windowsweep": {
         "card": "值得了解：它在动任何路径之前都会先列出来，确认之前请读一遍清单。",
         "title": "windowsweep：给您 Linux 旁边那台 Windows",
-        "intro": "windowsweep 是一款先做试运行的 Windows 清理工具。个人文件逐行选择，从不整组清扫。",
+        "intro": "windowsweep 是一款先做试运行的 Windows 清理工具。个人文件逐行选择，从不整组清扫。它不发起任何网络请求。",
         "sections": [
           {
             "heading": "它如何处理个人文件？",
@@ -712,7 +712,7 @@
       "ztools": {
         "card": "值得了解：有些工具会把文本发送到服务器，粘贴私密内容前先看清工具上的标注。",
         "title": "ZTools：输入不该离开您的电脑时",
-        "intro": "ZTools 是一个面向开发者和创作者的工具箱。每个工具都在浏览器里运行，所以您的输入不会被上传。",
+        "intro": "ZTools 是一个面向开发者和创作者的工具箱。每个工具都在浏览器里运行，所以您的输入不会被上传。可以搜索，也能离线使用。",
         "sections": [
           {
             "heading": "里面有哪些工具？",

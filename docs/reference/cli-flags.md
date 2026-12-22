@@ -1,7 +1,8 @@
 ---
-title: CLI flags
-description: Every linux-cleanup command-line flag — modes, options, aliases and defaults — with what each one does and where it is documented in full.
+title: "CLI flags: every option and alias"
+description: "Every flag linux-cleanup accepts: the modes, which are mutually exclusive, and the options that combine with them, each with aliases, default and its page."
 sidebar_position: 1
+sidebar_label: "CLI flags"
 ---
 
 # CLI flags

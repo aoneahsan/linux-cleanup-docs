@@ -17,7 +17,7 @@
       "eyebrow": "ZAIONS PRODUCTS",
       "h1": "The rest of the shelf.",
       "intro_one": "{count} product from the same team, each listed with one line on what it does. linux-cleanup is not in the list; you are already here.",
-      "intro_other": "{count} products from the same team, each listed with one line on what it does. linux-cleanup is not in the list; you are already here."
+      "intro_other": "{count} products from the same team, each listed with one line on what it does and a page of its own. linux-cleanup is not in the list; you are already here."
     },
     "view": {
       "label": "View",
@@ -56,7 +56,7 @@
       "achat": {
         "card": "Worth knowing: an invite link or a QR code works as well as a username when someone needs to find you.",
         "title": "AchatAI, for talking without giving out a number",
-        "intro": "AchatAI is a messaging app on the web and Android for people you chose. Someone can reach you by username, invite link or QR code.",
+        "intro": "AchatAI is a messaging app on the web and Android for people you chose. Someone can reach you by username, invite link or QR code. It also has anonymous rooms.",
         "sections": [
           {
             "heading": "Who is AchatAI for?",
@@ -84,7 +84,7 @@
       "aoneahsan-portfolio": {
         "card": "Worth knowing: every engagement ends with the repository, its history and thirty days of bug fixes at no charge.",
         "title": "Ahsan Mahmood, the developer behind linux-cleanup",
-        "intro": "Ahsan Mahmood builds full-stack software from Lahore, Pakistan, for clients anywhere in the world. Nine engineering services are open to hire, and 29 products of his own are live.",
+        "intro": "Ahsan Mahmood builds full-stack software from Lahore, Pakistan, for clients anywhere. Nine services are open to hire, and 29 products of his own are live.",
         "sections": [
           {
             "heading": "What has he shipped so far?",
@@ -115,7 +115,7 @@
       "callvault": {
         "card": "Worth knowing: it records through whichever call audio source the phone makes available, so what it can capture depends on the handset.",
         "title": "CallVault and where your recordings live",
-        "intro": "CallVault records calls on Android through the audio source the phone makes available. The recordings stay on that phone unless you turn on private cloud backup.",
+        "intro": "CallVault records calls on Android through the audio source the phone makes available. The recordings stay on the phone unless you turn on private cloud backup.",
         "sections": [
           {
             "heading": "How does CallVault record a call?",
@@ -143,7 +143,7 @@
       "capacitor-auth-manager": {
         "card": "Worth knowing: Google is the only provider switched on in version 4.x.",
         "title": "Capacitor Auth Manager without the Firebase dependency",
-        "intro": "Capacitor Auth Manager is an npm package with one Google sign-in call for web, Android and iOS. It does not pull in Firebase.",
+        "intro": "Capacitor Auth Manager is an npm package with one Google sign-in call for web, Android and iOS. It does not pull in Firebase. Google is its one provider in 3.x.",
         "sections": [
           {
             "heading": "What does the package do?",
@@ -199,7 +199,7 @@
       "eatthis": {
         "card": "Worth knowing: some questions get flagged for a doctor instead of answered with a food, and it can point out a cheap pick.",
         "title": "Eat This and the numbers behind one serving",
-        "intro": "Eat This lets you look for food by nutrient, by how you feel or by time of day. It shows how much of a nutrient one serving gives.",
+        "intro": "Eat This lets you look for food by nutrient, by how you feel or by time of day. It shows how much of a nutrient one serving gives. It also names a cheap pick.",
         "sections": [
           {
             "heading": "How do you search in Eat This?",
@@ -227,7 +227,7 @@
       "empora": {
         "card": "Worth knowing: modules stay off until the merchant chooses to switch them on.",
         "title": "Empora with only the modules a store uses",
-        "intro": "Empora puts WooCommerce store modules in one WordPress plugin. A merchant decides which modules are switched on.",
+        "intro": "Empora puts WooCommerce store modules in one WordPress plugin. A merchant decides which modules are switched on. Licences live in its web dashboard.",
         "sections": [
           {
             "heading": "What is Empora?",
@@ -255,7 +255,7 @@
       "habitforge": {
         "card": "Worth knowing: one account carries your rope between the web and Android.",
         "title": "HabitForge and the gap you can see",
-        "intro": "HabitForge draws consistency as a rope. It thickens with each check-in and frays where you stopped.",
+        "intro": "HabitForge draws consistency as a rope. It thickens with each check-in and frays where you stopped. It has friends, challenges and a leaderboard you can leave.",
         "sections": [
           {
             "heading": "How does HabitForge show a habit?",
@@ -284,7 +284,7 @@
       "labflow": {
         "card": "Worth knowing: billing and inventory live in the same system as the lab's patients and samples.",
         "title": "LabFlow and the path a result takes",
-        "intro": "LabFlow runs a diagnostic lab from patient and order to sample and result. A result passes a validation workflow before it is released.",
+        "intro": "LabFlow runs a diagnostic lab from patient and order to sample and result. A result passes a validation workflow before it is released. It handles billing too.",
         "sections": [
           {
             "heading": "What does LabFlow cover?",
@@ -313,7 +313,7 @@
       "lifewell": {
         "card": "Worth knowing: the health, mind and life-stage sections are optional; the pages for your people work without them.",
         "title": "LifeWell, one record for several health logs",
-        "intro": "LifeWell keeps vitals, water, medication, sleep and nutrition in one app. It runs on the web and Android and syncs between them.",
+        "intro": "LifeWell keeps vitals, water, medication, sleep and nutrition in one app. It runs on the web and Android and syncs between them. Baby milestones are in it too.",
         "sections": [
           {
             "heading": "What can you log in LifeWell?",
@@ -341,7 +341,7 @@
       "macleanup": {
         "card": "Worth knowing: its 28 sections don't all behave alike, so read which ones use the Trash before you count on getting a file back.",
         "title": "macleanup for the Mac on the next desk",
-        "intro": "macleanup is the macOS counterpart of linux-cleanup. It uses the same section catalogue and runs a real dry run before anything is removed.",
+        "intro": "macleanup is the macOS counterpart of linux-cleanup. It uses the same section catalogue and runs a real dry run before anything is removed. No personal folders.",
         "sections": [
           {
             "heading": "How close is it to linux-cleanup?",
@@ -369,7 +369,7 @@
       "native-update": {
         "card": "Worth knowing: beyond Capacitor, a Flutter SDK updates images and config on Android, and a React Native SDK updates the JavaScript bundle.",
         "title": "Native Update for the fix that cannot wait for review",
-        "intro": "Native Update delivers live over-the-air bundle updates to Capacitor apps. It also shows in-app prompts for store updates and reviews.",
+        "intro": "Native Update delivers live over-the-air bundle updates to Capacitor apps. It also shows in-app prompts for store updates and reviews. It skips the store wait.",
         "sections": [
           {
             "heading": "What problem does it solve?",
@@ -398,7 +398,7 @@
       "netcage": {
         "card": "Worth knowing: profiles group several apps under one set of days and times.",
         "title": "NetCage for one app, not the whole phone",
-        "intro": "NetCage can refuse Wi-Fi and mobile data for a selected Android app while the rest of the phone stays online.",
+        "intro": "NetCage can refuse Wi-Fi and mobile data for a selected Android app while the rest of the phone stays online. Profiles apply rules on chosen days and times.",
         "sections": [
           {
             "heading": "What does NetCage block?",
@@ -426,7 +426,7 @@
       "pregnancypal": {
         "card": "Worth knowing: the doctor-visit report and the PDF record come with the Plus and Family plans.",
         "title": "PregnancyPal and the export you take to an appointment",
-        "intro": "PregnancyPal tracks a pregnancy week by week, with nutrition and exercise. Vitals, symptoms, mood and appointments go into the same record.",
+        "intro": "PregnancyPal tracks a pregnancy week by week, with nutrition and exercise. Vitals, symptoms, mood and appointments go into the same record. It exports as a PDF.",
         "sections": [
           {
             "heading": "What does PregnancyPal track?",
@@ -482,7 +482,7 @@
       "slackvault": {
         "card": "Worth knowing: a sync runs only while the browser is open, and the next run collects anything it missed.",
         "title": "SlackVault, for keeping Slack history instead of clearing it",
-        "intro": "SlackVault copies what your Slack plan still returns, from messages and threads to reactions, into a Firebase project your team owns. It reads from Slack and changes nothing there.",
+        "intro": "SlackVault copies what your Slack plan still returns, from messages to reactions, into a Firebase project your team owns. It only reads from Slack.",
         "sections": [
           {
             "heading": "What can it do inside Slack?",
@@ -512,7 +512,7 @@
       "smsapp": {
         "card": "Worth knowing: it is built for ordinary Pakistani mobile numbers, and the phone spaces the messages out rather than firing them at once.",
         "title": "SMS App for messages from your own number",
-        "intro": "SMS App sends SMS at scale from your own Android device. Messages go one at a time, in batches or on a schedule.",
+        "intro": "SMS App sends SMS at scale from your own Android device. Messages go one at a time, in batches or on a schedule. Several phones can join a volunteer pool.",
         "sections": [
           {
             "heading": "Where are the messages sent from?",
@@ -540,7 +540,7 @@
       },
       "strata-storage": {
         "card": "Worth knowing: secure values go to the iOS Keychain and Android's encrypted preferences.",
-        "title": "Strata Storage for the secret that should not sit in localStorage",
+        "title": "Strata Storage for secrets kept out of localStorage",
         "intro": "Strata Storage is one storage API over localStorage, IndexedDB, cookies and native storage. On iOS and Android it reaches Keychain and Keystore.",
         "sections": [
           {
@@ -570,7 +570,7 @@
       "tilawah": {
         "card": "Worth knowing: the self-paced lessons keep track of your progress between sittings.",
         "title": "Tilawah and a teacher at a time that suits you",
-        "intro": "Tilawah offers recorded Tajweed and Tafseer lessons and live one-on-one recitation sessions. Sessions are booked in the learner's timezone.",
+        "intro": "Tilawah offers recorded Tajweed and Tafseer lessons and live one-on-one recitation sessions. Sessions are booked in the learner's timezone. Progress is tracked.",
         "sections": [
           {
             "heading": "What does Tilawah teach?",
@@ -598,7 +598,7 @@
       "trizlink": {
         "card": "Worth knowing: social posts can be drafted there, but publishing them isn't switched on.",
         "title": "Trizlink and what happens after a link is shared",
-        "intro": "Trizlink makes branded short links with custom slugs and counts the clicks. It also builds link-in-bio pages on custom domains.",
+        "intro": "Trizlink makes branded short links with custom slugs and counts the clicks. It also builds link-in-bio pages on custom domains. Its target can change later.",
         "sections": [
           {
             "heading": "What can you shorten?",
@@ -684,7 +684,7 @@
       "windowsweep": {
         "card": "Worth knowing: it names every path before it touches one, so read the list before you confirm.",
         "title": "windowsweep for the Windows machine beside your Linux one",
-        "intro": "windowsweep is a Windows cleanup tool that runs a dry run first. Personal files are chosen row by row, never swept as a group.",
+        "intro": "windowsweep is a Windows cleanup tool that runs a dry run first. Personal files are chosen row by row, never swept as a group. It makes no network calls.",
         "sections": [
           {
             "heading": "How does it handle personal files?",
@@ -713,7 +713,7 @@
       "ztools": {
         "card": "Worth knowing: check the label on a tool before pasting anything private, since some of them send the text to a server.",
         "title": "ZTools when the input should not leave your machine",
-        "intro": "ZTools is a toolbox of developer and creator utilities. Each one runs in the browser, so your input is not uploaded.",
+        "intro": "ZTools is a toolbox of developer and creator utilities. Each one runs in the browser, so your input is not uploaded. It is searchable and works offline.",
         "sections": [
           {
             "heading": "What tools does it carry?",
@@ -743,7 +743,7 @@
   },
   "about": {
     "title": "About the developer · linux-cleanup",
-    "description": "Ahsan Mahmood built linux-cleanup so a Linux machine can drop caches and leftovers without touching personal files. Why he built it and how it got here, with dates.",
+    "description": "Ahsan Mahmood built linux-cleanup so a Linux machine can drop caches and leftovers without touching personal files. Why he built it and how it got here, dated.",
     "eyebrow": "ABOUT THE DEVELOPER",
     "h1": "Built by Ahsan Mahmood.",
     "lead": "Ahsan Mahmood (aoneahsan) built linux-cleanup after his own disks kept filling with caches nobody needed. He runs Zaions, the team behind it.",

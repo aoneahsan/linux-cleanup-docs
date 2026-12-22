@@ -1,6 +1,6 @@
 ---
 title: All-safe (batch)
-description: Clean every regenerable cache in one pass. The mode built for cron and unattended maintenance, and the only mode --yes applies to.
+description: "--all-safe cleans every regenerable cache in one pass. It is the mode for cron and unattended upkeep, the only one --yes applies to, and skips personal files."
 sidebar_position: 6
 ---
 

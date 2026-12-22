@@ -57,7 +57,7 @@
       "achat": {
         "card": "Conviene saber: un enlace de invitación o un código QR sirven igual que un nombre de usuario cuando alguien necesita encontrarte.",
         "title": "AchatAI, para hablar sin dar su número",
-        "intro": "AchatAI es una aplicación de mensajería en la web y en Android para las personas que usted elige. Pueden encontrarle por nombre de usuario, enlace de invitación o código QR.",
+        "intro": "AchatAI es una aplicación de mensajería en la web y en Android para las personas que usted elige. Pueden encontrarle por nombre de usuario, enlace de invitación o código QR. También tiene salas anónimas.",
         "sections": [
           {
             "heading": "¿Para quién es AchatAI?",
@@ -144,7 +144,7 @@
       "capacitor-auth-manager": {
         "card": "Conviene saber: Google es el único proveedor activado en la versión 4.x.",
         "title": "Capacitor Auth Manager sin la dependencia de Firebase",
-        "intro": "Capacitor Auth Manager es un paquete de npm con una sola llamada de inicio de sesión con Google para web, Android e iOS. No incorpora Firebase.",
+        "intro": "Capacitor Auth Manager es un paquete de npm con una sola llamada de inicio de sesión con Google para web, Android e iOS. No incorpora Firebase. En 3.x, Google es su único proveedor.",
         "sections": [
           {
             "heading": "¿Qué hace el paquete?",
@@ -200,7 +200,7 @@
       "eatthis": {
         "card": "Conviene saber: algunas preguntas se marcan para un médico en lugar de responderse con un alimento, y puede señalar una opción barata.",
         "title": "Eat This y los números detrás de una porción",
-        "intro": "Eat This le permite buscar alimentos por nutriente, por cómo se siente o por la hora del día. Muestra cuánto de un nutriente aporta una porción.",
+        "intro": "Eat This le permite buscar alimentos por nutriente, por cómo se siente o por la hora del día. Muestra cuánto de un nutriente aporta una porción. También señala una opción barata.",
         "sections": [
           {
             "heading": "¿Cómo se busca en Eat This?",
@@ -228,7 +228,7 @@
       "empora": {
         "card": "Conviene saber: los módulos quedan apagados hasta que el comerciante decide activarlos.",
         "title": "Empora, con solo los módulos que usa la tienda",
-        "intro": "Empora reúne módulos de tienda WooCommerce en un solo plugin de WordPress. El comerciante decide qué módulos se activan.",
+        "intro": "Empora reúne módulos de tienda WooCommerce en un solo plugin de WordPress. El comerciante decide qué módulos se activan. Las licencias se gestionan en su panel web.",
         "sections": [
           {
             "heading": "¿Qué es Empora?",
@@ -256,7 +256,7 @@
       "habitforge": {
         "card": "Conviene saber: una sola cuenta lleva tu cuerda entre la web y Android.",
         "title": "HabitForge y el hueco que se ve",
-        "intro": "HabitForge dibuja la constancia como una cuerda. Se engrosa con cada registro y se deshilacha donde usted se detuvo.",
+        "intro": "HabitForge dibuja la constancia como una cuerda. Se engrosa con cada registro y se deshilacha donde usted se detuvo. Tiene amigos, retos y una clasificación que puede abandonar.",
         "sections": [
           {
             "heading": "¿Cómo muestra HabitForge un hábito?",
@@ -285,7 +285,7 @@
       "labflow": {
         "card": "Conviene saber: la facturación y el inventario están en el mismo sistema que los pacientes y las muestras del laboratorio.",
         "title": "LabFlow y el camino de un resultado",
-        "intro": "LabFlow gestiona un laboratorio de diagnóstico de principio a fin, del paciente y la orden a la muestra y el resultado. Cada resultado pasa por un flujo de validación antes de publicarse.",
+        "intro": "LabFlow gestiona un laboratorio de diagnóstico de principio a fin, del paciente y la orden a la muestra y el resultado. Cada resultado pasa por un flujo de validación antes de publicarse. También gestiona la facturación.",
         "sections": [
           {
             "heading": "¿Qué abarca LabFlow?",
@@ -314,7 +314,7 @@
       "lifewell": {
         "card": "Conviene saber: las secciones de salud, mente y etapas de la vida son opcionales; las páginas de tus personas funcionan sin ellas.",
         "title": "LifeWell, un registro para varios controles de salud",
-        "intro": "LifeWell reúne signos vitales, agua, medicamentos, sueño y nutrición en una sola app. Funciona en la web y en Android, y se sincroniza entre ambos.",
+        "intro": "LifeWell reúne signos vitales, agua, medicamentos, sueño y nutrición en una sola app. Funciona en la web y en Android, y se sincroniza entre ambos. También incluye los hitos del bebé.",
         "sections": [
           {
             "heading": "¿Qué se puede registrar en LifeWell?",
@@ -342,7 +342,7 @@
       "macleanup": {
         "card": "Conviene saber: sus 28 secciones no se comportan igual, así que mira cuáles usan la Papelera antes de contar con recuperar un archivo.",
         "title": "macleanup para el Mac de al lado",
-        "intro": "macleanup es la contraparte para macOS de linux-cleanup. Usa el mismo catálogo de secciones y hace una simulación real antes de eliminar nada.",
+        "intro": "macleanup es la contraparte para macOS de linux-cleanup. Usa el mismo catálogo de secciones y hace una simulación real antes de eliminar nada. Nunca las carpetas personales.",
         "sections": [
           {
             "heading": "¿Qué tan parecido es a linux-cleanup?",
@@ -370,7 +370,7 @@
       "native-update": {
         "card": "Conviene saber: además de Capacitor, un SDK de Flutter actualiza imágenes y configuración en Android, y un SDK de React Native actualiza el paquete JavaScript.",
         "title": "Native Update para la corrección que no puede esperar la revisión",
-        "intro": "Native Update entrega actualizaciones de paquetes en vivo, por aire (OTA), a apps de Capacitor. También muestra avisos dentro de la app para instalar actualizaciones de la tienda y dejar reseñas.",
+        "intro": "Native Update entrega actualizaciones de paquetes en vivo, por aire (OTA), a apps de Capacitor. También muestra avisos dentro de la app para instalar actualizaciones de la tienda y dejar reseñas. Sin esperar a la tienda.",
         "sections": [
           {
             "heading": "¿Qué problema resuelve?",
@@ -399,7 +399,7 @@
       "netcage": {
         "card": "Conviene saber: los perfiles agrupan varias apps bajo un mismo horario de días y horas.",
         "title": "NetCage para una app, no para todo el teléfono",
-        "intro": "NetCage puede bloquear el Wi-Fi y los datos móviles de una app de Android elegida mientras el resto del teléfono sigue conectado.",
+        "intro": "NetCage puede bloquear el Wi-Fi y los datos móviles de una app de Android elegida mientras el resto del teléfono sigue conectado. Los perfiles aplican reglas en los días y horas elegidos.",
         "sections": [
           {
             "heading": "¿Qué bloquea NetCage?",
@@ -427,7 +427,7 @@
       "pregnancypal": {
         "card": "Conviene saber: el informe para la visita médica y el registro en PDF vienen con los planes Plus y Family.",
         "title": "PregnancyPal y la exportación que lleva a la consulta",
-        "intro": "PregnancyPal sigue el embarazo semana a semana, con nutrición y ejercicio. Los signos vitales, síntomas, el ánimo y las citas van al mismo registro.",
+        "intro": "PregnancyPal sigue el embarazo semana a semana, con nutrición y ejercicio. Los signos vitales, síntomas, el ánimo y las citas van al mismo registro. Se exporta en PDF.",
         "sections": [
           {
             "heading": "¿Qué sigue PregnancyPal?",
@@ -513,7 +513,7 @@
       "smsapp": {
         "card": "Conviene saber: está hecho para números móviles normales de Pakistán, y el teléfono espacia los mensajes en vez de enviarlos todos a la vez.",
         "title": "SMS App para mensajes desde su propio número",
-        "intro": "SMS App envía SMS a gran escala desde su propio dispositivo Android. Los mensajes salen uno a uno, en lotes o programados.",
+        "intro": "SMS App envía SMS a gran escala desde su propio dispositivo Android. Los mensajes salen uno a uno, en lotes o programados. Varios teléfonos pueden unirse a un grupo de voluntarios.",
         "sections": [
           {
             "heading": "¿Desde dónde se envían los mensajes?",
@@ -541,7 +541,7 @@
       },
       "strata-storage": {
         "card": "Conviene saber: los valores seguros van al Llavero de iOS y a las preferencias cifradas de Android.",
-        "title": "Strata Storage para el secreto que no debería estar en localStorage",
+        "title": "Strata Storage para secretos fuera de localStorage",
         "intro": "Strata Storage es una sola API de almacenamiento sobre localStorage, IndexedDB, cookies y el almacenamiento nativo. En iOS y Android llega a Keychain y Keystore.",
         "sections": [
           {
@@ -571,7 +571,7 @@
       "tilawah": {
         "card": "Conviene saber: las lecciones a tu ritmo guardan tu progreso entre una sesión y otra.",
         "title": "Tilawah y un maestro a la hora que le conviene",
-        "intro": "Tilawah ofrece lecciones grabadas de Tajweed y Tafseer y sesiones de recitación en vivo, uno a uno. Las sesiones se reservan en la zona horaria del estudiante.",
+        "intro": "Tilawah ofrece lecciones grabadas de Tajweed y Tafseer y sesiones de recitación en vivo, uno a uno. Las sesiones se reservan en la zona horaria del estudiante. Su progreso queda registrado.",
         "sections": [
           {
             "heading": "¿Qué enseña Tilawah?",
@@ -599,7 +599,7 @@
       "trizlink": {
         "card": "Conviene saber: puedes redactar publicaciones para redes allí, pero la publicación no está activada.",
         "title": "Trizlink y lo que pasa después de compartir un enlace",
-        "intro": "Trizlink crea enlaces cortos con su marca y slugs personalizados, y cuenta los clics. También crea páginas de enlace en la biografía con dominios propios.",
+        "intro": "Trizlink crea enlaces cortos con su marca y slugs personalizados, y cuenta los clics. También crea páginas de enlace en la biografía con dominios propios. Su destino puede cambiar después.",
         "sections": [
           {
             "heading": "¿Qué se puede acortar?",
@@ -685,7 +685,7 @@
       "windowsweep": {
         "card": "Conviene saber: nombra cada ruta antes de tocarla, así que lee la lista antes de confirmar.",
         "title": "windowsweep para el Windows junto a su Linux",
-        "intro": "windowsweep es una herramienta de limpieza para Windows que hace primero una simulación. Los archivos personales se eligen fila por fila, nunca en bloque.",
+        "intro": "windowsweep es una herramienta de limpieza para Windows que hace primero una simulación. Los archivos personales se eligen fila por fila, nunca en bloque. No hace llamadas de red.",
         "sections": [
           {
             "heading": "¿Cómo trata los archivos personales?",
@@ -714,7 +714,7 @@
       "ztools": {
         "card": "Conviene saber: mira la etiqueta de una herramienta antes de pegar algo privado, porque algunas envían el texto a un servidor.",
         "title": "ZTools cuando la entrada no debe salir de su equipo",
-        "intro": "ZTools es una caja de herramientas para desarrolladores y creadores. Cada herramienta funciona en el navegador, así que lo que usted escribe no se sube.",
+        "intro": "ZTools es una caja de herramientas para desarrolladores y creadores. Cada herramienta funciona en el navegador, así que lo que usted escribe no se sube. Se puede buscar en él y funciona sin conexión.",
         "sections": [
           {
             "heading": "¿Qué herramientas trae?",

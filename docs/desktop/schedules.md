@@ -1,7 +1,8 @@
 ---
 sidebar_position: 3
-title: Schedules
-description: Scheduled dry runs and all-safe cleanups as systemd user timers.
+title: "Schedules in the desktop app"
+description: "Schedules in Pro and Team: dry runs or all-safe cleanups as systemd user timers, daily, weekly or monthly, with a missed run caught up at the next login."
+sidebar_label: "Schedules"
 ---
 
 # Schedules

@@ -1,6 +1,6 @@
 ---
 title: What it deletes
-description: The Linux cleanup modes and their target paths, with the difference between routine caches, system work and personal files.
+description: "Which caches and leftovers each linux-cleanup mode removes, with each target path, and the line between routine caches, system work and personal files."
 sidebar_position: 1
 ---
 

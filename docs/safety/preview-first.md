@@ -1,6 +1,6 @@
 ---
 title: Preview before deleting
-description: Use a read-only scan and a dry run to inspect linux-cleanup paths before permanent deletion.
+description: "Start with --scan, then run the cleanup mode with --dry-run: see paths and sizes, then the exact actions, before deleting for good. --self-test checks first."
 sidebar_position: 2
 ---
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: linux-cleanup and CleanMate
-description: How linux-cleanup and CleanMate differ, from their own pages, checked 2026-12-20.
+description: "A macOS and Ubuntu cleaner with desktop and terminal apps; it reviews first. How it differs from linux-cleanup, from its own pages, checked 2026-12-20."
 ---
 
 # linux-cleanup and CleanMate

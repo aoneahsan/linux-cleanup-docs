@@ -29,7 +29,7 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get linux-cleanup',
-  description: 'Every place linux-cleanup is released: the npm package, the desktop app, the website and these docs.',
+  description: 'Every place linux-cleanup is released: the npm package for a terminal, the desktop app for Linux, the website and these docs, each with the link to get it.',
   lead: 'One command on npm, the same cleanup in a desktop window, the website that explains it, and these docs a tab away.',
 } as const;
 

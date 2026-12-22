@@ -1,7 +1,8 @@
 ---
-title: Recovery
-description: What to do after an unwanted linux-cleanup deletion — inspect available logs, restore from a backup or source, and avoid further disk writes where recovery matters.
+title: "Recovery after an unwanted deletion"
+description: "After an unwanted linux-cleanup deletion: stop writing to the disk if something irreplaceable went, read the local log, and restore from a backup or source."
 sidebar_position: 91
+sidebar_label: "Recovery"
 ---
 
 # Recovery

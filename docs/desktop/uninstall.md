@@ -1,7 +1,8 @@
 ---
 sidebar_position: 7
-title: Uninstall
-description: Remove the desktop app, its schedules and what it keeps on your computer.
+title: "Uninstall the desktop app"
+description: "Remove the linux-cleanup desktop app: delete its schedules first, since they run outside the app, then the AppImage or .deb, then the folders it keeps."
+sidebar_label: "Uninstall"
 ---
 
 # Uninstall

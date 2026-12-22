@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: Accounts and plans
-description: Free, Pro and Team in the linux-cleanup desktop app, and what signing in changes.
+description: "Free, Pro and Team in the linux-cleanup desktop app. Every plan has the full cleanup and unlimited dry runs; plans change real runs, receipts and schedules."
 ---
 
 # Accounts and plans

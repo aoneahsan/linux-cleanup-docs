@@ -1,6 +1,6 @@
 ---
 title: Machine-readable events
-description: Version 1 NDJSON events for local scans and non-interactive all-safe runs.
+description: "Version 1 of --json-events: newline-delimited JSON for local scans and non-interactive all-safe runs. Each event, its fields, and why it stays local."
 sidebar_position: 8
 ---
 

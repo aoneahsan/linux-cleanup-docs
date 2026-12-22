@@ -1,7 +1,8 @@
 ---
-title: About
-description: Who built linux-cleanup, the design principles behind it, its licence, and how to get in touch or contribute.
+title: "About linux-cleanup and who builds it"
+description: "Who builds linux-cleanup: Ahsan Mahmood, an independent software engineer. Why the tool exists, its design principles, its licence and how to get in touch."
 sidebar_position: 95
+sidebar_label: "About"
 ---
 
 # About

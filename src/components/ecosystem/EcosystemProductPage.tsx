@@ -25,8 +25,11 @@ export default function EcosystemProductPage({ copy, product }: { copy: Copy; pr
   const c = e.products[product.id];
   const checked = product.facts.filter((f) => c.facts.includes(f.id)).reduce((d, f) => (f.checked > d ? f.checked : d), '');
   return (
-    <Layout title={c.title} description={c.intro}>
+    <Layout description={c.intro}>
       <Head>
+        {/* The product title alone: with the site suffix most titles pass sixty characters. */}
+        <title>{c.title}</title>
+        <meta property="og:title" content={c.title} />
         <script type="application/ld+json">{JSON.stringify(jsonLd(product, c.intro))}</script>
       </Head>
       <main className="container margin-vert--lg eco-page">

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Troubleshooting the app
-description: The AppImage will not start, sign-in does not finish, the account server is unreachable, or a schedule did not run.
+description: "Fixes for the linux-cleanup desktop app: an AppImage that will not open, FUSE or WebKitGTK errors, sign-in that stalls, or a schedule that did not run."
 ---
 
 # Troubleshooting the app

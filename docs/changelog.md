@@ -1,7 +1,8 @@
 ---
-title: Changelog
-description: Release history for linux-cleanup, including dry runs, release notices and local JSON events.
+title: "Changelog: every linux-cleanup release"
+description: "Release history for linux-cleanup, newest first, in the Keep a Changelog format: dry runs, release notices, JSON events and changes to what a cleanup removes."
 sidebar_position: 94
+sidebar_label: "Changelog"
 ---
 
 # Changelog

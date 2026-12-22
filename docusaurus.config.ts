@@ -260,9 +260,9 @@ const config: Config = {
         blog: {
           routeBasePath: 'feed',
           path: 'blog',
-          blogTitle: 'Release notes',
+          blogTitle: 'Release notes for the CLI and desktop app',
           rehypePlugins: [rehypeLinkLaw],
-          blogDescription: 'Every linux-cleanup release, command line and desktop app, newest first.',
+          blogDescription: 'Every linux-cleanup release, command line and desktop app, newest first: what changed in each version, how to get it, and an RSS feed for the next one.',
           blogSidebarTitle: 'Releases',
           blogSidebarCount: 'ALL',
           postsPerPage: 'ALL',

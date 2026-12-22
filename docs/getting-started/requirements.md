@@ -1,7 +1,8 @@
 ---
-title: Requirements
+title: "Requirements before the first run"
 description: What linux-cleanup needs to run — bash 4+, GNU coreutils, Linux only — plus the optional dependencies that unlock report export and the visual menu.
 sidebar_position: 1
+sidebar_label: "Requirements"
 ---
 
 # Requirements

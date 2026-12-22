@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Compare Linux cleaners
-description: Ten Linux disk cleaners next to linux-cleanup, each from its own pages, with the date we checked.
+description: "Ten Linux disk cleaners next to linux-cleanup, each described from its own site or repository and dated. Facts their pages do not state are marked as such."
 ---
 
 # Compare Linux cleaners

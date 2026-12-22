@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: linux-cleanup and Disk Cleaner
-description: How linux-cleanup and Disk Cleaner differ, from their own pages, checked 2026-12-20.
+description: "A Linux GTK cleaner with disk visualizations and suggested cleanup tasks. How it differs from linux-cleanup, from its own pages, checked 2026-12-20."
 ---
 
 # linux-cleanup and Disk Cleaner

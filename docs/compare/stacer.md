@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: linux-cleanup and Stacer
-description: How linux-cleanup and Stacer differ, from their own pages, checked 2026-12-20.
+description: "A Linux system monitor and optimizer with a system cleaner and startup-app controls. How it differs from linux-cleanup, from its own pages, checked 2026-12-20."
 ---
 
 # linux-cleanup and Stacer

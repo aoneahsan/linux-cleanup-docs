@@ -1,6 +1,6 @@
 ---
 title: Editor extensions
-description: Remove superseded VS Code and Cursor extension versions — the older copies left behind when an extension updates — subject to a supersession check and the staleness gate.
+description: "--editor-ext removes old VS Code and Cursor extension versions left by updates, only when a newer version exists and the old one has been idle 100 days."
 sidebar_position: 11
 ---
 

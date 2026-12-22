@@ -1,7 +1,8 @@
 ---
-title: Menu
-description: The numbered jump-to menu that lets you run a single linux-cleanup category at a time instead of the full walkthrough.
+title: "Menu mode: one category at a time"
+description: "--menu prints a numbered list of every linux-cleanup category and runs the one you pick, then returns to the list. The safety rules match the walkthrough."
 sidebar_position: 4
+sidebar_label: "Menu"
 ---
 
 # Menu

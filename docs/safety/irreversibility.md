@@ -1,6 +1,6 @@
 ---
 title: Deletion is permanent
-description: linux-cleanup has no undo, no trash, and no backup step. What that means in practice, why it was designed that way, and what your options actually are afterwards.
+description: "linux-cleanup calls rm -rf: no undo, no trash, no backup step. What that means before your first real run, why it was built so, and what you can do after."
 sidebar_position: 4
 ---
 

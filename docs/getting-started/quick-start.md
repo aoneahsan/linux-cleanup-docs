@@ -1,7 +1,8 @@
 ---
-title: Quick start
+title: "Quick start: your first safe cleanup"
 description: Run your first linux-cleanup session in about ten minutes — verify the guards, audit read-only, then run the guided walkthrough and read the report.
 sidebar_position: 3
+sidebar_label: "Quick start"
 ---
 
 # Quick start

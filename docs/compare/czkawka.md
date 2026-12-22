@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: linux-cleanup and Czkawka
-description: How linux-cleanup and Czkawka differ, from their own pages, checked 2026-12-20.
+description: "A file finder for duplicates, empty folders, similar media and other clutter. How it differs from linux-cleanup, from its own pages, checked 2026-12-20."
 ---
 
 # linux-cleanup and Czkawka

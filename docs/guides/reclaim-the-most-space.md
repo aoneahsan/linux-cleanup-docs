@@ -1,6 +1,6 @@
 ---
 title: Reclaim space deliberately
-description: Inspect Linux disk use, preview each cleanup mode, then choose cache, project or system paths one at a time.
+description: "Find what fills a Linux disk, preview each cleanup mode, then choose cache, project or system paths one at a time. A root's size is not what a cleanup removes."
 sidebar_position: 1
 ---
 

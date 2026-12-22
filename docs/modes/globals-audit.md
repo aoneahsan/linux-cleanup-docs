@@ -1,7 +1,8 @@
 ---
-title: Globals audit
-description: A read-only audit of globally installed npm, pnpm, yarn, bun and deno packages, marking each as recently used, depended upon, or stale — and printing uninstall commands you run yourself.
+title: "Globals audit of package managers"
+description: "--globals lists global npm, pnpm, yarn, bun and deno packages, marks each recently used, needed by another, or stale, and prints uninstall commands for you."
 sidebar_position: 12
+sidebar_label: "Globals audit"
 ---
 
 # Globals audit

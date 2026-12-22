@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Dry run, real run, receipt
-description: The first launch, then the one path every cleanup takes in the desktop app — dry run, confirm, real run, receipt.
+description: "The first launch of the linux-cleanup desktop app, then the four steps every cleanup takes in order: dry run, confirm, real run, receipt. None can be skipped."
 ---
 
 # Dry run, real run, receipt

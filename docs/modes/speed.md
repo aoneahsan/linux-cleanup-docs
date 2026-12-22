@@ -1,6 +1,6 @@
 ---
 title: Speed diagnosis
-description: Inspect Linux temperature, pressure and startup work, then decide whether to apply each suggested change.
+description: "--speed shows where a Linux machine spends time: heat, CPU, memory and I/O pressure, heavy processes and startup work. Each suggested change asks first."
 sidebar_position: 16
 ---
 

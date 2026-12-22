@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: linux-cleanup and Ubuntu Cleaner
-description: How linux-cleanup and Ubuntu Cleaner differ, from their own pages, checked 2026-12-20.
+description: "A Bash cleaner for Ubuntu, Debian and Mint, with package and developer-cache upkeep. How it differs from linux-cleanup, from its own pages, checked 2026-12-20."
 ---
 
 # linux-cleanup and Ubuntu Cleaner

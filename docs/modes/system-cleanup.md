@@ -1,6 +1,6 @@
 ---
 title: System cleanup (sudo)
-description: "The sudo system mode: apt, journal, Snap, kernel listing, aged files in /tmp and optional page-cache eviction."
+description: "--system asks for sudo, then for each step: apt autoremove and clean, the journal, Snap revisions, kernel listing, old files in /tmp and page-cache eviction."
 sidebar_position: 7
 ---
 

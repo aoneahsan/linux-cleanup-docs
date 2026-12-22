@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: The desktop app
-description: What the linux-cleanup desktop app is, how it runs the CLI, and what it sends off your computer.
+description: "The linux-cleanup desktop app is the same CLI in a window, running the all-safe cleanup as a dry run, then a real run. What it sends off your computer."
 ---
 
 # The desktop app

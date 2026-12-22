@@ -1,6 +1,6 @@
 ---
-title: linux-cleanup
-description: A Bash command-line utility that reclaims disk space on Linux by permanently deleting regenerable caches, behind a path allowlist, a staleness gate, and interactive confirmation.
+title: "Free Linux disk space from old caches"
+description: "The manual for linux-cleanup, a Bash tool that removes regenerable Linux caches for good, and its desktop app: the paths each mode visits and what it refuses."
 slug: /
 sidebar_label: Introduction
 sidebar_position: 1

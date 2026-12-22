@@ -1,7 +1,8 @@
 ---
-title: FAQ
-description: Answers about linux-cleanup paths, its release check, dry runs, permanent deletion and distribution support.
+title: "FAQ: paths, dry runs and deletion"
+description: "Answers about linux-cleanup: whether it can delete your code, which paths it visits, the release check, dry runs, permanent deletion and supported distros."
 sidebar_position: 93
+sidebar_label: "FAQ"
 ---
 
 # FAQ

@@ -1,7 +1,8 @@
 ---
-title: Safety guards
-description: The four independent gates a path must clear before linux-cleanup deletes it — the path allowlist, the staleness gate, interactive-only personal modes, and sudo confinement.
+title: "Safety guards: the four gates"
+description: "The four gates a path must clear before linux-cleanup deletes it: the path allowlist, the staleness gate, interactive-only personal modes, and confined sudo."
 sidebar_position: 3
+sidebar_label: "Safety guards"
 ---
 
 # Safety guards

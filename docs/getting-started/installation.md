@@ -1,7 +1,8 @@
 ---
-title: Installation
-description: Install linux-cleanup three ways — zero-install with npx, globally with npm, or by cloning the repository — and verify the install before running anything destructive.
+title: "Install the linux-cleanup CLI"
+description: "Install linux-cleanup three ways: npx with no install, a global npm install, or a git clone. All run the same Bash script; check the version before a real run."
 sidebar_position: 2
+sidebar_label: "Installation"
 ---
 
 # Installation
