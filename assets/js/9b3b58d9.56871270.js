@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunklinux_cleanup_docs||=[]).push([[8543],{73650(e){e.exports=JSON.parse('{"metadata":{"permalink":"/feed","page":1,"postsPerPage":11,"totalPages":1,"totalCount":11,"blogDescription":"Every linux-cleanup release, command line and desktop app, newest first.","blogTitle":"Release notes"}}')}}]);

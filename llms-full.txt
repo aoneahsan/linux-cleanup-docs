@@ -1666,7 +1666,7 @@ Last updated on 27 Nov 2026
 Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/
 
 ZAIONS PRODUCTS
-24 products from the same team, each listed with one line on what it does. linux-cleanup is not in the list; you are already here.
+24 products from the same team, each listed with one line on what it does and a page of its own. linux-cleanup is not in the list; you are already here.
 
 - Web app Rent Party
 
@@ -1796,7 +1796,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/achat/
 
 All products from Zaions
 Web app
-AchatAI is a messaging app on the web and Android for people you chose. Someone can reach you by username, invite link or QR code.
+AchatAI is a messaging app on the web and Android for people you chose. Someone can reach you by username, invite link or QR code. It also has anonymous rooms.
 Visit AchatAI ↗
 
 ## Who is AchatAI for?
@@ -1825,7 +1825,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
 
 All products from Zaions
 Developer
-Ahsan Mahmood builds full-stack software from Lahore, Pakistan, for clients anywhere in the world. Nine engineering services are open to hire, and 29 products of his own are live.
+Ahsan Mahmood builds full-stack software from Lahore, Pakistan, for clients anywhere. Nine services are open to hire, and 29 products of his own are live.
 Visit aoneahsan.com ↗
 
 ## What has he shipped so far?
@@ -1854,7 +1854,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/callvault/
 
 All products from Zaions
 Android app
-CallVault records calls on Android through the audio source the phone makes available. The recordings stay on that phone unless you turn on private cloud backup.
+CallVault records calls on Android through the audio source the phone makes available. The recordings stay on the phone unless you turn on private cloud backup.
 Visit CallVault ↗
 
 ## How does CallVault record a call?
@@ -1883,7 +1883,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/capacitor-auth-manage
 
 All products from Zaions
 npm package
-Capacitor Auth Manager is an npm package with one Google sign-in call for web, Android and iOS. It does not pull in Firebase.
+Capacitor Auth Manager is an npm package with one Google sign-in call for web, Android and iOS. It does not pull in Firebase. Google is its one provider in 3.x.
 Visit Capacitor Auth Manager ↗
 
 ## What does the package do?
@@ -1941,7 +1941,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/eatthis/
 
 All products from Zaions
 Android app
-Eat This lets you look for food by nutrient, by how you feel or by time of day. It shows how much of a nutrient one serving gives.
+Eat This lets you look for food by nutrient, by how you feel or by time of day. It shows how much of a nutrient one serving gives. It also names a cheap pick.
 Visit Eat This ↗
 
 ## How do you search in Eat This?
@@ -1970,7 +1970,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/empora/
 
 All products from Zaions
 WordPress plugin
-Empora puts WooCommerce store modules in one WordPress plugin. A merchant decides which modules are switched on.
+Empora puts WooCommerce store modules in one WordPress plugin. A merchant decides which modules are switched on. Licences live in its web dashboard.
 Visit Empora ↗
 
 ## What is Empora?
@@ -1999,7 +1999,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/habitforge/
 
 All products from Zaions
 Web app
-HabitForge draws consistency as a rope. It thickens with each check-in and frays where you stopped.
+HabitForge draws consistency as a rope. It thickens with each check-in and frays where you stopped. It has friends, challenges and a leaderboard you can leave.
 Visit HabitForge ↗
 
 ## How does HabitForge show a habit?
@@ -2028,7 +2028,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/labflow/
 
 All products from Zaions
 Web app
-LabFlow runs a diagnostic lab from patient and order to sample and result. A result passes a validation workflow before it is released.
+LabFlow runs a diagnostic lab from patient and order to sample and result. A result passes a validation workflow before it is released. It handles billing too.
 Visit LabFlow ↗
 
 ## What does LabFlow cover?
@@ -2057,7 +2057,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/lifewell/
 
 All products from Zaions
 Web app
-LifeWell keeps vitals, water, medication, sleep and nutrition in one app. It runs on the web and Android and syncs between them.
+LifeWell keeps vitals, water, medication, sleep and nutrition in one app. It runs on the web and Android and syncs between them. Baby milestones are in it too.
 Visit LifeWell ↗
 
 ## What can you log in LifeWell?
@@ -2086,7 +2086,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/macleanup/
 
 All products from Zaions
 Desktop app + CLI
-macleanup is the macOS counterpart of linux-cleanup. It uses the same section catalogue and runs a real dry run before anything is removed.
+macleanup is the macOS counterpart of linux-cleanup. It uses the same section catalogue and runs a real dry run before anything is removed. No personal folders.
 Visit macleanup ↗
 
 ## How close is it to linux-cleanup?
@@ -2115,7 +2115,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/native-update/
 
 All products from Zaions
 Service + npm package
-Native Update delivers live over-the-air bundle updates to Capacitor apps. It also shows in-app prompts for store updates and reviews.
+Native Update delivers live over-the-air bundle updates to Capacitor apps. It also shows in-app prompts for store updates and reviews. It skips the store wait.
 Visit Native Update ↗
 
 ## What problem does it solve?
@@ -2144,7 +2144,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/netcage/
 
 All products from Zaions
 Android app
-NetCage can refuse Wi-Fi and mobile data for a selected Android app while the rest of the phone stays online.
+NetCage can refuse Wi-Fi and mobile data for a selected Android app while the rest of the phone stays online. Profiles apply rules on chosen days and times.
 Visit NetCage ↗
 
 ## What does NetCage block?
@@ -2173,7 +2173,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/pregnancypal/
 
 All products from Zaions
 Web app
-PregnancyPal tracks a pregnancy week by week, with nutrition and exercise. Vitals, symptoms, mood and appointments go into the same record.
+PregnancyPal tracks a pregnancy week by week, with nutrition and exercise. Vitals, symptoms, mood and appointments go into the same record. It exports as a PDF.
 Visit PregnancyPal ↗
 
 ## What does PregnancyPal track?
@@ -2231,7 +2231,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/slackvault/
 
 All products from Zaions
 Slack app
-SlackVault copies what your Slack plan still returns, from messages and threads to reactions, into a Firebase project your team owns. It reads from Slack and changes nothing there.
+SlackVault copies what your Slack plan still returns, from messages to reactions, into a Firebase project your team owns. It only reads from Slack.
 Visit SlackVault ↗
 
 ## What can it do inside Slack?
@@ -2260,7 +2260,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/smsapp/
 
 All products from Zaions
 Android app
-SMS App sends SMS at scale from your own Android device. Messages go one at a time, in batches or on a schedule.
+SMS App sends SMS at scale from your own Android device. Messages go one at a time, in batches or on a schedule. Several phones can join a volunteer pool.
 Visit SMS App ↗
 
 ## Where are the messages sent from?
@@ -2283,7 +2283,7 @@ From the product's own pages, checked 2026-12-16.
 
 ---
 
-# Strata Storage for the secret that should not sit in localStorage
+# Strata Storage for secrets kept out of localStorage
 
 Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/strata-storage/
 
@@ -2318,7 +2318,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/tilawah/
 
 All products from Zaions
 Web app
-Tilawah offers recorded Tajweed and Tafseer lessons and live one-on-one recitation sessions. Sessions are booked in the learner's timezone.
+Tilawah offers recorded Tajweed and Tafseer lessons and live one-on-one recitation sessions. Sessions are booked in the learner's timezone. Progress is tracked.
 Visit Tilawah ↗
 
 ## What does Tilawah teach?
@@ -2347,7 +2347,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/trizlink/
 
 All products from Zaions
 Web app
-Trizlink makes branded short links with custom slugs and counts the clicks. It also builds link-in-bio pages on custom domains.
+Trizlink makes branded short links with custom slugs and counts the clicks. It also builds link-in-bio pages on custom domains. Its target can change later.
 Visit Trizlink ↗
 
 ## What can you shorten?
@@ -2434,7 +2434,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/windowsweep/
 
 All products from Zaions
 Desktop app + CLI
-windowsweep is a Windows cleanup tool that runs a dry run first. Personal files are chosen row by row, never swept as a group.
+windowsweep is a Windows cleanup tool that runs a dry run first. Personal files are chosen row by row, never swept as a group. It makes no network calls.
 Visit windowsweep ↗
 
 ## How does it handle personal files?
@@ -2463,7 +2463,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/ztools/
 
 All products from Zaions
 Web app
-ZTools is a toolbox of developer and creator utilities. Each one runs in the browser, so your input is not uploaded.
+ZTools is a toolbox of developer and creator utilities. Each one runs in the browser, so your input is not uploaded. It is searchable and works offline.
 Visit ZTools ↗
 
 ## What tools does it carry?
