@@ -79,12 +79,14 @@ const config: Config = {
   // Update flow layer 2 and the legal notice (src/clientModules/siteChrome.ts) read these at runtime.
   customFields: {
     docsVersion: DOCS_VERSION,
+    // Page counting (src/clientModules/pageCount.ts). No id, no script.
+    gaMeasurementId: gaMeasurementId ?? '',
     releaseUrl: process.env.SUPABASE_URL?.trim() ?? '',
     releaseKey: process.env.SUPABASE_PUBLISHABLE_KEY?.trim() ?? '',
     releaseChannel: process.env.RELEASE_CHANNEL?.trim() === 'test' ? 'test' : 'production',
   },
   // Relative to the site folder, never require.resolve(): a resolved path would ship this machine's folders.
-  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts', './src/clientModules/siteChrome.ts'],
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts', './src/clientModules/siteChrome.ts', './src/clientModules/pageCount.ts'],
   plugins: [
     reactApart,
     noGlobalHighlighter,
@@ -295,7 +297,6 @@ const config: Config = {
             (code) => LOCALES.find((l) => l.code === code)?.htmlLang ?? code,
           ),
         },
-        ...(gaMeasurementId ? { gtag: { trackingID: gaMeasurementId, anonymizeIP: true } } : {}),
       } satisfies Preset.Options,
     ],
   ],

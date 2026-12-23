@@ -15,6 +15,7 @@ import ExecutionEnvironment from '@docusaurus/ExecutionEnvironment';
 import siteConfig from '@generated/docusaurus.config';
 import { defineStorage } from 'strata-storage';
 
+import { afterQuietStart } from './quietStart';
 import { decide, type ReleaseRecord, type StoredNotice } from './releaseGate';
 
 interface Fields {
@@ -153,7 +154,8 @@ function watch(): void {
   if (!FIELDS.releaseUrl || !FIELDS.releaseKey) return;
   const url = FIELDS.releaseUrl;
   const key = FIELDS.releaseKey;
-  void import('@supabase/realtime-js').then(({ RealtimeClient, REALTIME_SUBSCRIBE_STATES }) => {
+  // The record was read as the page started; the live channel can wait until the page has opened.
+  void afterQuietStart().then(() => import('@supabase/realtime-js')).then(({ RealtimeClient, REALTIME_SUBSCRIBE_STATES }) => {
     const client = new RealtimeClient(`${url.replace(/^http/, 'ws')}/realtime/v1`, { params: { apikey: key } });
     let joined = false;
     client

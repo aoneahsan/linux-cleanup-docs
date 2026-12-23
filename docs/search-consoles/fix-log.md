@@ -4,6 +4,12 @@ Newest first. One section per issue. Never published (excluded in `docusaurus.co
 
 ## Lighter first load · 2026-12-23
 
+Status: pending deploy.
+
+SEO-34, the blocking time. Code samples stay as served while a page starts; their buttons come alive one by one after the first touch, key or wheel turn, or after 8 seconds, and at once under the mouse (`src/theme/CodeBlock/`). Google Analytics and the release channel wait for the same moment (`src/clientModules/pageCount.ts`, `siteChrome.ts`). Local mobile Lighthouse on the home page: performance 85-96 to 99-100, blocking time 243-512 ms to 54-126 ms.
+
+## Lighter first load · 2026-12-23
+
 Status: live, gh-pages e1ed0f84 (main bf68d2a5); 16 files on the live site equal the build.
 
 SEO-33 and SEO-34, the speed checks. The home page's start-up script goes from 662,634 to 569,683 bytes: React sits in its own file, the code highlighter loads with the first code block, and links on screen are fetched one at a time. Long pages lay out their lower blocks as they come near, and a section link lays out the whole page first so it lands on its heading. Text links are underlined and the light code colours reach 4.5:1.
