@@ -4,7 +4,7 @@ Newest first. One section per issue. Never published (excluded in `docusaurus.co
 
 ## Lighter first load · 2026-12-23
 
-Status: pending deploy.
+Status: live, gh-pages 96b1a816 (main ed70cd0b); 16 files on the live site equal the build.
 
 SEO-34, blocking time on the home page, second pass. The blocks that wait for their turn were guessed so short that several counted as close to the screen and were laid out at once anyway. The first four are now guessed tall, which keeps the rest out of the first layout: 211 objects in its second pass became 69.
 
