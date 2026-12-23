@@ -4,7 +4,7 @@ Newest first. One section per issue. Never published (excluded in `docusaurus.co
 
 ## Lighter first load · 2026-12-23
 
-Status: pending deploy.
+Status: live, gh-pages e1ed0f84 (main bf68d2a5); 16 files on the live site equal the build.
 
 SEO-33 and SEO-34, the speed checks. The home page's start-up script goes from 662,634 to 569,683 bytes: React sits in its own file, the code highlighter loads with the first code block, and links on screen are fetched one at a time. Long pages lay out their lower blocks as they come near, and a section link lays out the whole page first so it lands on its heading. Text links are underlined and the light code colours reach 4.5:1.
 
