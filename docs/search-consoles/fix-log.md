@@ -4,7 +4,7 @@ Newest first. One section per issue. Never published (excluded in `docusaurus.co
 
 ## Lighter first load · 2026-12-23
 
-Status: pending deploy.
+Status: live, gh-pages b16f9a44 (main 1698a1e0); 16 files on the live site equal the build.
 
 SEO-34, the blocking time. Code samples stay as served while a page starts; their buttons come alive one by one after the first touch, key or wheel turn, or after 8 seconds, and at once under the mouse (`src/theme/CodeBlock/`). Google Analytics and the release channel wait for the same moment (`src/clientModules/pageCount.ts`, `siteChrome.ts`). Local mobile Lighthouse on the home page: performance 85-96 to 99-100, blocking time 243-512 ms to 54-126 ms.
 
