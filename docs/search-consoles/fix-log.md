@@ -4,6 +4,12 @@ Newest first. One section per issue. Never published (excluded in `docusaurus.co
 
 ## Lighter first load · 2026-12-23
 
+Status: pending deploy.
+
+SEO-34, blocking time on the home page, second pass. The blocks that wait for their turn were guessed so short that several counted as close to the screen and were laid out at once anyway. The first four are now guessed tall, which keeps the rest out of the first layout: 211 objects in its second pass became 69.
+
+## Lighter first load · 2026-12-23
+
 Status: live, gh-pages a978fb03 (main 2e251c9f); 16 files on the live site equal the build.
 
 SEO-34, blocking time on the home page. Most of the first layout went on waiting for the font of each text size on a very long page. The lower blocks now wait: they are laid out in turns, in idle moments after the page has loaded, and a press on a section link lays out the rest first, so it lands on its heading.
