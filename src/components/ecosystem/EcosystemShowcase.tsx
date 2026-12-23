@@ -67,7 +67,7 @@ export default function EcosystemShowcase(): React.JSX.Element | null {
 
   if (!band || products.length === 0) return null;
   return (
-    <section className="eco-band" aria-labelledby="eco-title"
+    <section data-later className="eco-band" aria-labelledby="eco-title"
       onPointerEnter={() => setHeld(true)} onPointerLeave={() => setHeld(false)}
       onFocus={() => setHeld(true)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setHeld(false); }}>
       <div className="container">

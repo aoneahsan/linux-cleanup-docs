@@ -86,7 +86,7 @@ const config: Config = {
     releaseChannel: process.env.RELEASE_CHANNEL?.trim() === 'test' ? 'test' : 'production',
   },
   // Relative to the site folder, never require.resolve(): a resolved path would ship this machine's folders.
-  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts', './src/clientModules/siteChrome.ts', './src/clientModules/pageCount.ts'],
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/layOutInTurns.ts', './src/clientModules/siteChrome.ts', './src/clientModules/pageCount.ts'],
   plugins: [
     reactApart,
     noGlobalHighlighter,
