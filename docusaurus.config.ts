@@ -15,6 +15,9 @@ import faqJsonLd from './src/plugins/faqJsonLd';
 import sitemapPage from './src/plugins/sitemapPage';
 import scriptFont from './src/plugins/scriptFont';
 import REMOVED_PATHS from './src/data/seo-removed-paths.json';
+import noGlobalHighlighter from './src/plugins/no-global-highlighter';
+import reactApart from './src/plugins/react-apart';
+import {lightCode} from './src/plugins/light-code';
 
 // ---------------------------------------------------------------------------
 // linux-cleanup — Documentation site config
@@ -81,8 +84,10 @@ const config: Config = {
     releaseChannel: process.env.RELEASE_CHANNEL?.trim() === 'test' ? 'test' : 'production',
   },
   // Relative to the site folder, never require.resolve(): a resolved path would ship this machine's folders.
-  clientModules: ['./src/clientModules/siteChrome.ts'],
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts', './src/clientModules/siteChrome.ts'],
   plugins: [
+    reactApart,
+    noGlobalHighlighter,
     noLocalPaths,
     ecosystemPages,
     robotsSitemaps(READY.map((l) => l.code)),
@@ -428,7 +433,7 @@ const config: Config = {
       copyright: `linux-cleanup — developed with love by the Zaions team · © ${new Date().getFullYear()} linux-cleanup · MIT-licensed and provided without warranty: it deletes files.`,
     },
     prism: {
-      theme: prismThemes.github,
+      theme: lightCode,
       darkTheme: prismThemes.dracula,
       additionalLanguages: ['bash', 'json', 'diff'],
     },

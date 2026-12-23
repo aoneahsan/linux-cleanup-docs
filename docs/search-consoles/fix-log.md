@@ -2,6 +2,12 @@
 
 Newest first. One section per issue. Never published (excluded in `docusaurus.config.ts`).
 
+## Lighter first load · 2026-12-23
+
+Status: pending deploy.
+
+SEO-33 and SEO-34, the speed checks. The home page's start-up script goes from 662,634 to 569,683 bytes: React sits in its own file, the code highlighter loads with the first code block, and links on screen are fetched one at a time. Long pages lay out their lower blocks as they come near, and a section link lays out the whole page first so it lands on its heading. Text links are underlined and the light code colours reach 4.5:1.
+
 ## 2026-12-19 — the product band was unreadable in light mode
 
 In light mode the "More from Zaions" band took the theme's pale footer colour, so its cream heading, text and buttons could not be read. It is now dark in both themes with the dark theme's yellow (`src/css/custom.css`, `.eco-band`). The active view tab on `/ecosystem` also got a readable text colour. Looked at in light and dark at 1440 and in light at 390.
