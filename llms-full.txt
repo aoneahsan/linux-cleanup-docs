@@ -493,7 +493,7 @@ Issues | github.com/aoneahsan/linux-cleanup/issues |
 Support the work | aoneahsan.com/payment |
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -872,7 +872,7 @@ The authoritative changelog lives in the
 source repository .
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -899,7 +899,7 @@ Czkawka | A file-finding utility for duplicates, empty folders, similar media an
 Safe Disk Cleaner | A GTK 4 app that explains disk categories and asks before deletion. | 2026-12-20 |
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -933,7 +933,7 @@ Choose linux-cleanup for developer caches it prunes only when idle, such as Grad
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -967,7 +967,7 @@ Choose linux-cleanup if you want a scriptable command line with a JSON event str
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1001,7 +1001,7 @@ Choose linux-cleanup for a Linux-only tool whose protected list refuses ~/Docume
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1035,7 +1035,7 @@ Choose linux-cleanup for caches, logs and temp files past an idle threshold; Czk
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1069,7 +1069,7 @@ Choose linux-cleanup if you want the tool to decide by rule which caches are pas
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1103,7 +1103,7 @@ Choose linux-cleanup if you want the same kind of decisions from a terminal, a d
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1137,7 +1137,7 @@ Choose linux-cleanup for a terminal-first cleanup you can run with npx or a cron
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1171,7 +1171,7 @@ Choose linux-cleanup for package-manager and developer caches past an idle thres
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1205,7 +1205,7 @@ Choose linux-cleanup if you would rather run a Bash script through npx with no b
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1239,7 +1239,7 @@ Choose linux-cleanup if you want the cleanup to run as your normal user and leav
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 20 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1265,7 +1265,7 @@ your plan. Account deletion, in Account , removes your account and synced number
 receipts, logs and reports on your computer stay where they are.
 
 Edit this page
-Last updated on 14 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1320,7 +1320,7 @@ failed. Receipts stay on this computer under Receipts & history , beside the CLI
 path or a file name ( What leaves your computer ).
 
 Edit this page
-Last updated on 21 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1369,7 +1369,7 @@ A release can also be marked required :
 If the app is offline when it checks, it carries on; a check that fails never blocks a run.
 
 Edit this page
-Last updated on 22 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1413,7 +1413,7 @@ A real run removes files the way the CLI does: permanently, with no copy kept. T
 recent dry run before a real run, and the confirm screen says this in plain words before anything runs.
 
 Edit this page
-Last updated on 21 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1442,7 +1442,7 @@ systemctl --user disable --now linux-cleanup-schedule- .timer
 ```
 
 Edit this page
-Last updated on 14 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1495,7 +1495,7 @@ Each run that did start leaves its stream in ~/.linux-cleanup/schedule-runs/ , a
 receipt when you next open it.
 
 Edit this page
-Last updated on 21 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1532,7 +1532,7 @@ A signed-in account lives on after the app is gone. Delete it from Account befor
 removes the account and its synced numbers from the server.
 
 Edit this page
-Last updated on 22 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -2659,7 +2659,7 @@ feature requests are equally welcome. See Send a bug report .
 - Recover anything it deleted
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -2782,7 +2782,7 @@ see Alias and cron .
 - Uninstall — complete removal, including alias and cron
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -2931,7 +2931,7 @@ Nothing is recoverable from the tool | Deletion is permanent |
 - "What are all the flags?" → CLI flags
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3036,7 +3036,7 @@ Output paths for the layout.
 - Quick start — your first cleanup
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3169,7 +3169,7 @@ linux-cleanup --uninstall-cron
 Full removal including the package itself: Uninstall .
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3226,7 +3226,7 @@ The full system mode uses apt and dpkg, so it is for Debian and Ubuntu. It reque
 The space recovered varies by machine and by other processes writing during the run. Inspect the final log and the paths kept before deciding whether another mode is needed.
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3488,7 +3488,7 @@ ls ~/.linux-cleanup 2>&1 # expect: No such file or directory
 - Installation — if you are reinstalling
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3607,7 +3607,7 @@ You want to reclaim personal files too | Stale personal files , interactively |
 - Safety guards — what still applies under -y
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3677,7 +3677,7 @@ the fix.
 - Troubleshooting
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3745,7 +3745,7 @@ Runs as step 4 of the guided walkthrough , and is included in
 - Modes overview
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3812,7 +3812,7 @@ If a runtime is on disk but not wired into your shell, --doctor is the mode that
 - Protected paths — why globals are never touched
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3880,7 +3880,7 @@ du -sh ~/* | sort -rh | head -20
 - Reclaim the most space
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3933,7 +3933,7 @@ ssh -T session where a full-screen dialog would misbehave.
 - Modes overview — every category the menu lists
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -4104,7 +4104,7 @@ Full detail: CLI flags and the
 modes matrix .
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -4257,7 +4257,7 @@ later — when you have time to read carefully — is a reasonable habit.
 - Home audit — find what is large first
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -4385,7 +4385,7 @@ re-download. See Recovery .
 - Recovery — using a session record after a surprise
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -4438,7 +4438,7 @@ Command | Question it answers |
 Read Preview before deleting for the sequence, then CLI flags for mode options.
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -4463,7 +4463,7 @@ A finding is a measurement or a condition, not proof that a particular app is fa
 For missing runtime commands in shell startup, use the separate Doctor mode. For disk space, start with a scan .
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -4510,7 +4510,7 @@ The size recovered depends on the machine. A disk-space change measured after th
 - Distro support
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -4831,7 +4831,7 @@ Include the log and a walkthrough record if one exists. See Send a bug report .
 - Troubleshooting — for problems that are not data loss
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -4945,7 +4945,7 @@ other | Unexpected — writes a crash bundle |
 Full table and the crash-trap logic: Exit codes .
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -5146,7 +5146,7 @@ Code | Usual cause |
 - Troubleshooting
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -5196,7 +5196,7 @@ then discard it instead of syncing it to a server.
 When --cleanup-logs removes the session log, summary.log is null .
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -5280,7 +5280,7 @@ Mode | Needs | Without it |
 - Modes overview — grouped by purpose
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -5391,7 +5391,7 @@ happened, not copies of what was deleted. See Recovery .
 - Report schema — the JSON structure
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -5544,7 +5544,7 @@ Troubleshooting .
 - What it deletes — the other side of the boundary
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -5734,7 +5734,7 @@ Writing a consumer:
 - Output paths — where the files live
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -5886,7 +5886,7 @@ drift; the assertion runs against the code you actually have.
 - What it deletes — the target inventory
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -6011,7 +6011,7 @@ outcome while it is still hypothetical.
 - Preview before deleting — the read-only modes
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -6068,7 +6068,7 @@ When the preview matches your intent, choose the mode you want and read its conf
 - CLI flags
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -6134,7 +6134,7 @@ The guard refuses root and protected home paths such as ~/Documents , ~/Pictures
 A real deletion has no undo. Preview before deleting explains the order to use before a cleanup.
 
 Edit this page
-Last updated on 27 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
