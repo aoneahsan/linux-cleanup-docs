@@ -1793,7 +1793,7 @@ Visit SMS App ↗ (opens in a new tab) Details
 
 - npm package Strata Storage
 
-Worth knowing: secure values go to the iOS Keychain and Android's encrypted preferences.
+Worth knowing: secure values go to the iOS Keychain and, on Android, behind a Keystore key.
 Visit Strata Storage ↗ (opens in a new tab) Details
 
 ---
@@ -2316,7 +2316,7 @@ No. It has zero dependencies and runs on web, iOS and Android.
 
 The linux-cleanup desktop app and website keep their settings through Strata Storage.
 
-From the product's own pages, checked 2026-12-16.
+From the product's own pages, checked 2026-12-24.
 
 ---
 
