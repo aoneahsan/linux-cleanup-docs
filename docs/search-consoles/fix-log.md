@@ -140,3 +140,10 @@ curl -s https://linux-cleanup-docs.aoneahsan.com/sitemap.xml | grep -c '/tags/\|
 - Google sitemap: sc-domain:aoneahsan.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-24 · seo-submit · docs
+
+- IndexNow: 20 new or changed addresses in groups of 100, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
