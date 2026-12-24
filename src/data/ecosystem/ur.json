@@ -539,7 +539,7 @@
         ]
       },
       "strata-storage": {
-        "card": "جاننے کی بات: محفوظ اقدار iOS Keychain اور Android کی انکرپٹڈ ترجیحات میں جاتی ہیں۔",
+        "card": "جاننے کی بات: محفوظ اقدار iOS Keychain میں جاتی ہیں، اور Android پر Keystore کی کلید سے محفوظ رہتی ہیں۔",
         "title": "Strata Storage، localStorage سے باہر رکھے رازوں کے لیے",
         "intro": "Strata Storage، localStorage، IndexedDB، کوکیز اور نیٹو اسٹوریج پر ایک ہی اسٹوریج API ہے۔ iOS اور Android پر یہ Keychain اور Keystore تک پہنچتا ہے۔",
         "sections": [

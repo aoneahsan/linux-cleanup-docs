@@ -540,7 +540,7 @@
         ]
       },
       "strata-storage": {
-        "card": "Vale saber: valores sensíveis vão para o Keychain do iOS e para as preferências criptografadas do Android.",
+        "card": "Vale saber: valores sensíveis vão para o Keychain do iOS e, no Android, ficam protegidos por uma chave do Keystore.",
         "title": "Strata Storage para segredos fora do localStorage",
         "intro": "O Strata Storage é uma única API de armazenamento sobre localStorage, IndexedDB, cookies e armazenamento nativo. No iOS e no Android, ele chega ao Keychain e ao Keystore.",
         "sections": [

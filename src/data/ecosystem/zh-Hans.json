@@ -538,7 +538,7 @@
         ]
       },
       "strata-storage": {
-        "card": "值得了解：需要保密的值会存进 iOS 钥匙串和 Android 的加密偏好设置。",
+        "card": "值得了解：需要保密的值会存进 iOS 钥匙串，在 Android 上则由 Keystore 密钥保护。",
         "title": "Strata Storage：让机密远离 localStorage",
         "intro": "Strata Storage 是一个覆盖 localStorage、IndexedDB、Cookie 和原生存储的统一存储 API。在 iOS 和 Android 上，它能使用 Keychain 和 Keystore。",
         "sections": [

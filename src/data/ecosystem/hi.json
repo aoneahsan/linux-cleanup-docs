@@ -539,7 +539,7 @@
         ]
       },
       "strata-storage": {
-        "card": "जानने लायक: सुरक्षित मान iOS Keychain और Android की एन्क्रिप्टेड प्राथमिकताओं में जाते हैं।",
+        "card": "जानने लायक: सुरक्षित मान iOS Keychain में जाते हैं, और Android पर Keystore की कुंजी से सुरक्षित रहते हैं।",
         "title": "Strata Storage, localStorage से दूर रखे सीक्रेट के लिए",
         "intro": "Strata Storage, localStorage, IndexedDB, कुकीज़ और नेटिव स्टोरेज पर एक ही स्टोरेज API है। iOS और Android पर यह Keychain और Keystore तक पहुँचता है।",
         "sections": [

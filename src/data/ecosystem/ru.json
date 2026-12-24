@@ -541,7 +541,7 @@
         ]
       },
       "strata-storage": {
-        "card": "Полезно знать: защищённые значения попадают в связку ключей iOS и в зашифрованные настройки Android.",
+        "card": "Полезно знать: защищённые значения попадают в связку ключей iOS, а на Android их защищает ключ из Keystore.",
         "title": "Strata Storage для секретов вне localStorage",
         "intro": "Strata Storage — единый API хранения поверх localStorage, IndexedDB, cookie и нативного хранилища. На iOS и Android он работает с Keychain и Keystore.",
         "sections": [

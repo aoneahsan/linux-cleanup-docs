@@ -538,7 +538,7 @@
         ]
       },
       "strata-storage": {
-        "card": "知っておくと良いこと：保護すべき値は iOS のキーチェーンと Android の暗号化された設定に保存されます。",
+        "card": "知っておくと良いこと：保護すべき値は iOS ではキーチェーンに保存され、Android では Keystore の鍵で守られます。",
         "title": "Strata Storage：localStorage の外に置く秘密のために",
         "intro": "Strata Storage は、localStorage、IndexedDB、Cookie、ネイティブストレージをまとめるひとつのストレージ API です。iOS と Android では Keychain と Keystore を使います。",
         "sections": [

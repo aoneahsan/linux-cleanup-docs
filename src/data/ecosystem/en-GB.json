@@ -539,7 +539,7 @@
         ]
       },
       "strata-storage": {
-        "card": "Worth knowing: secure values go to the iOS Keychain and Android's encrypted preferences.",
+        "card": "Worth knowing: secure values go to the iOS Keychain and, on Android, behind a Keystore key.",
         "title": "Strata Storage for secrets kept out of localStorage",
         "intro": "Strata Storage is one storage API over localStorage, IndexedDB, cookies and native storage. On iOS and Android it reaches Keychain and Keystore.",
         "sections": [

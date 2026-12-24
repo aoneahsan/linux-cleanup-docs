@@ -543,7 +543,7 @@
         ]
       },
       "strata-storage": {
-        "card": "من المفيد أن تعرف: القيم الحساسة تذهب إلى سلسلة مفاتيح iOS وإلى التفضيلات المشفرة في Android.",
+        "card": "من المفيد أن تعرف: القيم الحساسة تذهب إلى سلسلة مفاتيح iOS، ويحميها في Android مفتاح من Keystore.",
         "title": "Strata Storage لأسرار تبقى خارج localStorage",
         "intro": "Strata Storage واجهة برمجية واحدة للتخزين فوق localStorage وIndexedDB وملفات تعريف الارتباط والتخزين الأصلي، وتصل على iOS وAndroid إلى Keychain وKeystore.",
         "sections": [

@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "8f513907839f5046ac54b598a5ca7c412c6df7b3",
+  "sourceCommit": "1463147e60b3515bf3c02a43185552bd518d83f7",
   "vendoredOn": "2026-12-24",
   "currentProductId": "linux-cleanup",
   "products": [
@@ -588,8 +588,8 @@
         },
         {
           "id": "strata-storage-4",
-          "text": "The iOS Keychain and Android's encrypted preferences for secure values",
-          "checked": "2026-12-16"
+          "text": "The iOS Keychain and an Android Keystore key (AES-256-GCM) for secure values",
+          "checked": "2026-12-24"
         }
       ]
     },

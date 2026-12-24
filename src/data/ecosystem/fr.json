@@ -540,7 +540,7 @@
         ]
       },
       "strata-storage": {
-        "card": "Bon à savoir : les valeurs sensibles vont dans le trousseau iOS et dans les préférences chiffrées d'Android.",
+        "card": "Bon à savoir : les valeurs sensibles vont dans le trousseau iOS et, sur Android, derrière une clé du Keystore.",
         "title": "Strata Storage pour les secrets tenus hors de localStorage",
         "intro": "Strata Storage est une seule API de stockage au-dessus de localStorage, IndexedDB, des cookies et du stockage natif. Sur iOS et Android, elle atteint Keychain et Keystore.",
         "sections": [
