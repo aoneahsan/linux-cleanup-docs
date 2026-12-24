@@ -14,6 +14,10 @@ Check the [npm package](https://www.npmjs.com/package/linux-cleanup) for the cur
 The [source changelog](https://github.com/aoneahsan/linux-cleanup/blob/main/CHANGELOG.md) carries the
 complete record. The entries below explain changes that affect the cleanup decision.
 
+## 2.1.2 — 2026-12-24
+
+The npm page opens the product website, and the README shows the current logo. No change to what the script does.
+
 ## 2.1.1 — 2026-11-22
 
 `--help`, `--version`, the menu's About box and the feedback screen list the website, this manual and the

@@ -147,7 +147,7 @@
 .eco-actions a { color: var(--ifm-color-primary); font-weight: 600; }
 .eco-band-foot { margin-block-start: 1rem; }
 [dir='rtl'] .eco-dir { display: inline-block; transform: scaleX(-1); }
-.eco-page .eco-lead { font-size: 1.1rem; max-width: 46rem; }
+.eco-page .eco-lead { font-size: 1.1rem; max-width: 37rem; }
 .eco-page .eco-card { background: var(--ifm-background-surface-color); border-color: var(--ifm-color-emphasis-300); }
 .eco-page .eco-card p { color: var(--ifm-color-emphasis-800); }
 .eco-views { display: inline-flex; border: 1px solid var(--ifm-color-emphasis-300); border-radius: .5rem; overflow: hidden; margin-block: 1rem 1.5rem; }
@@ -172,8 +172,6 @@ html[lang='hi'] body { font-family: 'Noto Sans Devanagari', Arial, sans-serif; l
 html[lang='ar'] body { font-family: 'Noto Sans Arabic', Arial, sans-serif; line-height: 1.8; }
 html[lang='ur'] body { font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', serif; line-height: 2.1; }
 html:is([lang='hi'], [lang='ar'], [lang='ur']) * { letter-spacing: 0 !important; text-transform: none !important; }
-[dir='rtl'] code, [dir='rtl'] pre, [dir='rtl'] kbd { direction: ltr; unicode-bidi: isolate; }
-[dir='rtl'] pre { text-align: left; }
 
 /* A page here is long, and a phone laid all of it out, waiting on the font of every text size, before showing the top.
    What starts below the first screens is laid out as it comes near, or in turns once the page has loaded
@@ -190,3 +188,35 @@ main p > a:not([class*='button'], [class*='card']) {
   text-decoration-thickness: 0.06em;
   text-underline-offset: 0.2em;
 }
+
+/* ---- Every screen (2026-12-24): lines a reader can follow on a wide monitor, targets a finger can hit on a phone ---- */
+.theme-doc-markdown > :is(p, ul, ol, blockquote, .theme-admonition, details), .theme-doc-markdown > header + :is(p, ul, ol) { max-width: 37rem; }
+[dir='rtl'] .theme-doc-markdown > :is(p, ul, ol, blockquote, .theme-admonition, details), [dir='rtl'] .theme-doc-markdown > header + :is(p, ul, ol) { max-width: 31rem; }
+.eco-card p { font-size: 1rem; }
+.eco-actions a, .eco-band-foot a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.button:not(.button--sm) { min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center; white-space: normal; }
+
+@media (max-width: 996px), (pointer: coarse) {
+  .lc-legal-bar, .lc-release-note { font-size: 1rem; }
+  .navbar__toggle, .navbar-sidebar__close { min-width: 2.75rem; min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center; }
+  .navbar__brand, .navbar__search-input, .navbar__toggle ~ * button { min-height: 2.75rem; }
+  .navbar__search-input { font-size: 1rem; }
+  .breadcrumbs__link { min-width: 2.75rem; justify-content: center; }
+  .footer__link-item { min-width: 2.75rem; }
+  .breadcrumbs__link, .footer__link-item, .table-of-contents__link, .menu__link, .pagination-nav__link, .theme-doc-toc-mobile button, .theme-edit-this-page {
+    min-height: 2.75rem;
+    display: inline-flex;
+    align-items: center;
+  }
+  .menu__link, .theme-doc-toc-mobile button { display: flex; }
+  .pagination-nav__link { display: block; }
+}
+
+/* Commands, paths and file names keep their own left-to-right order inside Arabic and Urdu pages. Docusaurus mirrors
+   this whole stylesheet for those languages (ltr becomes rtl), so these rules opt out by name. */
+/*!rtl:begin:ignore*/
+[dir='rtl'] :is(pre, code, kbd, samp) { direction: ltr; unicode-bidi: isolate; }
+[dir='rtl'] pre, [dir='rtl'] pre code { text-align: left; }
+/*!rtl:end:ignore*/
+/* Nastaliq needs taller lines than the sidebar's default, which cut its descenders. */
+html[lang^='ur'] :is(.menu__link, .menu__list-item-collapsible, .table-of-contents__link, .breadcrumbs__link, .navbar__link, .dropdown__link) { line-height: 2.1; }

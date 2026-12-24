@@ -39,7 +39,7 @@ Read **[What it deletes](./safety/what-it-deletes.md)** and run
 
 | | |
 |---|---|
-| **Package version** | 2.1.1 on npm (2026-11-22); check `linux-cleanup --version` for the installed copy |
+| **Package version** | 2.1.2 on npm (2026-12-24); check `linux-cleanup --version` for the installed copy |
 | **Platform** | Linux only — `bash` ≥ 4 and GNU coreutils |
 | **License** | [MIT](https://github.com/aoneahsan/linux-cleanup/blob/main/LICENSE) — since 1.4.0 |
 | **Network access** | One public release-record request on start when online; installing or updating also uses npm or GitHub |
@@ -311,7 +311,7 @@ These docs are written in British English and published in ten languages: Englis
 Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu. Arabic and Urdu read
 right to left. Commands, flags and paths stay as you type them in every language. The pages follow the
 CLI as it is published on npm, and the [changelog](./changelog.md) records each release, from the 1.2.0
-switch to pruning through to 2.1.1.
+switch to pruning through to 2.1.2.
 
 ## Who makes linux-cleanup {#who-makes-it}
 

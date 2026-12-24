@@ -10,6 +10,10 @@ Historique des versions de `linux-cleanup`. Le format suit [Keep a Changelog](ht
 
 Consultez le [paquet npm](https://www.npmjs.com/package/linux-cleanup) pour la version publiée actuelle. Le [journal des modifications des sources](https://github.com/aoneahsan/linux-cleanup/blob/main/CHANGELOG.md) contient l’historique complet. Les entrées ci-dessous expliquent les changements qui influent sur la décision de nettoyage.
 
+## 2.1.2 — 2026-12-24 {#212--2026-12-24}
+
+La page npm ouvre ce site, et le README affiche le logo actuel. Le script ne change en rien.
+
 ## 2.1.1 — 2026-11-22 {#211--2026-11-22}
 
 `--help`, `--version`, la boîte « À propos » du menu et l’écran de retour indiquent le site, ce manuel et la page de téléchargement de l’application de bureau. Le `credits.tool_homepage` du rapport d’exécution est désormais le site du produit. La boîte « À propos » ne dit plus que le script ne fait aucun appel réseau : il lit une fois le registre public des versions au démarrage. Aucun changement dans ce que supprime chaque mode.

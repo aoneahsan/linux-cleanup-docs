@@ -10,6 +10,10 @@ sidebar_position: 94
 
 当前已发布的版本请查看 [npm 软件包](https://www.npmjs.com/package/linux-cleanup)。[源码中的更新日志](https://github.com/aoneahsan/linux-cleanup/blob/main/CHANGELOG.md)是完整的记录。下面的条目解释那些会影响清理决定的变化。
 
+## 2.1.2 — 2026-12-24 {#212--2026-12-24}
+
+npm 页面现在打开本网站，README 显示当前的标志。脚本的行为没有任何变化。
+
 ## 2.1.1 — 2026-11-22 {#211--2026-11-22}
 
 `--help`、`--version`、菜单的“关于”框和反馈界面会列出网站、本手册和桌面应用的下载页面。运行报告中的 `credits.tool_homepage` 现在指向产品网站。“关于”框不再声称脚本不发起任何网络请求：它会在启动时读取一次公开的版本记录。任何模式删除的内容都没有变化。
