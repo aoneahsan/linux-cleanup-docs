@@ -6,5 +6,73 @@
   "theme.blog.archive.description": {
     "message": "Every linux-cleanup release note on one page, grouped by year: the command line from 2.0.0 and the desktop app from 1.0.0, newest first, each one linked.",
     "description": "The page & hero description of the blog archive page"
+  },
+  "lc.legal.before": {
+    "message": "By using linux-cleanup-docs.aoneahsan.com, you agree to our ",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.privacy": {
+    "message": "Privacy Policy",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.and": {
+    "message": " and ",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.terms": {
+    "message": "Terms of Service",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.after": {
+    "message": ". This site counts page views, never anything about you, to improve linux-cleanup.",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.ok": {
+    "message": "Okay",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.release.headUrgent": {
+    "message": "UPDATE NEEDED NOW",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.headRequired": {
+    "message": "UPDATE NEEDED",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.title": {
+    "message": "This page is out of date.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noReason": {
+    "message": "A newer version of linux-cleanup-docs.aoneahsan.com is out, and this page needs it before you carry on.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.versions": {
+    "message": "This page: {running} · current: {latest}",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.update": {
+    "message": "Update",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeTitle": {
+    "message": "A newer version of this site is out ({latest}).",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeNext": {
+    "message": "Update now, or it is required from your next visit.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.later": {
+    "message": "Later",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.newTab": {
+    "message": "(opens in a new tab)",
+    "description": "Read out after a link that opens a new tab"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Skip to the content",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   }
 }

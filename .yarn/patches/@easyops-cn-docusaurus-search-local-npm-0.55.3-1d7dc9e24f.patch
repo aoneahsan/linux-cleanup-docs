@@ -1,0 +1,31 @@
+diff --git a/dist/client/client/theme/SearchBar/SearchBar.jsx b/dist/client/client/theme/SearchBar/SearchBar.jsx
+index 10ef222e098d751b8f0d402585c6643909af9ed3..d7331f9d8ff8ca00e1fd67ec596eac358b51ae3d 100644
+--- a/dist/client/client/theme/SearchBar/SearchBar.jsx
++++ b/dist/client/client/theme/SearchBar/SearchBar.jsx
+@@ -179,6 +179,8 @@ export default function SearchBar({ handleSearchBarToggle, }) {
+             });
+             return a;
+         };
++        // Building the box re-parents the input, which drops its focus: give it back only to a reader who is still there.
++        const stillInSearch = document.activeElement === searchBarRef.current;
+         search.current = autoComplete(searchBarRef.current, {
+             hint: false,
+             autoselect: true,
+@@ -262,7 +264,7 @@ export default function SearchBar({ handleSearchBarToggle, }) {
+         });
+         indexStateMap.current.set(searchContext, "done");
+         setLoading(false);
+-        if (focusAfterIndexLoaded.current) {
++        if (focusAfterIndexLoaded.current && stillInSearch) {
+             const input = searchBarRef.current;
+             if (input.value) {
+                 search.current?.autocomplete.open();
+@@ -398,7 +400,7 @@ export default function SearchBar({ handleSearchBarToggle, }) {
+             id: "theme.SearchBar.label",
+             message: "Search",
+             description: "The ARIA label and placeholder for search button",
+-        })} aria-label="Search" className={`navbar__search-input ${styles.searchInput}`} onMouseEnter={onInputMouseEnter} onFocus={onInputFocus} onBlur={onInputBlur} onChange={onInputChange} ref={searchBarRef} value={inputValue}/>
++        })} aria-label={translate({ id: "theme.SearchBar.label", message: "Search", description: "The ARIA label and placeholder for search button" })} className={`navbar__search-input ${styles.searchInput}`} onMouseEnter={onInputMouseEnter} onFocus={onInputFocus} onBlur={onInputBlur} onChange={onInputChange} ref={searchBarRef} value={inputValue}/>
+       {askAi && AskAIWidgetComponent && (<AskAIWidgetComponent ref={askAIWidgetRef} {...askAi}>
+           <span hidden></span>
+         </AskAIWidgetComponent>)}

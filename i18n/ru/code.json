@@ -354,7 +354,7 @@
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "Перейти к основному содержимому",
+    "message": "Сразу к содержанию",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {
@@ -486,5 +486,69 @@
   },
   "lc.lost.all": {
     "message": "Все страницы сайта"
+  },
+  "lc.legal.before": {
+    "message": "Пользуясь linux-cleanup-docs.aoneahsan.com, вы соглашаетесь с нашей ",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.privacy": {
+    "message": "Политикой конфиденциальности",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.and": {
+    "message": " и ",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.terms": {
+    "message": "Условиями использования",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.after": {
+    "message": ". Сайт считает просмотры страниц и ничего не узнаёт о вас — это нужно, чтобы улучшать linux-cleanup.",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.ok": {
+    "message": "Понятно",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.release.headUrgent": {
+    "message": "НУЖНО ОБНОВИТЬ СЕЙЧАС",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.headRequired": {
+    "message": "НУЖНО ОБНОВЛЕНИЕ",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.title": {
+    "message": "Эта страница устарела.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noReason": {
+    "message": "Вышла новая версия linux-cleanup-docs.aoneahsan.com, и без неё эта страница не сможет продолжить работу.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.versions": {
+    "message": "Эта страница: {running} · текущая: {latest}",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.update": {
+    "message": "Обновить",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeTitle": {
+    "message": "Вышла новая версия сайта ({latest}).",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeNext": {
+    "message": "Обновите сейчас, иначе обновление станет обязательным при следующем визите.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.later": {
+    "message": "Позже",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.newTab": {
+    "message": "(откроется в новой вкладке)",
+    "description": "Read out after a link that opens a new tab"
   }
 }

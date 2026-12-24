@@ -1,7 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config, LoadContext, Plugin } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { OTHER_PLATFORMS } from './src/data/platforms';
@@ -19,7 +18,7 @@ import scriptFont from './src/plugins/scriptFont';
 import REMOVED_PATHS from './src/data/seo-removed-paths.json';
 import noGlobalHighlighter from './src/plugins/no-global-highlighter';
 import reactApart from './src/plugins/react-apart';
-import {lightCode} from './src/plugins/light-code';
+import {darkCode, lightCode} from './src/plugins/light-code';
 
 // ---------------------------------------------------------------------------
 // linux-cleanup — Documentation site config
@@ -234,6 +233,8 @@ const config: Config = {
         docsRouteBasePath: '/',
         highlightSearchTermsOnTargetPage: true,
         explicitSearchResultPath: true,
+        // A fixed key combination nobody can change has no place here; Tab reaches the box in a few steps.
+        searchBarShortcut: false,
       },
     ],
   ],
@@ -443,7 +444,7 @@ const config: Config = {
     },
     prism: {
       theme: lightCode,
-      darkTheme: prismThemes.dracula,
+      darkTheme: darkCode,
       additionalLanguages: ['bash', 'json', 'diff'],
     },
   } satisfies Preset.ThemeConfig,

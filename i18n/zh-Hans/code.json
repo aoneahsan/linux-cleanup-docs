@@ -354,7 +354,7 @@
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "跳到主要内容",
+    "message": "跳到正文",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {
@@ -486,5 +486,69 @@
   },
   "lc.lost.all": {
     "message": "查看所有页面"
+  },
+  "lc.legal.before": {
+    "message": "使用 linux-cleanup-docs.aoneahsan.com 即表示您同意我们的",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.privacy": {
+    "message": "隐私政策",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.and": {
+    "message": "和",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.terms": {
+    "message": "服务条款",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.after": {
+    "message": "。本站只统计页面浏览量，从不记录与您有关的任何信息，用于改进 linux-cleanup。",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.ok": {
+    "message": "好的",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.release.headUrgent": {
+    "message": "需要立即更新",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.headRequired": {
+    "message": "需要更新",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.title": {
+    "message": "此页面已过期。",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noReason": {
+    "message": "linux-cleanup-docs.aoneahsan.com 有了新版本，继续之前此页面需要先更新。",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.versions": {
+    "message": "此页面：{running} · 当前：{latest}",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.update": {
+    "message": "更新",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeTitle": {
+    "message": "本站有新版本（{latest}）。",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeNext": {
+    "message": "现在更新，否则下次访问时必须更新。",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.later": {
+    "message": "稍后",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.newTab": {
+    "message": "（在新标签页中打开）",
+    "description": "Read out after a link that opens a new tab"
   }
 }

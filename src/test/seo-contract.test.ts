@@ -247,7 +247,7 @@ describe('docs build output', () => {
     for (const [locale, font] of Object.entries(fonts).filter(([l]) => LOCALES.includes(l))) {
       const $ = load(readFileSync(path.join(BUILD, locale, 'index.html'), 'utf8'));
       expect($(`head link[rel="stylesheet"][href="/fonts/${font}/font.css"]`).length, locale).toBe(1);
-      if (!['ja', 'zh-Hans'].includes(locale)) expect($(`head link[rel="preload"][as="font"][href^="/fonts/${font}/"]`).length, locale).toBe(1);
+      if (!['ja', 'zh-Hans'].includes(locale)) expect($(`head link[rel="preload"][as="font"][href^="/fonts/${font}/"]`).length, `${locale}: its script and its Latin`).toBe(2);
     }
     const en = load(readFileSync(path.join(BUILD, 'index.html'), 'utf8'));
     expect(en('head link[href^="/fonts/"]').length).toBe(0);
@@ -278,8 +278,8 @@ describe('docs build output', () => {
           expect(words(intro)).toBeLessThanOrEqual(250);
           expect(words(article.text())).toBeGreaterThanOrEqual(500);
         }
-        expect(article.find('h2#start-here').nextUntil('h2').filter('table').find('tbody tr').length).toBeGreaterThanOrEqual(3);
-        expect(article.find('h2#start-here').nextUntil('h2').filter('table').find('tbody tr').length).toBeLessThanOrEqual(5);
+        expect(article.find('h2#start-here').nextUntil('h2').find('tbody tr').length).toBeGreaterThanOrEqual(3);
+        expect(article.find('h2#start-here').nextUntil('h2').find('tbody tr').length).toBeLessThanOrEqual(5);
         const guides = article.find('h2#popular-guides').nextUntil('h2').filter('ul').children('li');
         expect(guides.length).toBeGreaterThanOrEqual(8);
         expect(guides.length).toBeLessThanOrEqual(12);

@@ -10,6 +10,10 @@ sidebar_position: 94
 
 当前已发布的版本请查看 [npm 软件包](https://www.npmjs.com/package/linux-cleanup)。[源码中的更新日志](https://github.com/aoneahsan/linux-cleanup/blob/main/CHANGELOG.md)是完整的记录。下面的条目解释那些会影响清理决定的变化。
 
+## 2.1.3 — 2026-12-24 {#213--2026-12-24}
+
+README 和 npm 页面现在准确说明脚本的行为：扫描只读取，真正的删除无法恢复。 清理方式与之前相同。
+
 ## 2.1.2 — 2026-12-24 {#212--2026-12-24}
 
 npm 页面现在打开本网站，README 显示当前的标志。脚本的行为没有任何变化。

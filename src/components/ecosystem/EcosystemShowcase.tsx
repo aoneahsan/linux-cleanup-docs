@@ -1,3 +1,4 @@
+import { NewTab } from '@site/src/components/NewTab';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import Link from '@docusaurus/Link';
 import { fill, useBand, type BandProduct } from './shared';
@@ -18,7 +19,7 @@ export function EcosystemCard({ p }: { p: BandProduct }): React.JSX.Element {
       </div>
       <p>{p.card}</p>
       <div className="eco-actions">
-        <a href={p.liveUrl} target="_blank" rel="noopener">{fill(band.visit, { product: p.visitName })} <span aria-hidden="true">↗</span></a>
+        <a href={p.liveUrl} target="_blank" rel="noopener">{fill(band.visit, { product: p.visitName })} <span aria-hidden="true">↗</span><NewTab /></a>
         <Link to={`/ecosystem/${p.id}`}>{band.details}</Link>
       </div>
     </article>

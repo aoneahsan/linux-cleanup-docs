@@ -18,9 +18,6 @@ const FONTS: Readonly<Record<string, string>> = {
   ur: 'noto-nastaliq-urdu',
 };
 
-/** A font split into more faces than this is a CJK subset set; preloading one of them buys nothing. */
-const MAX_PRELOAD_FACES = 5;
-
 /** The head tags for one locale: an optional preload of its script subset, then its stylesheet. */
 export function scriptFontTags(siteDir: string, locale: string): { tagName: string; attributes: Record<string, string> }[] {
   const font = FONTS[locale];
@@ -28,10 +25,9 @@ export function scriptFontTags(siteDir: string, locale: string): { tagName: stri
   const href = `/fonts/${font}/font.css`;
   const css = readFileSync(path.join(siteDir, 'static', href), 'utf8');
   const tags: { tagName: string; attributes: Record<string, string> }[] = [];
-  if ((css.match(/@font-face/g) ?? []).length <= MAX_PRELOAD_FACES) {
-    const file = /url\((\/fonts\/[^)]+\.woff2)\)/.exec(css)?.[1];
-    if (!file) throw new Error(`scriptFont: no woff2 in ${href}`);
-    tags.push({ tagName: 'link', attributes: { rel: 'preload', href: file, as: 'font', type: 'font/woff2', crossorigin: 'anonymous' } });
+  // The files cut for these pages end in `-400-700`: the script's letters and the basic Latin beside them.
+  for (const file of new Set([...css.matchAll(/url\((\/fonts\/[^)]+-400-700\.woff2)\)/g)].map((m) => m[1]))) {
+    tags.push({ tagName: 'link', attributes: { rel: 'preload', href: file, as: 'font', type: 'font/woff2', crossorigin: 'anonymous', fetchpriority: 'high' } });
   }
   tags.push({ tagName: 'link', attributes: { rel: 'stylesheet', href } });
   return tags;

@@ -354,7 +354,7 @@
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "メインコンテンツまでスキップ",
+    "message": "本文へ移動",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {
@@ -486,5 +486,69 @@
   },
   "lc.lost.all": {
     "message": "すべてのページを見る"
+  },
+  "lc.legal.before": {
+    "message": "linux-cleanup-docs.aoneahsan.com を利用すると、",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.privacy": {
+    "message": "プライバシーポリシー",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.and": {
+    "message": "と",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.terms": {
+    "message": "利用規約",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.after": {
+    "message": "に同意したものとみなされます。このサイトは linux-cleanup の改善のためにページビューだけを数え、あなたに関する情報は一切記録しません。",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.ok": {
+    "message": "OK",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.release.headUrgent": {
+    "message": "今すぐ更新が必要です",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.headRequired": {
+    "message": "更新が必要です",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.title": {
+    "message": "このページは古くなっています。",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noReason": {
+    "message": "linux-cleanup-docs.aoneahsan.com の新しいバージョンが公開されました。続けるには、このページを更新する必要があります。",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.versions": {
+    "message": "このページ：{running} ・ 最新：{latest}",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.update": {
+    "message": "更新",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeTitle": {
+    "message": "このサイトの新しいバージョンが公開されました（{latest}）。",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeNext": {
+    "message": "今すぐ更新してください。次回のアクセスからは更新が必須になります。",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.later": {
+    "message": "あとで",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.newTab": {
+    "message": "（新しいタブで開きます）",
+    "description": "Read out after a link that opens a new tab"
   }
 }

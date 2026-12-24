@@ -1,3 +1,4 @@
+import { NewTab } from '@site/src/components/NewTab';
 import React, { useEffect, useState } from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
@@ -66,7 +67,7 @@ export default function EcosystemPage({ copy }: { copy: Copy }): React.JSX.Eleme
                 <tr key={p.id}>
                   <td><Link to={`/ecosystem/${p.id}`}><bdi>{p.name}</bdi></Link></td>
                   <td>{p.card}</td>
-                  <td><a href={p.liveUrl} target="_blank" rel="noopener">{e.band.visit.replace('{product}', p.visitName)} ↗</a></td>
+                  <td><a href={p.liveUrl} target="_blank" rel="noopener">{e.band.visit.replace('{product}', p.visitName)} <span aria-hidden="true">↗</span><NewTab /></a></td>
                 </tr>
               ))}
             </tbody>

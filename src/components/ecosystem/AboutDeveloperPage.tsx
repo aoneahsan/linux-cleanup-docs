@@ -1,3 +1,4 @@
+import { NewTab } from '@site/src/components/NewTab';
 import React from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
@@ -10,7 +11,7 @@ interface Copy { about: { title: string; description: string; eyebrow: string; h
 
 /** One link of the "more" list: the docs' own /ecosystem page, or another of the team's sites (followed). */
 function More({ href, label }: { href: string; label: string }): React.JSX.Element {
-  return href.startsWith('/') ? <Link to={href}>{label}</Link> : <a href={href} target="_blank" rel="noopener">{label}</a>;
+  return href.startsWith('/') ? <Link to={href}>{label}</Link> : <a href={href} target="_blank" rel="noopener">{label}<NewTab /></a>;
 }
 
 /** /about-developer: who builds linux-cleanup, why, and the dated path it took (aoneahsan-cccs-about-developer). */
@@ -31,8 +32,8 @@ export default function AboutDeveloperPage({ copy }: { copy: Copy }): React.JSX.
         <h1>{a.h1}</h1>
         <p className="eco-lead">{a.lead}</p>
         <p className="eco-actions">
-          <a className="button button--primary" href={OWNER.person.url} target="_blank" rel="noopener">{a.portfolio} ↗</a>{' '}
-          <a className="button button--secondary" href={OWNER.organization.url} target="_blank" rel="noopener">{a.zaions}</a>
+          <a className="button button--primary" href={OWNER.person.url} target="_blank" rel="noopener">{a.portfolio} ↗<NewTab /></a>{' '}
+          <a className="button button--secondary" href={OWNER.organization.url} target="_blank" rel="noopener">{a.zaions}<NewTab /></a>
         </p>
         {a.sections.map((s) => (
           <section key={s.id}>

@@ -10,6 +10,10 @@ Historique des versions de `linux-cleanup`. Le format suit [Keep a Changelog](ht
 
 Consultez le [paquet npm](https://www.npmjs.com/package/linux-cleanup) pour la version publiée actuelle. Le [journal des modifications des sources](https://github.com/aoneahsan/linux-cleanup/blob/main/CHANGELOG.md) contient l’historique complet. Les entrées ci-dessous expliquent les changements qui influent sur la décision de nettoyage.
 
+## 2.1.3 — 2026-12-24 {#213--2026-12-24}
+
+Le README et la page npm disent maintenant exactement ce que fait le script : une analyse ne fait que lire, et une vraie suppression est définitive. Il nettoie comme avant.
+
 ## 2.1.2 — 2026-12-24 {#212--2026-12-24}
 
 La page npm ouvre ce site, et le README affiche le logo actuel. Le script ne change en rien.

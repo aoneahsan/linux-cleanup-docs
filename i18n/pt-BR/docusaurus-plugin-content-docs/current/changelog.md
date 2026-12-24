@@ -10,6 +10,10 @@ Histórico de versões do `linux-cleanup`. O formato segue o [Keep a Changelog](
 
 Veja o [pacote no npm](https://www.npmjs.com/package/linux-cleanup) para a versão publicada atual. O [histórico de mudanças do código](https://github.com/aoneahsan/linux-cleanup/blob/main/CHANGELOG.md) traz o registro completo. As entradas abaixo explicam as mudanças que afetam a decisão de limpeza.
 
+## 2.1.3 — 2026-12-24 {#213--2026-12-24}
+
+O README e a página do npm agora dizem exatamente o que o script faz: uma varredura só lê, e uma remoção real é permanente. Ele limpa do mesmo jeito de antes.
+
 ## 2.1.2 — 2026-12-24 {#212--2026-12-24}
 
 A página do npm abre este site, e o README mostra o logotipo atual. Nada muda no que o script faz.

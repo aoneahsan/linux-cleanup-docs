@@ -354,7 +354,7 @@
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "إنتقل إلى المحتوى الرئيسي",
+    "message": "انتقل مباشرةً إلى المحتوى",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {
@@ -486,5 +486,69 @@
   },
   "lc.lost.all": {
     "message": "عرض كل الصفحات"
+  },
+  "lc.legal.before": {
+    "message": "استخدام linux-cleanup-docs.aoneahsan.com يعني الموافقة على ",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.privacy": {
+    "message": "سياسة الخصوصية",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.and": {
+    "message": " و",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.terms": {
+    "message": "شروط الخدمة",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.after": {
+    "message": ". يحسب هذا الموقع مرات مشاهدة الصفحات، ولا شيء عن الزائر، لتحسين linux-cleanup.",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.ok": {
+    "message": "حسنًا",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.release.headUrgent": {
+    "message": "التحديث مطلوب الآن",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.headRequired": {
+    "message": "التحديث مطلوب",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.title": {
+    "message": "هذه الصفحة قديمة.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noReason": {
+    "message": "صدر إصدار أحدث من linux-cleanup-docs.aoneahsan.com، وتحتاج هذه الصفحة إليه قبل المتابعة.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.versions": {
+    "message": "هذه الصفحة: {running} · الحالي: {latest}",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.update": {
+    "message": "تحديث",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeTitle": {
+    "message": "صدر إصدار أحدث من هذا الموقع ({latest}).",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeNext": {
+    "message": "حدّث الآن، وإلا فسيصبح التحديث إلزاميًا في الزيارة القادمة.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.later": {
+    "message": "لاحقًا",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.newTab": {
+    "message": "(يُفتح في علامة تبويب جديدة)",
+    "description": "Read out after a link that opens a new tab"
   }
 }

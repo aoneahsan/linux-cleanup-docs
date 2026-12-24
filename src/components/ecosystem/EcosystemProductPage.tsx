@@ -1,3 +1,4 @@
+import { NewTab } from '@site/src/components/NewTab';
 import React from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
@@ -40,7 +41,7 @@ export default function EcosystemProductPage({ copy, product }: { copy: Copy; pr
         </div>
         <h1>{c.title}</h1>
         <p className="eco-lead">{c.intro}</p>
-        <p><a className="button button--primary" href={product.liveUrl} target="_blank" rel="noopener">{fill(e.band.visit, { product: product.visitName })} ↗</a></p>
+        <p><a className="button button--primary" href={product.liveUrl} target="_blank" rel="noopener">{fill(e.band.visit, { product: product.visitName })} <span aria-hidden="true">↗</span><NewTab /></a></p>
         {c.sections.map((s) => (
           <section key={s.heading}>
             <h2>{s.heading}</h2>

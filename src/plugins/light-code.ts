@@ -9,7 +9,7 @@ const READABLE: Record<string, string> = {
   '#d73a49': '#b8293a',
 };
 
-const {github} = themes;
+const {github, dracula} = themes;
 
 /** GitHub's light theme with every colour readable (WCAG 1.4.3). */
 export const lightCode: PrismTheme = {
@@ -18,4 +18,10 @@ export const lightCode: PrismTheme = {
     const color = rule.style.color && READABLE[rule.style.color.toLowerCase()];
     return color ? {...rule, style: {...rule.style, color}} : rule;
   }),
+};
+
+/** Dracula with its comment grey lifted to 5.4:1 on the block's background; the rest already reads well. */
+export const darkCode: PrismTheme = {
+  ...dracula,
+  styles: dracula.styles.map((rule) => (rule.types.includes('comment') ? {...rule, style: {...rule.style, color: '#93a0cb'}} : rule)),
 };

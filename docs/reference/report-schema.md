@@ -52,7 +52,7 @@ jq 'keys' "$(ls -t ~/.linux-cleanup/reports/report-*.json | head -1)"
 ```json
 {
   "tool": "linux-cleanup",
-  "tool_version": "2.1.2",
+  "tool_version": "2.1.3",
   "tool_homepage": "https://linux-cleanup.aoneahsan.com",
   "tool_license": "MIT",
   "author": {

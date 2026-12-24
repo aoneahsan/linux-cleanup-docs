@@ -354,7 +354,7 @@
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "مین مواد پر جائیں",
+    "message": "سیدھے مضمون پر جائیں",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {
@@ -486,5 +486,69 @@
   },
   "lc.lost.all": {
     "message": "تمام صفحات دیکھیں"
+  },
+  "lc.legal.before": {
+    "message": "linux-cleanup-docs.aoneahsan.com استعمال کر کے آپ ہماری ",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.privacy": {
+    "message": "پرائیویسی پالیسی",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.and": {
+    "message": " اور ",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.terms": {
+    "message": "سروس کی شرائط",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.after": {
+    "message": " سے اتفاق کرتے ہیں۔ یہ سائٹ linux-cleanup کو بہتر بنانے کے لیے صرف صفحات کے ویوز گنتی ہے، آپ کے بارے میں کچھ نہیں۔",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.ok": {
+    "message": "ٹھیک ہے",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.release.headUrgent": {
+    "message": "ابھی اپ ڈیٹ ضروری ہے",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.headRequired": {
+    "message": "اپ ڈیٹ ضروری ہے",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.title": {
+    "message": "یہ صفحہ پرانا ہو چکا ہے۔",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noReason": {
+    "message": "linux-cleanup-docs.aoneahsan.com کا نیا ورژن آ گیا ہے، اور آگے بڑھنے سے پہلے اس صفحے کو اس کی ضرورت ہے۔",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.versions": {
+    "message": "یہ صفحہ: {running} · موجودہ: {latest}",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.update": {
+    "message": "اپ ڈیٹ کریں",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeTitle": {
+    "message": "اس سائٹ کا نیا ورژن آ گیا ہے ({latest})۔",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeNext": {
+    "message": "ابھی اپ ڈیٹ کریں، ورنہ اگلی بار آنے پر یہ ضروری ہوگا۔",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.later": {
+    "message": "بعد میں",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.newTab": {
+    "message": "(نئے ٹیب میں کھلتا ہے)",
+    "description": "Read out after a link that opens a new tab"
   }
 }

@@ -28,7 +28,7 @@ Leia **[O que ele apaga](./safety/what-it-deletes.md)** e rode **[a visualizaç�
 
 | | |
 |---|---|
-| **Versão do pacote** | 2.1.2 no npm (2026-12-24); use `linux-cleanup --version` para ver a cópia instalada |
+| **Versão do pacote** | 2.1.3 no npm (2026-12-24); use `linux-cleanup --version` para ver a cópia instalada |
 | **Plataforma** | Somente Linux — `bash` ≥ 4 e GNU coreutils |
 | **Licença** | [MIT](https://github.com/aoneahsan/linux-cleanup/blob/main/LICENSE) — desde a 1.4.0 |
 | **Acesso à rede** | Uma consulta ao registro público de versões ao iniciar, quando há conexão; instalar ou atualizar também usa o npm ou o GitHub |
@@ -212,7 +212,7 @@ Se ela removeu algo que você queria manter, leia [Recuperação](./recovery.md)
 
 ## Idiomas e versões desta documentação {#languages}
 
-Esta documentação é escrita em inglês britânico e publicada em dez idiomas: inglês, chinês simplificado, hindi, espanhol, árabe, francês, português do Brasil, russo, japonês e urdu. Árabe e urdu são lidos da direita para a esquerda. Comandos, opções e caminhos ficam como você os digita, em todos os idiomas. As páginas acompanham a CLI como ela está publicada no npm, e o [registro de alterações](./changelog.md) anota cada versão, da troca para a poda na 1.2.0 até a 2.1.2.
+Esta documentação é escrita em inglês britânico e publicada em dez idiomas: inglês, chinês simplificado, hindi, espanhol, árabe, francês, português do Brasil, russo, japonês e urdu. Árabe e urdu são lidos da direita para a esquerda. Comandos, opções e caminhos ficam como você os digita, em todos os idiomas. As páginas acompanham a CLI como ela está publicada no npm, e o [registro de alterações](./changelog.md) anota cada versão, da troca para a poda na 1.2.0 até a 2.1.3.
 
 ## Quem faz o linux-cleanup {#who-makes-it}
 

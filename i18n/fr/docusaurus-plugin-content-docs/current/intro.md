@@ -28,7 +28,7 @@ Lisez **[Ce qu’il supprime](./safety/what-it-deletes.md)** et lancez **[la pr�
 
 | | |
 |---|---|
-| **Version du paquet** | 2.1.2 sur npm (2026-12-24) ; `linux-cleanup --version` donne la version installée |
+| **Version du paquet** | 2.1.3 sur npm (2026-12-24) ; `linux-cleanup --version` donne la version installée |
 | **Plateforme** | Linux uniquement — `bash` ≥ 4 et GNU coreutils |
 | **Licence** | [MIT](https://github.com/aoneahsan/linux-cleanup/blob/main/LICENSE) — depuis la 1.4.0 |
 | **Accès réseau** | Une requête au registre public des versions au démarrage, si connecté ; l’installation et la mise à jour passent aussi par npm ou GitHub |
@@ -212,7 +212,7 @@ S’il a retiré quelque chose que vous vouliez garder, lisez [Récupération](.
 
 ## Langues et versions de cette documentation {#languages}
 
-Cette documentation est rédigée en anglais britannique et publiée en dix langues : anglais, chinois simplifié, hindi, espagnol, arabe, français, portugais du Brésil, russe, japonais et ourdou. L’arabe et l’ourdou se lisent de droite à gauche. Les commandes, options et chemins restent tels que vous les tapez, dans toutes les langues. Les pages suivent la CLI telle qu’elle est publiée sur npm, et le [journal des modifications](./changelog.md) consigne chaque version, du passage à l’élagage en 1.2.0 jusqu’à la 2.1.2.
+Cette documentation est rédigée en anglais britannique et publiée en dix langues : anglais, chinois simplifié, hindi, espagnol, arabe, français, portugais du Brésil, russe, japonais et ourdou. L’arabe et l’ourdou se lisent de droite à gauche. Les commandes, options et chemins restent tels que vous les tapez, dans toutes les langues. Les pages suivent la CLI telle qu’elle est publiée sur npm, et le [journal des modifications](./changelog.md) consigne chaque version, du passage à l’élagage en 1.2.0 jusqu’à la 2.1.3.
 
 ## Qui fait linux-cleanup {#who-makes-it}
 

@@ -354,7 +354,7 @@
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "Saltar al contenido principal",
+    "message": "Ir directo al contenido",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {
@@ -486,5 +486,69 @@
   },
   "lc.lost.all": {
     "message": "Ver todas las páginas"
+  },
+  "lc.legal.before": {
+    "message": "Al usar linux-cleanup-docs.aoneahsan.com, usted acepta nuestra ",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.privacy": {
+    "message": "Política de privacidad",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.and": {
+    "message": " y nuestros ",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.terms": {
+    "message": "Términos del servicio",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.after": {
+    "message": ". Este sitio cuenta las visitas a las páginas, nunca nada sobre usted, para mejorar linux-cleanup.",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.legal.ok": {
+    "message": "Entendido",
+    "description": "First-visit notice (same words as the website)"
+  },
+  "lc.release.headUrgent": {
+    "message": "ACTUALIZACIÓN NECESARIA AHORA",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.headRequired": {
+    "message": "ACTUALIZACIÓN NECESARIA",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.title": {
+    "message": "Esta página está desactualizada.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noReason": {
+    "message": "Hay una versión más reciente de linux-cleanup-docs.aoneahsan.com, y esta página la necesita antes de continuar.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.versions": {
+    "message": "Esta página: {running} · actual: {latest}",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.update": {
+    "message": "Actualizar",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeTitle": {
+    "message": "Hay una versión más reciente de este sitio ({latest}).",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.noticeNext": {
+    "message": "Actualice ahora; de lo contrario, será obligatorio en su próxima visita.",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.release.later": {
+    "message": "Más tarde",
+    "description": "Update screen (same words as the website)"
+  },
+  "lc.newTab": {
+    "message": "(se abre en una pestaña nueva)",
+    "description": "Read out after a link that opens a new tab"
   }
 }
