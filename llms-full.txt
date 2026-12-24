@@ -876,7 +876,7 @@ The authoritative changelog lives in the
 source repository .
 
 Edit this page
-Last updated on 22 Dec 2026
+Last updated on 24 Dec 2026
 
 ---
 
@@ -5738,7 +5738,7 @@ Writing a consumer:
 - Output paths — where the files live
 
 Edit this page
-Last updated on 22 Dec 2026
+Last updated on 24 Dec 2026
 
 ---
 
