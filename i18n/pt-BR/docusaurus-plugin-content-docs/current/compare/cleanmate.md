@@ -26,7 +26,7 @@ Escolha o CleanMate se você quer o app de desktop para Ubuntu, o Space Lens ou 
 
 ## Onde o linux-cleanup está à frente {#where-linux-cleanup-is-ahead}
 
-Escolha o linux-cleanup se você quer uma linha de comando programável com fluxo de eventos JSON, e cada execução real gravada em um relatório JSON local.
+Escolha o linux-cleanup se você quer uma linha de comando programável com fluxo de eventos JSON, e um log local de cada execução real.
 
 ## Por onde começar aqui {#where-to-start-here}
 

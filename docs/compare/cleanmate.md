@@ -26,7 +26,7 @@ Choose CleanMate if you want its Ubuntu desktop app, Space Lens or Trash and und
 
 ## Where linux-cleanup is ahead
 
-Choose linux-cleanup if you want a scriptable command line with a JSON event stream, and every real run written to a local JSON report.
+Choose linux-cleanup if you want a scriptable command line with a JSON event stream, and a local log of every real run.
 
 ## Where to start here
 

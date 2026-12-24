@@ -26,7 +26,7 @@ Ubuntu のデスクトップアプリ、Space Lens、個人ファイルのゴミ
 
 ## linux-cleanup が優れている点 {#where-linux-cleanup-is-ahead}
 
-JSON イベントストリームを持つスクリプト向きのコマンドラインと、本番実行ごとのローカル JSON レポートが欲しいなら linux-cleanup。
+JSON イベントストリームを持つスクリプト向きのコマンドラインと、本番実行ごとのローカルログが欲しいなら linux-cleanup。
 
 ## ここから始めるなら {#where-to-start-here}
 

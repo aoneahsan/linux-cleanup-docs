@@ -26,7 +26,7 @@ description: "linux-cleanup और CleanMate में क्या अंतर
 
 ## linux-cleanup कहाँ आगे है {#where-linux-cleanup-is-ahead}
 
-अगर आपको JSON इवेंट स्ट्रीम वाली स्क्रिप्ट योग्य कमांड लाइन चाहिए, और हर असली रन लोकल JSON रिपोर्ट में दर्ज हो, तो linux-cleanup चुनें।
+अगर आपको JSON इवेंट स्ट्रीम वाली स्क्रिप्ट योग्य कमांड लाइन चाहिए, और हर असली रन का लोकल लॉग भी, तो linux-cleanup चुनें।
 
 ## यहाँ कहाँ से शुरू करें {#where-to-start-here}
 

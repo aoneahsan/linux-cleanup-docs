@@ -26,7 +26,7 @@ description: "كيف يختلف linux-cleanup عن CleanMate، استنادًا 
 
 ## أين يتقدّم linux-cleanup {#where-linux-cleanup-is-ahead}
 
-اختر linux-cleanup إن أردت سطر أوامر قابلًا للبرمجة مع تدفّق أحداث JSON، وتسجيل كل تشغيل فعلي في تقرير JSON محلي.
+اختر linux-cleanup إن أردت سطر أوامر قابلًا للبرمجة مع تدفّق أحداث JSON، وسجلًّا محليًّا لكل تشغيل فعلي.
 
 ## من أين تبدأ هنا {#where-to-start-here}
 

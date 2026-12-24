@@ -26,7 +26,7 @@ Elija CleanMate si quiere su aplicación de escritorio para Ubuntu, Space Lens o
 
 ## Dónde linux-cleanup va por delante {#where-linux-cleanup-is-ahead}
 
-Elija linux-cleanup si quiere una línea de comandos programable con un flujo de eventos JSON, y cada ejecución real escrita en un informe JSON local.
+Elija linux-cleanup si quiere una línea de comandos programable con un flujo de eventos JSON, y un registro local de cada ejecución real.
 
 ## Por dónde empezar aquí {#where-to-start-here}
 

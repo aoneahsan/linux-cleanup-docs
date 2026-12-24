@@ -26,7 +26,7 @@ description: "linux-cleanup 与 CleanMate 有何不同，依据各自的页面�
 
 ## linux-cleanup 领先的地方 {#where-linux-cleanup-is-ahead}
 
-如果您想要可编写脚本、带 JSON 事件流的命令行，并且每次实际运行都写入本地 JSON 报告，选 linux-cleanup。
+如果您想要可编写脚本、带 JSON 事件流的命令行，并且每次实际运行都留有本地日志，选 linux-cleanup。
 
 ## 在这里从哪儿开始 {#where-to-start-here}
 

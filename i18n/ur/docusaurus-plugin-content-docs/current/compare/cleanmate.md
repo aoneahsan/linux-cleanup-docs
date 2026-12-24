@@ -26,7 +26,7 @@ description: "linux-cleanup اور CleanMate میں کیا فرق ہے، ان ک
 
 ## linux-cleanup کہاں آگے ہے {#where-linux-cleanup-is-ahead}
 
-اگر آپ کو JSON ایونٹ اسٹریم والی اسکرپٹ ایبل کمانڈ لائن چاہیے، اور ہر اصل رن لوکل JSON رپورٹ میں درج ہو، تو linux-cleanup چنیں۔
+اگر آپ کو JSON ایونٹ اسٹریم والی اسکرپٹ ایبل کمانڈ لائن چاہیے، اور ہر اصل رن کا لوکل لاگ بھی، تو linux-cleanup چنیں۔
 
 ## یہاں کہاں سے شروع کریں {#where-to-start-here}
 
