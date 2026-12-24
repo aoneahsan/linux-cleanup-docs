@@ -21,6 +21,7 @@ checks the config and source.
 | `@mdx-js/react` | 3.1.1 |
 | `@supabase/realtime-js` | 2.121.0 |
 | `@types/react` | 19.3.4 |
+| `@types/react-dom` | 19.3.0 |
 | `cheerio` | 1.2.0 |
 | `clsx` | 2.1.1 |
 | `prism-react-renderer` | 2.4.1 |
