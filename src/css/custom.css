@@ -178,8 +178,9 @@ html:is([lang='hi'], [lang='ar'], [lang='ur']) * { letter-spacing: 0 !important;
 /* A page here is long, and a phone laid all of it out, waiting on the font of every text size, before showing the top.
    What starts below the first screens is laid out as it comes near, or in turns once the page has loaded
    (clientModules/layOutInTurns.ts). */
-html:not([data-laid-out], :has(:target)) :is(.markdown > :nth-child(n + 8), [data-later]):not([data-laid-out]) { content-visibility: auto; contain-intrinsic-size: auto 6rem; }
+html:not([data-laid-out], :has(:target)) :is(.markdown > :nth-child(n + 8), [data-later], [data-later] li):not([data-laid-out]) { content-visibility: auto; contain-intrinsic-size: auto 6rem; }
 html:not([data-laid-out], :has(:target)) [data-later]:not([data-laid-out]) { contain-intrinsic-size: auto 28rem; }
+html:not([data-laid-out], :has(:target)) [data-later] li:not([data-laid-out]) { contain-intrinsic-size: auto 20rem; }
 /* The first few are guessed tall, so the ones after them do not count as close to the screen. */
 html:not([data-laid-out], :has(:target)) .markdown > :nth-child(n + 8):nth-child(-n + 11):not([data-laid-out]) { contain-intrinsic-size: auto 32rem; }
 

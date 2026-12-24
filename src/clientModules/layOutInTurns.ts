@@ -1,5 +1,5 @@
-/** What custom.css keeps out of the first layout. */
-const LATER = '.markdown > :nth-child(n + 8), [data-later]';
+/** What custom.css keeps out of the first layout. A `data-later` band gives its frame one turn, then each list item its own. */
+const LATER = '.markdown > :nth-child(n + 8), [data-later], [data-later] li';
 const DONE = 'data-laid-out';
 /** The longest one turn may take, in ms, so it never holds up a tap. */
 const TURN_MS = 6;

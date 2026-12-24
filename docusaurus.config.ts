@@ -18,6 +18,7 @@ import scriptFont from './src/plugins/scriptFont';
 import REMOVED_PATHS from './src/data/seo-removed-paths.json';
 import noGlobalHighlighter from './src/plugins/no-global-highlighter';
 import reactApart from './src/plugins/react-apart';
+import startInTurns from './src/plugins/start-in-turns';
 import {darkCode, lightCode} from './src/plugins/light-code';
 
 // ---------------------------------------------------------------------------
@@ -90,6 +91,7 @@ const config: Config = {
   clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/layOutInTurns.ts', './src/clientModules/siteChrome.ts', './src/clientModules/pageCount.ts'],
   plugins: [
     reactApart,
+    startInTurns,
     noGlobalHighlighter,
     noLocalPaths,
     ecosystemPages,
