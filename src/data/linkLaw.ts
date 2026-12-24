@@ -46,6 +46,7 @@ interface HastNode {
   /** A tag typed as HTML inside an MDX page arrives as JSX, with its own name and attribute list. */
   name?: string | null;
   attributes?: { type: string; name?: string; value?: unknown }[];
+  data?: unknown;
 }
 
 /**
@@ -61,6 +62,8 @@ function plainLink(node: HastNode): void {
   node.properties = Object.fromEntries(attributes.map((a) => [a.name ?? '', a.value]));
   delete node.name;
   delete node.attributes;
+  // MDX marks typed tags here so its component map skips them; an ordinary link must not carry the mark.
+  delete node.data;
 }
 
 function walk(node: HastNode): void {
