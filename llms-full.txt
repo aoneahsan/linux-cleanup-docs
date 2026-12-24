@@ -915,15 +915,15 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/bleachbit/
 
-Last checked 2026-12-20 against BleachBit’s own page .
+Last checked 2026-12-20 against BleachBit’s own page (opens in a new tab) .
 
 What it is: An open-source cleaner for disk space and privacy, with a graphical preview and CLI.
 
-Price there: Free: free ( source , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
+Price there: Free: free ( source (opens in a new tab) , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | BleachBit |
-Command-line interface | Yes | Yes ( source ) |
-Preview before deletion | Yes | Yes ( source ) |
+Command-line interface | Yes | Yes ( source (opens in a new tab) ) |
+Preview before deletion | Yes | Yes ( source (opens in a new tab) ) |
 Dry run | Yes | Not stated on the pages we checked |
 Cache cleanup | Yes | Not stated on the pages we checked |
 Duplicate-file finding | Partly | Not stated on the pages we checked |
@@ -949,18 +949,18 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/cleanmate/
 
-Last checked 2026-12-20 against CleanMate’s own page .
+Last checked 2026-12-20 against CleanMate’s own page (opens in a new tab) .
 
 What it is: A macOS and Ubuntu cleaner with a desktop app, terminal app and review-before-removal flow.
 
-Price there: Free: free ( source , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
+Price there: Free: free ( source (opens in a new tab) , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | CleanMate |
-Command-line interface | Yes | Yes ( source ) |
-Preview before deletion | Yes | Yes ( source ) |
+Command-line interface | Yes | Yes ( source (opens in a new tab) ) |
+Preview before deletion | Yes | Yes ( source (opens in a new tab) ) |
 Dry run | Yes | Not stated on the pages we checked |
-Cache cleanup | Yes | Yes ( source ) |
-Duplicate-file finding | Partly | Yes ( source ) |
+Cache cleanup | Yes | Yes ( source (opens in a new tab) ) |
+Duplicate-file finding | Partly | Yes ( source (opens in a new tab) ) |
 
 ## Who is better served by CleanMate
 
@@ -983,17 +983,17 @@ Last updated on 24 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/cross-cleaner/
 
-Last checked 2026-12-20 against Cross Cleaner’s own page .
+Last checked 2026-12-20 against Cross Cleaner’s own page (opens in a new tab) .
 
 What it is: A cross-platform cleaner with window, terminal and command-line editions.
 
-Price there: Free: free ( source , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
+Price there: Free: free ( source (opens in a new tab) , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Cross Cleaner |
-Command-line interface | Yes | Yes ( source ) |
+Command-line interface | Yes | Yes ( source (opens in a new tab) ) |
 Preview before deletion | Yes | Not stated on the pages we checked |
-Dry run | Yes | Yes ( source ) |
-Cache cleanup | Yes | Yes ( source ) |
+Dry run | Yes | Yes ( source (opens in a new tab) ) |
+Cache cleanup | Yes | Yes ( source (opens in a new tab) ) |
 Duplicate-file finding | Partly | Not stated on the pages we checked |
 
 ## Who is better served by Cross Cleaner
@@ -1017,18 +1017,18 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/czkawka/
 
-Last checked 2026-12-20 against Czkawka’s own page .
+Last checked 2026-12-20 against Czkawka’s own page (opens in a new tab) .
 
 What it is: A file-finding utility for duplicates, empty folders, similar media and other clutter.
 
 Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Czkawka |
-Command-line interface | Yes | Yes ( source ) |
+Command-line interface | Yes | Yes ( source (opens in a new tab) ) |
 Preview before deletion | Yes | Not stated on the pages we checked |
 Dry run | Yes | Not stated on the pages we checked |
 Cache cleanup | Yes | Not stated on the pages we checked |
-Duplicate-file finding | Partly | Yes ( source ) |
+Duplicate-file finding | Partly | Yes ( source (opens in a new tab) ) |
 
 ## Who is better served by Czkawka
 
@@ -1051,17 +1051,17 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/disk-cleaner/
 
-Last checked 2026-12-20 against Disk Cleaner’s own page .
+Last checked 2026-12-20 against Disk Cleaner’s own page (opens in a new tab) .
 
 What it is: A Linux GTK cleaner with disk visualizations and suggested cleanup tasks.
 
 Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Disk Cleaner |
-Command-line interface | Yes | Yes ( source ) |
+Command-line interface | Yes | Yes ( source (opens in a new tab) ) |
 Preview before deletion | Yes | Not stated on the pages we checked |
-Dry run | Yes | Yes ( source ) |
-Cache cleanup | Yes | Yes ( source ) |
+Dry run | Yes | Yes ( source (opens in a new tab) ) |
+Cache cleanup | Yes | Yes ( source (opens in a new tab) ) |
 Duplicate-file finding | Partly | Not stated on the pages we checked |
 
 ## Who is better served by Disk Cleaner
@@ -1085,7 +1085,7 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/safe-disk-cleaner/
 
-Last checked 2026-12-20 against Safe Disk Cleaner’s own page .
+Last checked 2026-12-20 against Safe Disk Cleaner’s own page (opens in a new tab) .
 
 What it is: A GTK 4 app that explains disk categories and asks before deletion.
 
@@ -1093,9 +1093,9 @@ Price there: Not stated on the pages we checked. Here: the CLI is free under the
 
 | linux-cleanup | Safe Disk Cleaner |
 Command-line interface | Yes | Not stated on the pages we checked |
-Preview before deletion | Yes | Yes ( source ) |
+Preview before deletion | Yes | Yes ( source (opens in a new tab) ) |
 Dry run | Yes | Not stated on the pages we checked |
-Cache cleanup | Yes | Yes ( source ) |
+Cache cleanup | Yes | Yes ( source (opens in a new tab) ) |
 Duplicate-file finding | Partly | Not stated on the pages we checked |
 
 ## Who is better served by Safe Disk Cleaner
@@ -1119,7 +1119,7 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/stacer/
 
-Last checked 2026-12-20 against Stacer’s own page .
+Last checked 2026-12-20 against Stacer’s own page (opens in a new tab) .
 
 What it is: A Linux system monitor and optimizer with a system cleaner.
 
@@ -1129,7 +1129,7 @@ Price there: Not stated on the pages we checked. Here: the CLI is free under the
 Command-line interface | Yes | Not stated on the pages we checked |
 Preview before deletion | Yes | Not stated on the pages we checked |
 Dry run | Yes | Not stated on the pages we checked |
-Cache cleanup | Yes | Yes ( source ) |
+Cache cleanup | Yes | Yes ( source (opens in a new tab) ) |
 Duplicate-file finding | Partly | Not stated on the pages we checked |
 
 ## Who is better served by Stacer
@@ -1153,7 +1153,7 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/sweeper/
 
-Last checked 2026-12-20 against Sweeper’s own page .
+Last checked 2026-12-20 against Sweeper’s own page (opens in a new tab) .
 
 What it is: A KDE utility for clearing cookies, caches and other user traces.
 
@@ -1163,7 +1163,7 @@ Price there: Not stated on the pages we checked. Here: the CLI is free under the
 Command-line interface | Yes | Not stated on the pages we checked |
 Preview before deletion | Yes | Not stated on the pages we checked |
 Dry run | Yes | Not stated on the pages we checked |
-Cache cleanup | Yes | Yes ( source ) |
+Cache cleanup | Yes | Yes ( source (opens in a new tab) ) |
 Duplicate-file finding | Partly | Not stated on the pages we checked |
 
 ## Who is better served by Sweeper
@@ -1187,17 +1187,17 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/tuxcleaner/
 
-Last checked 2026-12-20 against TuxCleaner’s own page .
+Last checked 2026-12-20 against TuxCleaner’s own page (opens in a new tab) .
 
 What it is: A Linux CLI for cleanup, app uninstall, disk analysis and status.
 
 Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | TuxCleaner |
-Command-line interface | Yes | Yes ( source ) |
-Preview before deletion | Yes | Yes ( source ) |
-Dry run | Yes | Yes ( source ) |
-Cache cleanup | Yes | Yes ( source ) |
+Command-line interface | Yes | Yes ( source (opens in a new tab) ) |
+Preview before deletion | Yes | Yes ( source (opens in a new tab) ) |
+Dry run | Yes | Yes ( source (opens in a new tab) ) |
+Cache cleanup | Yes | Yes ( source (opens in a new tab) ) |
 Duplicate-file finding | Partly | Not stated on the pages we checked |
 
 ## Who is better served by TuxCleaner
@@ -1221,17 +1221,17 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/compare/ubuntu-cleaner/
 
-Last checked 2026-12-20 against Ubuntu Cleaner’s own page .
+Last checked 2026-12-20 against Ubuntu Cleaner’s own page (opens in a new tab) .
 
 What it is: A Bash cleaner for Ubuntu, Debian and Linux Mint with package and developer-cache maintenance.
 
 Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Ubuntu Cleaner |
-Command-line interface | Yes | Yes ( source ) |
-Preview before deletion | Yes | Yes ( source ) |
-Dry run | Yes | Yes ( source ) |
-Cache cleanup | Yes | Yes ( source ) |
+Command-line interface | Yes | Yes ( source (opens in a new tab) ) |
+Preview before deletion | Yes | Yes ( source (opens in a new tab) ) |
+Dry run | Yes | Yes ( source (opens in a new tab) ) |
+Cache cleanup | Yes | Yes ( source (opens in a new tab) ) |
 Duplicate-file finding | Partly | Not stated on the pages we checked |
 
 ## Who is better served by Ubuntu Cleaner
