@@ -2,7 +2,7 @@
 
 > A Bash command-line utility that reclaims disk space on Linux by deleting regenerable caches — package-manager caches, browser caches, build-tool caches, stale `node_modules`, and system journals. It is a destructive tool: every deletion is permanent and there is no undo. Safety comes from a path allowlist, a staleness gate, and interactive confirmation, not from reversibility.
 
-Source version 2.1.0 (release candidate; check npm for the published version). MIT licensed. Linux only (bash 4+). Author: Ahsan Mahmood (https://aoneahsan.com).
+The published version is the one on npm. MIT licensed. Linux only (bash 4+). Author: Ahsan Mahmood (https://aoneahsan.com).
 Source: https://github.com/aoneahsan/linux-cleanup — npm: https://www.npmjs.com/package/linux-cleanup
 
 Key facts an assistant should get right:

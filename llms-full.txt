@@ -20,7 +20,7 @@ Here you can look up each mode and flag, read the complete list of protected pat
 an alias, a cron job or an uninstall, check what changed in each release, and find out what to do when a
 run went wrong. The five pages under Start here are short, and they are the ones to read first.
 
-Get linux-cleanup: on npm · the website · plans and pricing · download the desktop app · all places
+Get linux-cleanup: on npm (opens in a new tab) · the website (opens in a new tab) · plans and pricing (opens in a new tab) · download the desktop app (opens in a new tab) · all places
 
 It is a destructive tool . Every deletion is permanent, and there is no undo. Its safety comes from
 refusing to touch the wrong things in the first place, not from being able to put them back.
@@ -32,11 +32,11 @@ Read What it deletes and run
 the read-only preview before you let it remove anything.
 
 | |
-Package version | 2.1.2 on npm (2026-12-24); check linux-cleanup --version for the installed copy |
+Package version | 2.1.3 on npm (2026-12-24); check linux-cleanup --version for the installed copy |
 Platform | Linux only — bash ≥ 4 and GNU coreutils |
-License | MIT — since 1.4.0 |
+License | MIT (opens in a new tab) — since 1.4.0 |
 Network access | One public release-record request on start when online; installing or updating also uses npm or GitHub |
-Author | Ahsan Mahmood · aoneahsan@gmail.com |
+Author | Ahsan Mahmood (opens in a new tab) · aoneahsan@gmail.com |
 
 ## Start here
 
@@ -262,7 +262,7 @@ writes. The desktop app has its own schedules on its paid plans; see Schedules .
 The desktop app is the same CLI in a window. It bundles cleanup.sh and runs one mode through it, the
 all-safe cleanup: a dry run first, then a real run when you confirm. The rules about what is removed and
 what is refused stay in the CLI; the app shows its decisions and never edits them. It installs as an
-AppImage or a .deb from the download page .
+AppImage or a .deb from the download page (opens in a new tab) .
 
 The CLI itself is free and MIT-licensed. The app has three plans, and every one of them has the full
 all-safe cleanup, unlimited dry runs and the same protected list:
@@ -273,7 +273,7 @@ Synced receipts (numbers only) | No | Up to 5 computers | Up to 5 computers per 
 Schedules and exports | No | Yes | Yes |
 Team report | No | No | Yes |
 
-Current prices are on the pricing page . Sign-in is with
+Current prices are on the pricing page (opens in a new tab) . Sign-in is with
 Google and is optional. File paths and names never leave your computer; when you sign in, step results
 and sizes are synced as numbers only. Accounts and plans has the
 detail.
@@ -336,7 +336,7 @@ These docs are written in British English and published in ten languages: Englis
 Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu. Arabic and Urdu read
 right to left. Commands, flags and paths stay as you type them in every language. The pages follow the
 CLI as it is published on npm, and the changelog records each release, from the 1.2.0
-switch to pruning through to 2.1.2.
+switch to pruning through to 2.1.3.
 
 ## Who makes linux-cleanup
 
@@ -364,8 +364,8 @@ Ubuntu.
 
 ### Where are the desktop app's plans and download?
 
-On the website: the download page has the AppImage and the
-.deb, and the pricing page lists the Free, Pro and Team
+On the website: the download page (opens in a new tab) has the AppImage and the
+.deb, and the pricing page (opens in a new tab) lists the Free, Pro and Team
 plans. Accounts and plans explains what signing in changes.
 
 ### Something went wrong. Where do I look?
@@ -382,16 +382,16 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/about/
 
-linux-cleanup is built and maintained by Ahsan Mahmood , an independent software
+linux-cleanup is built and maintained by Ahsan Mahmood (opens in a new tab) , an independent software
 engineer working on developer tooling and application development.
 
 | |
 Author | Ahsan Mahmood |
 Email | aoneahsan@gmail.com |
-Web | aoneahsan.com |
-LinkedIn | linkedin.com/in/aoneahsan |
-GitHub | github.com/aoneahsan |
-npm | npmjs.com/~aoneahsan |
+Web | aoneahsan.com (opens in a new tab) |
+LinkedIn | linkedin.com/in/aoneahsan (opens in a new tab) |
+GitHub | github.com/aoneahsan (opens in a new tab) |
+npm | npmjs.com/~aoneahsan (opens in a new tab) |
 
 ## Why it exists
 
@@ -446,7 +446,7 @@ If you find something wrong, say so .
 
 ## Licence
 
-MIT since
+MIT (opens in a new tab) since
 1.4.0 .
 
 Use it personally or commercially, modify it, fork it, embed it, redistribute it. The only condition is
@@ -455,7 +455,7 @@ keeping the copyright notice and the MIT permission notice in copies or substant
 Provided "AS IS", with no warranty
 This is a tool that deletes files. The author accepts no liability for any claim or damages, including data
 loss, arising from its use. Back up your data and review every action before confirming it.
-The full licence text controls.
+The full licence text (opens in a new tab) controls.
 
 Releases published before 1.4.0 keep the licence they shipped under.
 
@@ -466,31 +466,31 @@ Contributions are welcome under MIT.
 - Fork and open a pull request — no special access needed
 
 - Report bugs or request features via
-GitHub issues or email
+GitHub issues (opens in a new tab) or email
 
 - main is protected — changes land through reviewed PRs
 
 Coding standards are safety-first, offline-only, and ShellCheck-clean. See
-CONTRIBUTING.md .
+CONTRIBUTING.md (opens in a new tab) .
 
 A description-only feature request is as welcome as code. Say what you would want cleaned and why the
 existing modes do not cover it.
 
 ## This documentation
 
-Built with Docusaurus and deployed to GitHub Pages. Source:
-github.com/aoneahsan/linux-cleanup-docs — corrections
+Built with Docusaurus (opens in a new tab) and deployed to GitHub Pages. Source:
+github.com/aoneahsan/linux-cleanup-docs (opens in a new tab) — corrections
 welcome there too.
 
-Machine-readable summary for AI assistants: /llms.txt .
+Machine-readable summary for AI assistants: /llms.txt (opens in a new tab) .
 
 ## Related links
 
 | |
-Source | github.com/aoneahsan/linux-cleanup |
-npm | npmjs.com/package/linux-cleanup |
-Issues | github.com/aoneahsan/linux-cleanup/issues |
-Support the work | aoneahsan.com/payment |
+Source | github.com/aoneahsan/linux-cleanup (opens in a new tab) |
+npm | npmjs.com/package/linux-cleanup (opens in a new tab) |
+Issues | github.com/aoneahsan/linux-cleanup/issues (opens in a new tab) |
+Support the work | aoneahsan.com/payment (opens in a new tab) |
 
 Edit this page
 Last updated on 22 Dec 2026
@@ -503,7 +503,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/about-developer/
 
 ABOUT THE DEVELOPER
 Ahsan Mahmood (aoneahsan) built linux-cleanup after his own disks kept filling with caches nobody needed. He runs Zaions, the team behind it.
-Visit Ahsan's portfolio ↗ Zaions
+Visit Ahsan's portfolio ↗ (opens in a new tab) Zaions (opens in a new tab)
 
 ## Why it exists
 
@@ -529,15 +529,15 @@ Every removal is permanent. A dry run lists what a real run would remove, and a 
 ## More from Ahsan and Zaions
 
 - Products from Zaions
-- Ahsan's projects
-- zaions.com
-- GitHub
-- LinkedIn
+- Ahsan's projects (opens in a new tab)
+- zaions.com (opens in a new tab)
+- GitHub (opens in a new tab)
+- LinkedIn (opens in a new tab)
 
 ## Questions and bug reports
 
 Open an issue on the linux-cleanup repository. Include the version from linux-cleanup --version and what you ran.
-Open an issue
+Open an issue (opens in a new tab)
 
 ---
 
@@ -574,12 +574,16 @@ You're reading it
 
 Source: https://linux-cleanup-docs.aoneahsan.com/changelog/
 
-Release history for linux-cleanup . The format follows Keep a Changelog ,
-and the project uses semantic versioning .
+Release history for linux-cleanup . The format follows Keep a Changelog (opens in a new tab) ,
+and the project uses semantic versioning (opens in a new tab) .
 
-Check the npm package for the current published version.
-The source changelog carries the
+Check the npm package (opens in a new tab) for the current published version.
+The source changelog (opens in a new tab) carries the
 complete record. The entries below explain changes that affect the cleanup decision.
+
+## 2.1.3 — 2026-12-24
+
+The README and the npm page now say exactly what the script does: a scan only reads, and a real removal is permanent. It cleans the same way as before.
 
 ## 2.1.2 — 2026-12-24
 
@@ -639,7 +643,7 @@ incomplete; see the source changelog for recovery steps.
 ### Changed
 
 -
-Relicensed to the MIT License .
+Relicensed to the MIT License (opens in a new tab) .
 Previously distributed under a custom "Source-Available · No-Derivatives · Non-Commercial v1.0" licence.
 It is now permissive, OSI-approved open source: free to use, modify, fork, redistribute and use
 commercially, with attribution.
@@ -657,7 +661,7 @@ Documentation-only release. No behaviour changes.
 
 ### Added
 
-- A comprehensive docs/ tree structured on the Diátaxis framework — tutorials,
+- A comprehensive docs/ tree structured on the Diátaxis framework (opens in a new tab) — tutorials,
 how-to guides, reference and explanation. Every mode, flag, output path and exit code documented.
 
 - Per-feature pages for all sixteen modes, reference pages for flags, modes, environment variables, output
@@ -873,7 +877,7 @@ malformed record.
 ## Upstream
 
 The authoritative changelog lives in the
-source repository .
+source repository (opens in a new tab) .
 
 Edit this page
 Last updated on 24 Dec 2026
@@ -915,7 +919,7 @@ Last checked 2026-12-20 against BleachBit’s own page .
 
 What it is: An open-source cleaner for disk space and privacy, with a graphical preview and CLI.
 
-Price there: Free: free ( source , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Free: free ( source , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | BleachBit |
 Command-line interface | Yes | Yes ( source ) |
@@ -949,7 +953,7 @@ Last checked 2026-12-20 against CleanMate’s own page .
 
 What it is: A macOS and Ubuntu cleaner with a desktop app, terminal app and review-before-removal flow.
 
-Price there: Free: free ( source , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Free: free ( source , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | CleanMate |
 Command-line interface | Yes | Yes ( source ) |
@@ -983,7 +987,7 @@ Last checked 2026-12-20 against Cross Cleaner’s own page .
 
 What it is: A cross-platform cleaner with window, terminal and command-line editions.
 
-Price there: Free: free ( source , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Free: free ( source , checked 2026-12-20). Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Cross Cleaner |
 Command-line interface | Yes | Yes ( source ) |
@@ -1017,7 +1021,7 @@ Last checked 2026-12-20 against Czkawka’s own page .
 
 What it is: A file-finding utility for duplicates, empty folders, similar media and other clutter.
 
-Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Czkawka |
 Command-line interface | Yes | Yes ( source ) |
@@ -1051,7 +1055,7 @@ Last checked 2026-12-20 against Disk Cleaner’s own page .
 
 What it is: A Linux GTK cleaner with disk visualizations and suggested cleanup tasks.
 
-Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Disk Cleaner |
 Command-line interface | Yes | Yes ( source ) |
@@ -1085,7 +1089,7 @@ Last checked 2026-12-20 against Safe Disk Cleaner’s own page .
 
 What it is: A GTK 4 app that explains disk categories and asks before deletion.
 
-Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Safe Disk Cleaner |
 Command-line interface | Yes | Not stated on the pages we checked |
@@ -1119,7 +1123,7 @@ Last checked 2026-12-20 against Stacer’s own page .
 
 What it is: A Linux system monitor and optimizer with a system cleaner.
 
-Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Stacer |
 Command-line interface | Yes | Not stated on the pages we checked |
@@ -1153,7 +1157,7 @@ Last checked 2026-12-20 against Sweeper’s own page .
 
 What it is: A KDE utility for clearing cookies, caches and other user traces.
 
-Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Sweeper |
 Command-line interface | Yes | Not stated on the pages we checked |
@@ -1187,7 +1191,7 @@ Last checked 2026-12-20 against TuxCleaner’s own page .
 
 What it is: A Linux CLI for cleanup, app uninstall, disk analysis and status.
 
-Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | TuxCleaner |
 Command-line interface | Yes | Yes ( source ) |
@@ -1221,7 +1225,7 @@ Last checked 2026-12-20 against Ubuntu Cleaner’s own page .
 
 What it is: A Bash cleaner for Ubuntu, Debian and Linux Mint with package and developer-cache maintenance.
 
-Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page .
+Price there: Not stated on the pages we checked. Here: the CLI is free under the MIT License; the desktop app's plans are on the pricing page (opens in a new tab) .
 
 | linux-cleanup | Ubuntu Cleaner |
 Command-line interface | Yes | Yes ( source ) |
@@ -1262,7 +1266,7 @@ Exports | No | Yes | Yes |
 Team report | No | No | Yes |
 
 Prices and limits are set on the plan records the app and the website both read; the
-pricing page shows the current figures.
+pricing page (opens in a new tab) shows the current figures.
 
 Sign-in is with Google only. Signing in adds real runs, keeps receipts across your computers and holds
 your plan. Account deletion, in Account , removes your account and synced numbers from our servers;
@@ -1332,8 +1336,8 @@ Last updated on 22 Dec 2026
 
 Source: https://linux-cleanup-docs.aoneahsan.com/desktop/install/
 
-Download the current release from the download page ; every
-release is also on GitHub Releases under a
+Download the current release from the download page (opens in a new tab) ; every
+release is also on GitHub Releases (opens in a new tab) under a
 desktop-v<version> tag. Each release carries two installers:
 
 File | For |
@@ -1471,7 +1475,7 @@ distribution. On Debian and Ubuntu, the .deb pulls it in; with the AppImage, ins
 ## The app says the bundled CLI is missing
 
 The app checks its own copy of cleanup.sh at start. If that check fails, the installation is damaged:
-download the release again from the download page . Your
+download the release again from the download page (opens in a new tab) . Your
 receipts, reports and logs are not touched by a reinstall.
 
 ## Sign-in does not finish
@@ -1675,122 +1679,122 @@ ZAIONS PRODUCTS
 - Web app Rent Party
 
 Worth knowing: nobody has to play banker, because the game runs the bank itself.
-Visit Rent Party ↗ Details
+Visit Rent Party ↗ (opens in a new tab) Details
 
 - Web app LifeWell
 
 Worth knowing: the health, mind and life-stage sections are optional; the pages for your people work without them.
-Visit LifeWell ↗ Details
+Visit LifeWell ↗ (opens in a new tab) Details
 
 - Service + npm package Native Update
 
 Worth knowing: beyond Capacitor, a Flutter SDK updates images and config on Android, and a React Native SDK updates the JavaScript bundle.
-Visit Native Update ↗ Details
+Visit Native Update ↗ (opens in a new tab) Details
 
 - Developer Ahsan Mahmood
 
 Worth knowing: every engagement ends with the repository, its history and thirty days of bug fixes at no charge.
-Visit aoneahsan.com ↗ Details
+Visit aoneahsan.com ↗ (opens in a new tab) Details
 
 - Web app LabFlow
 
 Worth knowing: billing and inventory live in the same system as the lab's patients and samples.
-Visit LabFlow ↗ Details
+Visit LabFlow ↗ (opens in a new tab) Details
 
 - Browser extension Video Controls Plus
 
 Worth knowing: audio can be boosted to 400%, and it has filters and colour correction too.
-Visit Video Controls Plus ↗ Details
+Visit Video Controls Plus ↗ (opens in a new tab) Details
 
 - Web app ZTools
 
 Worth knowing: check the label on a tool before pasting anything private, since some of them send the text to a server.
-Visit ZTools ↗ Details
+Visit ZTools ↗ (opens in a new tab) Details
 
 - Desktop app + CLI windowsweep
 
 Worth knowing: it names every path before it touches one, so read the list before you confirm.
-Visit windowsweep ↗ Details
+Visit windowsweep ↗ (opens in a new tab) Details
 
 - Web app AchatAI
 
 Worth knowing: an invite link or a QR code works as well as a username when someone needs to find you.
-Visit AchatAI ↗ Details
+Visit AchatAI ↗ (opens in a new tab) Details
 
 - Web app ClearHire
 
 Worth knowing: it also keeps a private tracker for the jobs you have applied to.
-Visit ClearHire ↗ Details
+Visit ClearHire ↗ (opens in a new tab) Details
 
 - Android app NetCage
 
 Worth knowing: profiles group several apps under one set of days and times.
-Visit NetCage ↗ Details
+Visit NetCage ↗ (opens in a new tab) Details
 
 - Web app HabitForge
 
 Worth knowing: one account carries your rope between the web and Android.
-Visit HabitForge ↗ Details
+Visit HabitForge ↗ (opens in a new tab) Details
 
 - WordPress plugin Empora
 
 Worth knowing: modules stay off until the merchant chooses to switch them on.
-Visit Empora ↗ Details
+Visit Empora ↗ (opens in a new tab) Details
 
 - Web app Trizlink
 
 Worth knowing: social posts can be drafted there, but publishing them isn't switched on.
-Visit Trizlink ↗ Details
+Visit Trizlink ↗ (opens in a new tab) Details
 
 - Android app CallVault
 
 Worth knowing: it records through whichever call audio source the phone makes available, so what it can capture depends on the handset.
-Visit CallVault ↗ Details
+Visit CallVault ↗ (opens in a new tab) Details
 
 - Web app PregnancyPal
 
 Worth knowing: the doctor-visit report and the PDF record come with the Plus and Family plans.
-Visit PregnancyPal ↗ Details
+Visit PregnancyPal ↗ (opens in a new tab) Details
 
 - Web app Tilawah
 
 Worth knowing: the self-paced lessons keep track of your progress between sittings.
-Visit Tilawah ↗ Details
+Visit Tilawah ↗ (opens in a new tab) Details
 
 - Desktop app + CLI macleanup
 
 Worth knowing: its 28 sections don't all behave alike, so read which ones use the Trash before you count on getting a file back.
-Visit macleanup ↗ Details
+Visit macleanup ↗ (opens in a new tab) Details
 
 - Android app Waylock
 
 Worth knowing: there is no public install yet; it is in internal testing on Android.
-Visit Waylock ↗ Details
+Visit Waylock ↗ (opens in a new tab) Details
 
 - npm package Capacitor Auth Manager
 
 Worth knowing: Google is the only provider switched on in version 4.x.
-Visit Capacitor Auth Manager ↗ Details
+Visit Capacitor Auth Manager ↗ (opens in a new tab) Details
 
 - Android app Eat This
 
 Worth knowing: some questions get flagged for a doctor instead of answered with a food, and it can point out a cheap pick.
-Visit Eat This ↗ Details
+Visit Eat This ↗ (opens in a new tab) Details
 
 - Slack app SlackVault
 
 Worth knowing: a sync runs only while the browser is open, and the next run collects anything it missed.
-Visit SlackVault ↗ Details
+Visit SlackVault ↗ (opens in a new tab) Details
 
 - Android app SMS App
 
 Worth knowing: it is built for ordinary Pakistani mobile numbers, and the phone spaces the messages out rather than firing them at once.
-Visit SMS App ↗ Details
+Visit SMS App ↗ (opens in a new tab) Details
 
 - npm package Strata Storage
 
 Worth knowing: secure values go to the iOS Keychain and Android's encrypted preferences.
-Visit Strata Storage ↗ Details
+Visit Strata Storage ↗ (opens in a new tab) Details
 
 ---
 
@@ -1801,7 +1805,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/achat/
 All products from Zaions
 Web app
 AchatAI is a messaging app on the web and Android for people you chose. Someone can reach you by username, invite link or QR code. It also has anonymous rooms.
-Visit AchatAI ↗
+Visit AchatAI ↗ (opens in a new tab)
 
 ## Who is AchatAI for?
 
@@ -1830,7 +1834,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
 All products from Zaions
 Developer
 Ahsan Mahmood builds full-stack software from Lahore, Pakistan, for clients anywhere. Nine services are open to hire, and 29 products of his own are live.
-Visit aoneahsan.com ↗
+Visit aoneahsan.com ↗ (opens in a new tab)
 
 ## What has he shipped so far?
 
@@ -1859,7 +1863,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/callvault/
 All products from Zaions
 Android app
 CallVault records calls on Android through the audio source the phone makes available. The recordings stay on the phone unless you turn on private cloud backup.
-Visit CallVault ↗
+Visit CallVault ↗ (opens in a new tab)
 
 ## How does CallVault record a call?
 
@@ -1888,7 +1892,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/capacitor-auth-manage
 All products from Zaions
 npm package
 Capacitor Auth Manager is an npm package with one Google sign-in call for web, Android and iOS. It does not pull in Firebase. Google is its one provider in 3.x.
-Visit Capacitor Auth Manager ↗
+Visit Capacitor Auth Manager ↗ (opens in a new tab)
 
 ## What does the package do?
 
@@ -1917,7 +1921,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/clearhire/
 All products from Zaions
 Web app
 ClearHire is a resume builder with structured profiles and more than 50 career tools. One of them checks a resume against applicant tracking systems.
-Visit ClearHire ↗
+Visit ClearHire ↗ (opens in a new tab)
 
 ## What is ClearHire?
 
@@ -1946,7 +1950,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/eatthis/
 All products from Zaions
 Android app
 Eat This lets you look for food by nutrient, by how you feel or by time of day. It shows how much of a nutrient one serving gives. It also names a cheap pick.
-Visit Eat This ↗
+Visit Eat This ↗ (opens in a new tab)
 
 ## How do you search in Eat This?
 
@@ -1975,7 +1979,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/empora/
 All products from Zaions
 WordPress plugin
 Empora puts WooCommerce store modules in one WordPress plugin. A merchant decides which modules are switched on. Licences live in its web dashboard.
-Visit Empora ↗
+Visit Empora ↗ (opens in a new tab)
 
 ## What is Empora?
 
@@ -2004,7 +2008,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/habitforge/
 All products from Zaions
 Web app
 HabitForge draws consistency as a rope. It thickens with each check-in and frays where you stopped. It has friends, challenges and a leaderboard you can leave.
-Visit HabitForge ↗
+Visit HabitForge ↗ (opens in a new tab)
 
 ## How does HabitForge show a habit?
 
@@ -2033,7 +2037,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/labflow/
 All products from Zaions
 Web app
 LabFlow runs a diagnostic lab from patient and order to sample and result. A result passes a validation workflow before it is released. It handles billing too.
-Visit LabFlow ↗
+Visit LabFlow ↗ (opens in a new tab)
 
 ## What does LabFlow cover?
 
@@ -2062,7 +2066,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/lifewell/
 All products from Zaions
 Web app
 LifeWell keeps vitals, water, medication, sleep and nutrition in one app. It runs on the web and Android and syncs between them. Baby milestones are in it too.
-Visit LifeWell ↗
+Visit LifeWell ↗ (opens in a new tab)
 
 ## What can you log in LifeWell?
 
@@ -2091,7 +2095,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/macleanup/
 All products from Zaions
 Desktop app + CLI
 macleanup is the macOS counterpart of linux-cleanup. It uses the same section catalogue and runs a real dry run before anything is removed. No personal folders.
-Visit macleanup ↗
+Visit macleanup ↗ (opens in a new tab)
 
 ## How close is it to linux-cleanup?
 
@@ -2120,7 +2124,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/native-update/
 All products from Zaions
 Service + npm package
 Native Update delivers live over-the-air bundle updates to Capacitor apps. It also shows in-app prompts for store updates and reviews. It skips the store wait.
-Visit Native Update ↗
+Visit Native Update ↗ (opens in a new tab)
 
 ## What problem does it solve?
 
@@ -2149,7 +2153,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/netcage/
 All products from Zaions
 Android app
 NetCage can refuse Wi-Fi and mobile data for a selected Android app while the rest of the phone stays online. Profiles apply rules on chosen days and times.
-Visit NetCage ↗
+Visit NetCage ↗ (opens in a new tab)
 
 ## What does NetCage block?
 
@@ -2178,7 +2182,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/pregnancypal/
 All products from Zaions
 Web app
 PregnancyPal tracks a pregnancy week by week, with nutrition and exercise. Vitals, symptoms, mood and appointments go into the same record. It exports as a PDF.
-Visit PregnancyPal ↗
+Visit PregnancyPal ↗ (opens in a new tab)
 
 ## What does PregnancyPal track?
 
@@ -2207,7 +2211,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/rentparty/
 All products from Zaions
 Web app
 Rent Party is a property-trading game that can be paused. Players can pass one phone around, play against CPU characters or open an online room.
-Visit Rent Party ↗
+Visit Rent Party ↗ (opens in a new tab)
 
 ## How many devices does it need?
 
@@ -2236,7 +2240,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/slackvault/
 All products from Zaions
 Slack app
 SlackVault copies what your Slack plan still returns, from messages to reactions, into a Firebase project your team owns. It only reads from Slack.
-Visit SlackVault ↗
+Visit SlackVault ↗ (opens in a new tab)
 
 ## What can it do inside Slack?
 
@@ -2265,7 +2269,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/smsapp/
 All products from Zaions
 Android app
 SMS App sends SMS at scale from your own Android device. Messages go one at a time, in batches or on a schedule. Several phones can join a volunteer pool.
-Visit SMS App ↗
+Visit SMS App ↗ (opens in a new tab)
 
 ## Where are the messages sent from?
 
@@ -2294,7 +2298,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/strata-storage/
 All products from Zaions
 npm package
 Strata Storage is one storage API over localStorage, IndexedDB, cookies and native storage. On iOS and Android it reaches Keychain and Keystore.
-Visit Strata Storage ↗
+Visit Strata Storage ↗ (opens in a new tab)
 
 ## What does Strata Storage replace?
 
@@ -2323,7 +2327,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/tilawah/
 All products from Zaions
 Web app
 Tilawah offers recorded Tajweed and Tafseer lessons and live one-on-one recitation sessions. Sessions are booked in the learner's timezone. Progress is tracked.
-Visit Tilawah ↗
+Visit Tilawah ↗ (opens in a new tab)
 
 ## What does Tilawah teach?
 
@@ -2352,7 +2356,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/trizlink/
 All products from Zaions
 Web app
 Trizlink makes branded short links with custom slugs and counts the clicks. It also builds link-in-bio pages on custom domains. Its target can change later.
-Visit Trizlink ↗
+Visit Trizlink ↗ (opens in a new tab)
 
 ## What can you shorten?
 
@@ -2381,7 +2385,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/video-controls-plus/
 All products from Zaions
 Browser extension
 Video Controls Plus is a browser extension that controls any HTML5 video. It loops an A–B section, steps frame by frame and sets speed from 0.1× to 16×.
-Visit Video Controls Plus ↗
+Visit Video Controls Plus ↗ (opens in a new tab)
 
 ## How do you study a short part of a video?
 
@@ -2410,7 +2414,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/waylock/
 All products from Zaions
 Android app
 Waylock is an Android planning layer over Google Maps for drivers and couriers. A driver holds chosen stops in place and orders the rest around them.
-Visit Waylock ↗
+Visit Waylock ↗ (opens in a new tab)
 
 ## Who is Waylock for?
 
@@ -2439,7 +2443,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/windowsweep/
 All products from Zaions
 Desktop app + CLI
 windowsweep is a Windows cleanup tool that runs a dry run first. Personal files are chosen row by row, never swept as a group. It makes no network calls.
-Visit windowsweep ↗
+Visit windowsweep ↗ (opens in a new tab)
 
 ## How does it handle personal files?
 
@@ -2468,7 +2472,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/ecosystem/ztools/
 All products from Zaions
 Web app
 ZTools is a toolbox of developer and creator utilities. Each one runs in the browser, so your input is not uploaded. It is searchable and works offline.
-Visit ZTools ↗
+Visit ZTools ↗ (opens in a new tab)
 
 ## What tools does it carry?
 
@@ -2624,13 +2628,13 @@ job.
 
 ## Which version should I install?
 
-Check the npm package for the current published version and
+Check the npm package (opens in a new tab) for the current published version and
 run linux-cleanup --version to identify your installed copy. See the changelog before
 upgrading.
 
 ## What licence is it under?
 
-MIT since 1.4.0 — permissive and
+MIT (opens in a new tab) since 1.4.0 — permissive and
 OSI-approved. Use it personally or commercially, modify it, fork it, embed it, redistribute it. The only
 condition is keeping the copyright and permission notice.
 
@@ -2644,7 +2648,7 @@ linux-cleanup --debug-bundle
 linux-cleanup --feedback
 ```
 
-Then open a GitHub issue or email
+Then open a GitHub issue (opens in a new tab) or email
 aoneahsan@gmail.com . Pull requests are welcome under MIT; description-only
 feature requests are equally welcome. See Send a bug report .
 
@@ -3318,7 +3322,7 @@ it was wrong.
 ## Where to send it
 
 Route | Use for |
-GitHub issues | Bugs, feature requests — preferred, public |
+GitHub issues (opens in a new tab) | Bugs, feature requests — preferred, public |
 aoneahsan@gmail.com | Anything you would rather not post publicly |
 A pull request | You have a fix. MIT licensed, forks welcome |
 
@@ -4960,7 +4964,7 @@ Source: https://linux-cleanup-docs.aoneahsan.com/reference/environment-variables
 Every environment variable linux-cleanup reads. All are optional.
 
 Variable | Default | Effect |
-NO_COLOR | unset | Any non-empty value disables ANSI colour. The cross-tool standard from no-color.org . Same as --no-color |
+NO_COLOR | unset | Any non-empty value disables ANSI colour. The cross-tool standard from no-color.org (opens in a new tab) . Same as --no-color |
 CLEANUP_NO_COLOR | 0 | linux-cleanup-specific colour switch. Set to 1 to disable colour here only |
 LINUX_CLEANUP_LOG_DIR | ~/.linux-cleanup/logs/ (npx / npm) or <repo>/logs/ (clone) | Where session logs go. Created if missing |
 LINUX_CLEANUP_REPORTS_DIR | ~/.linux-cleanup/reports/ or <repo>/reports/ | Where JSON session records go. Created if missing |
@@ -5011,7 +5015,7 @@ personal-roots.txt | --stale | ~/Downloads ; protected roots such as ~/Desktop a
 project-roots.txt | --node-modules | Your project directories |
 
 One path per line. This follows the
-XDG Base Directory specification , so setting
+XDG Base Directory specification (opens in a new tab) , so setting
 XDG_CONFIG_HOME relocates both.
 
 Adding a root to personal-roots.txt widens what can be deleted
@@ -5608,7 +5612,7 @@ totals | object | Session summary |
 
 "tool": "linux-cleanup",
 
-"tool_version": "2.1.2",
+"tool_version": "2.1.3",
 
 "tool_homepage": "https://linux-cleanup.aoneahsan.com",
 
@@ -6398,7 +6402,7 @@ hash -r
 linux-cleanup --version
 ```
 
-Check the npm package for the current published version.
+Check the npm package (opens in a new tab) for the current published version.
 Review the changelog for changes since your installed copy.
 
 ## Still stuck
@@ -6426,7 +6430,7 @@ We build and sign it, publish it to your release channel or website, and keep it
 open source under the MIT License; the desktop app and its backend are ours and stay private unless you buy the
 product outright.
 
-Prices are not repeated here. The white-label pricing page
+Prices are not repeated here. The white-label pricing page (opens in a new tab)
 asks our licensing service for them each time it opens, so it is always the current figure.
 
 ## Two ways to have it
@@ -6446,8 +6450,8 @@ Command line | The CLI under your name, published where you choose (for example 
 
 ## How it starts
 
-- Choose the parts on the pricing page , or open the
-buyout page .
+- Choose the parts on the pricing page (opens in a new tab) , or open the
+buyout page (opens in a new tab) .
 
 - Continue to the payment page. It shows our Wise details; send the transfer and its reference there.
 
@@ -6456,7 +6460,7 @@ buyout page .
 - Send us your product name, mark, colours and the domain or release channel. We build, sign, publish and tell
 you each step by email.
 
-Need something the product does not do yet? Describe it
+Need something the product does not do yet? Describe it (opens in a new tab)
 and we reply with a written quote.
 
 ## Updates and renewals
@@ -6464,13 +6468,13 @@ and we reply with a written quote.
 Each licence includes six months of updates from the day the payment is confirmed: new releases rebuilt under
 your name, fixes for distributions and package managers that changed. After that your build keeps working on the
 last version it received. Renew for 3, 6 or 12 months on the
-updates page with your licence key and the email on the
+updates page (opens in a new tab) with your licence key and the email on the
 licence.
 
 ## Verify a licence
 
 Every licence has a public key. Anyone can check it, or the domain a build runs on, at
-verify a licence . A licensed build publishes its licence
+verify a licence (opens in a new tab) . A licensed build publishes its licence
 file at /.well-known/linuxcleanup-white-label-license.json on its own domain.
 
 ## Questions
@@ -6481,7 +6485,7 @@ build, sign, publish and update it under your name.
 Do I get the desktop app's source with a licence? No. Source changes hands only with a buyout.
 
 The full agreement, in plain words, is on the
-licence terms page .
+licence terms page (opens in a new tab) .
 
 Edit this page
 Last updated on 26 Nov 2026
