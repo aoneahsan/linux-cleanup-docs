@@ -6,6 +6,7 @@ import type { Config, LoadContext, Plugin } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { OTHER_PLATFORMS } from './src/data/platforms';
 import rehypeLinkLaw from './src/data/linkLaw';
+import rehypeLoneLinks from './src/data/loneLinks';
 import OWNER from './src/data/owner-profile.json';
 import { LOCALES } from './src/data/locales';
 import ecosystemPages from './src/plugins/ecosystem';
@@ -261,14 +262,14 @@ const config: Config = {
           editUrl: 'https://github.com/aoneahsan/linux-cleanup-docs/edit/main/',
           showLastUpdateTime: true,
           breadcrumbs: true,
-          rehypePlugins: [rehypeLinkLaw],
+          rehypePlugins: [rehypeLinkLaw, rehypeLoneLinks],
         },
         // Release notes: the docs site's /feed page and its RSS (copied to /feed.xml by the plugin below).
         blog: {
           routeBasePath: 'feed',
           path: 'blog',
           blogTitle: 'Release notes for the CLI and desktop app',
-          rehypePlugins: [rehypeLinkLaw],
+          rehypePlugins: [rehypeLinkLaw, rehypeLoneLinks],
           blogDescription: 'Every linux-cleanup release, command line and desktop app, newest first: what changed in each version, how to get it, and an RSS feed for the next one.',
           blogSidebarTitle: 'Releases',
           blogSidebarCount: 'ALL',
@@ -357,10 +358,10 @@ const config: Config = {
           position: 'left',
           label: 'Docs',
         },
-        { to: '/safety/what-it-deletes', label: 'What it deletes', position: 'left' },
-        { to: '/getting-started/quick-start', label: 'Quick start', position: 'left' },
-        { to: '/reference/cli-flags', label: 'CLI', position: 'left' },
-        { to: '/changelog', label: 'Changelog', position: 'right' },
+        { to: '/safety/what-it-deletes', label: 'What it deletes', position: 'left', className: 'lc-nav-wide' },
+        { to: '/getting-started/quick-start', label: 'Quick start', position: 'left', className: 'lc-nav-wide' },
+        { to: '/reference/cli-flags', label: 'CLI', position: 'left', className: 'lc-nav-wide' },
+        { to: '/changelog', label: 'Changelog', position: 'right', className: 'lc-nav-wide' },
         {
           type: 'dropdown',
           label: 'Get linux-cleanup',

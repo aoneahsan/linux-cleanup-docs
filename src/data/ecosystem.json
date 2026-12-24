@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "18807c9f5a7b28f8b6c7b84b58fdb7d8580b6363",
-  "vendoredOn": "2026-12-19",
+  "sourceCommit": "8f513907839f5046ac54b598a5ca7c412c6df7b3",
+  "vendoredOn": "2026-12-24",
   "currentProductId": "linux-cleanup",
   "products": [
     {
@@ -187,7 +187,9 @@
       "category": "mobile-app",
       "liveUrl": "https://eatthis.aoneahsan.com/",
       "docsUrl": "https://eatthis-docs.aoneahsan.com/",
-      "platforms": {},
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.eatthis"
+      },
       "facts": [
         {
           "id": "eatthis-1",
@@ -338,7 +340,10 @@
       "mainOrder": 18,
       "liveUrl": "https://macleanup.aoneahsan.com",
       "docsUrl": "https://macleanup-docs.aoneahsan.com",
-      "platforms": {},
+      "platforms": {
+        "npm": "https://www.npmjs.com/package/macleanup",
+        "github": "https://github.com/aoneahsan/macleanup"
+      },
       "facts": [
         {
           "id": "macleanup-1",
@@ -712,7 +717,7 @@
       "category": "desktop-app-cli",
       "mainOrder": 8,
       "liveUrl": "https://windowsweep.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://windowsweep-docs.aoneahsan.com",
       "platforms": {},
       "facts": [
         {

@@ -468,5 +468,23 @@
   "sitemap.releases": {
     "message": "Notas de versão",
     "description": "/sitemap page (sitemap.releases)"
+  },
+  "lc.lost.eyebrow": {
+    "message": "404 / NÃO ENCONTRADA"
+  },
+  "lc.lost.title": {
+    "message": "Esse caminho não existe."
+  },
+  "lc.lost.code": {
+    "message": "$ ls: não foi possível acessar esta página"
+  },
+  "lc.lost.body": {
+    "message": "A página pode ter mudado de lugar ou o endereço tem um erro de digitação. Nada foi removido."
+  },
+  "lc.lost.home": {
+    "message": "Voltar à página inicial"
+  },
+  "lc.lost.all": {
+    "message": "Ver todas as páginas"
   }
 }

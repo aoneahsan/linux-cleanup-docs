@@ -468,5 +468,23 @@
   "sitemap.releases": {
     "message": "ملاحظات الإصدار",
     "description": "/sitemap page (sitemap.releases)"
+  },
+  "lc.lost.eyebrow": {
+    "message": "404 / غير موجودة"
+  },
+  "lc.lost.title": {
+    "message": "لا يوجد مسار بهذا الاسم."
+  },
+  "lc.lost.code": {
+    "message": "$ ls: تعذّر الوصول إلى هذه الصفحة"
+  },
+  "lc.lost.body": {
+    "message": "ربما نُقلت الصفحة، أو في العنوان خطأ مطبعي. لم يُحذف أي شيء."
+  },
+  "lc.lost.home": {
+    "message": "العودة إلى الصفحة الرئيسية"
+  },
+  "lc.lost.all": {
+    "message": "عرض كل الصفحات"
   }
 }

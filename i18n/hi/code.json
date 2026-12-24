@@ -468,5 +468,23 @@
   "sitemap.releases": {
     "message": "रिलीज़ नोट",
     "description": "/sitemap page (sitemap.releases)"
+  },
+  "lc.lost.eyebrow": {
+    "message": "404 / नहीं मिला"
+  },
+  "lc.lost.title": {
+    "message": "ऐसा कोई पथ नहीं।"
+  },
+  "lc.lost.code": {
+    "message": "$ ls: यह पेज खोला नहीं जा सका"
+  },
+  "lc.lost.body": {
+    "message": "पेज कहीं और चला गया हो सकता है, या पते में टाइपो है। कुछ भी हटाया नहीं गया।"
+  },
+  "lc.lost.home": {
+    "message": "होम पेज पर वापस जाएँ"
+  },
+  "lc.lost.all": {
+    "message": "सभी पेज देखें"
   }
 }

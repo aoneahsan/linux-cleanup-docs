@@ -468,5 +468,23 @@
   "sitemap.releases": {
     "message": "版本说明",
     "description": "/sitemap page (sitemap.releases)"
+  },
+  "lc.lost.eyebrow": {
+    "message": "404 / 未找到"
+  },
+  "lc.lost.title": {
+    "message": "没有这个路径。"
+  },
+  "lc.lost.code": {
+    "message": "$ ls: 无法访问此页面"
+  },
+  "lc.lost.body": {
+    "message": "页面可能已移动，或地址有拼写错误。没有删除任何内容。"
+  },
+  "lc.lost.home": {
+    "message": "返回首页"
+  },
+  "lc.lost.all": {
+    "message": "查看所有页面"
   }
 }

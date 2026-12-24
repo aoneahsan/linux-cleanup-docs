@@ -468,5 +468,23 @@
   "sitemap.releases": {
     "message": "リリースノート",
     "description": "/sitemap page (sitemap.releases)"
+  },
+  "lc.lost.eyebrow": {
+    "message": "404 / 見つかりません"
+  },
+  "lc.lost.title": {
+    "message": "そのパスはありません。"
+  },
+  "lc.lost.code": {
+    "message": "$ ls: このページにアクセスできません"
+  },
+  "lc.lost.body": {
+    "message": "ページが移動したか、アドレスに入力ミスがある可能性があります。何も削除されていません。"
+  },
+  "lc.lost.home": {
+    "message": "ホームページに戻る"
+  },
+  "lc.lost.all": {
+    "message": "すべてのページを見る"
   }
 }

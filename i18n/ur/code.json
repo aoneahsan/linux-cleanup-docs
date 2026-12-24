@@ -468,5 +468,23 @@
   "sitemap.releases": {
     "message": "ریلیز نوٹس",
     "description": "/sitemap page (sitemap.releases)"
+  },
+  "lc.lost.eyebrow": {
+    "message": "404 / نہیں ملا"
+  },
+  "lc.lost.title": {
+    "message": "ایسا کوئی پاتھ نہیں۔"
+  },
+  "lc.lost.code": {
+    "message": "$ ls: یہ صفحہ نہیں کھل سکا"
+  },
+  "lc.lost.body": {
+    "message": "ہو سکتا ہے صفحہ کہیں اور منتقل ہو گیا ہو، یا پتے میں ٹائپنگ کی غلطی ہو۔ کچھ بھی حذف نہیں ہوا۔"
+  },
+  "lc.lost.home": {
+    "message": "ہوم پیج پر واپس جائیں"
+  },
+  "lc.lost.all": {
+    "message": "تمام صفحات دیکھیں"
   }
 }

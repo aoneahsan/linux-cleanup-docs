@@ -190,10 +190,25 @@ main p > a:not([class*='button'], [class*='card']) {
 }
 
 /* ---- Every screen (2026-12-24): lines a reader can follow on a wide monitor, targets a finger can hit on a phone ---- */
-.theme-doc-markdown > :is(p, ul, ol, blockquote, .theme-admonition, details), .theme-doc-markdown > header + :is(p, ul, ol) { max-width: 37rem; }
+.theme-doc-markdown > :is(p, ul, ol, blockquote, .theme-admonition, details), .theme-doc-markdown > header + :is(p, ul, ol) { max-width: 36rem; }
+.theme-doc-markdown table:not(:has(th:nth-child(4))) { max-width: 48rem; }
 [dir='rtl'] .theme-doc-markdown > :is(p, ul, ol, blockquote, .theme-admonition, details), [dir='rtl'] .theme-doc-markdown > header + :is(p, ul, ol) { max-width: 31rem; }
+.theme-doc-markdown :is(td, th) { max-width: 26rem; }
+.footer__copyright { max-width: 37rem; margin-inline: auto; }
+.lc-legal-bar p { max-width: 32rem; }
+html[lang^='ur'] .theme-doc-markdown > :is(p, ul, ol, blockquote, .theme-admonition, details), html[lang^='ur'] .theme-doc-markdown > header + :is(p, ul, ol) { max-width: 26rem; }
+html[lang^='ur'] :is(.footer__copyright, .lc-legal-bar p) { max-width: 24rem; }
+html[lang^='ur'] .theme-doc-markdown :is(td, th) { max-width: 19rem; }
+html[lang^='ur'] .theme-doc-markdown table:not(:has(th:nth-child(4))) { max-width: 40rem; }
+html[lang^='ur'] :is(.lc-lost p, .eco-head > p) { max-width: 24rem; }
 .eco-card p { font-size: 1rem; }
-.eco-actions a, .eco-band-foot a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.eco-actions a, .eco-band-foot a { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; }
+.lc-lost > * { max-width: 42rem; }
+.lc-lost h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.25rem); }
+.lc-lost-code { font-family: var(--ifm-font-family-monospace); margin-bottom: 0.5rem; }
+.lc-lost > code { display: block; margin-bottom: 1.25rem; padding: 0.75rem 1rem; }
+.lc-lost-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; }
+.lc-lost-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .button:not(.button--sm) { min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center; white-space: normal; }
 
 @media (max-width: 996px), (pointer: coarse) {
@@ -202,14 +217,41 @@ main p > a:not([class*='button'], [class*='card']) {
   .navbar__brand, .navbar__search-input, .navbar__toggle ~ * button { min-height: 2.75rem; }
   .navbar__search-input { font-size: 1rem; }
   .breadcrumbs__link { min-width: 2.75rem; justify-content: center; }
-  .footer__link-item { min-width: 2.75rem; }
+  .footer__link-item, .table-of-contents__link { min-width: 2.75rem; }
   .breadcrumbs__link, .footer__link-item, .table-of-contents__link, .menu__link, .pagination-nav__link, .theme-doc-toc-mobile button, .theme-edit-this-page {
     min-height: 2.75rem;
     display: inline-flex;
     align-items: center;
   }
   .menu__link, .theme-doc-toc-mobile button { display: flex; }
+  /* A link that is the whole list item or table cell is a target of its own; a link inside a sentence is not. */
+  .theme-doc-markdown .lc-lone-link { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; }
   .pagination-nav__link { display: block; }
+}
+
+/* Four header links repeat the sidebar. With them the bar has no room below 1600px in the longer languages, so the links
+   ran over each other; there the sidebar, the phone menu and the footer carry them. */
+.navbar__link { white-space: nowrap; }
+@media (min-width: 997px) { .navbar__brand { flex-shrink: 0; } }
+@media (min-width: 997px) and (max-width: 1279px) { .navbar__search-input { width: 9.5rem; } }
+@media (min-width: 997px) and (max-width: 1599px) {
+  .navbar__items .lc-nav-wide { display: none; }
+}
+/* The longest labels of the ten need the room until 1760px, and closer links on a small laptop. */
+@media (min-width: 997px) and (max-width: 1759px) {
+  html:is([lang^='fr'], [lang^='pt']) .navbar__items .lc-nav-wide { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1139px) {
+  .navbar__items .navbar__link { padding-inline: 0.45rem; }
+  .navbar__search-input { width: 8rem; }
+  /* Portuguese has the longest pair of labels; its GitHub link stays in the download menu and the footer here. */
+  html[lang^='pt'] .navbar__items .navbar__link[href*='github.com'] { display: none; }
+}
+
+/* The header's own links, on a wide touch screen only: below 997px they live in the menu, and a display rule here
+   would bring them back on top of it. */
+@media (min-width: 997px) and (pointer: coarse) {
+  .navbar__link, .navbar__items button { min-width: 2.75rem; min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center; }
 }
 
 /* Commands, paths and file names keep their own left-to-right order inside Arabic and Urdu pages. Docusaurus mirrors

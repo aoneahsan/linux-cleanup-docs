@@ -468,5 +468,23 @@
   "sitemap.releases": {
     "message": "Заметки о выпусках",
     "description": "/sitemap page (sitemap.releases)"
+  },
+  "lc.lost.eyebrow": {
+    "message": "404 / НЕ НАЙДЕНО"
+  },
+  "lc.lost.title": {
+    "message": "Такого пути нет."
+  },
+  "lc.lost.code": {
+    "message": "$ ls: нет доступа к этой странице"
+  },
+  "lc.lost.body": {
+    "message": "Возможно, страница переехала или в адресе опечатка. Ничего не удалено."
+  },
+  "lc.lost.home": {
+    "message": "Вернуться на главную"
+  },
+  "lc.lost.all": {
+    "message": "Все страницы сайта"
   }
 }
