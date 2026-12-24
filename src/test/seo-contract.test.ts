@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 /**
  * Build-output SEO contract (search audit 2026-11-27, linux-cleanup-docs#1). Runs over `build/` after `yarn build`,
  * so it checks what GitHub Pages will serve, in every locale:
@@ -88,6 +89,30 @@ describe('docs build output', () => {
     }
     expect(bad).toEqual([]);
   });
+
+  it('names no address on the unknown-address pages, and keeps the search pages out of the index', () => {
+    const lost = html.filter((p) => path.basename(p.rel) === '404.html');
+    const search = html.filter((p) => /(^|\/)search\/index\.html$/.test(p.rel) && !isRedirect(p.text));
+    expect(lost.length).toBeGreaterThan(0);
+    expect(search.length).toBeGreaterThan(0);
+    expect(lost.filter((p) => /rel="canonical"|hreflang=|property="og:url"/i.test(p.text)).map((p) => p.rel)).toEqual([]);
+    const robots = (text: string): string[] => [...text.matchAll(/<meta[^>]+name="robots"[^>]*>/gi)].map((m) => m[0]);
+    expect(search.filter((p) => robots(p.text).length !== 1 || !/noindex/i.test(robots(p.text)[0] ?? '')).map((p) => p.rel)).toEqual([]);
+  });
+
+  it('lets each page run only the inline scripts it was built with', () => {
+    // A redirect stub is written after every plugin and holds one fixed line, so it carries no rules.
+    const bad = html.filter((p) => !isRedirect(p.text)).flatMap((p) => {
+      const policy = /<meta http-equiv="Content-Security-Policy" content="([^"]*)">/i.exec(p.text)?.[1];
+      if (!policy) return [`${p.rel}: no script rules`];
+      return load(p.text)('script:not([src])').toArray().flatMap((el) => {
+        if (/json/.test(el.attribs.type ?? '')) return [];
+        const code = el.children.map((c) => ('data' in c ? c.data : '')).join('');
+        return policy.includes(createHash('sha256').update(code).digest('base64')) ? [] : [`${p.rel}: an inline script is not allowed`];
+      });
+    });
+    expect(bad).toEqual([]);
+  }, PARSE_ALL_MS);
 
   it('lists exactly the canonical pages in the sitemaps', () => {
     const listed = new Set(

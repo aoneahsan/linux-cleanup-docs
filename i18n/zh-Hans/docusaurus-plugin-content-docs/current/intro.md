@@ -1,5 +1,5 @@
 ---
-title: linux-cleanup
+title: "清理旧缓存，释放 Linux 磁盘空间"
 description: 一个 Bash 命令行工具，在路径白名单、闲置阈值和交互确认的保护下，通过永久删除可再生成的缓存来回收 Linux 上的磁盘空间。
 slug: /
 sidebar_label: 简介

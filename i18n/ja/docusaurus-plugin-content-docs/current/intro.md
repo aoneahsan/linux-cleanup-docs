@@ -1,5 +1,5 @@
 ---
-title: linux-cleanup
+title: "古いキャッシュを削除して Linux のディスク容量を空ける"
 description: パスの許可リスト、アイドルしきい値、対話式の確認を経て、再生成できるキャッシュを完全に削除し、Linux のディスク容量を取り戻す Bash 製コマンドラインツール。
 slug: /
 sidebar_label: はじめに

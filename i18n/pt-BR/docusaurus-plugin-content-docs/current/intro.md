@@ -1,5 +1,5 @@
 ---
-title: linux-cleanup
+title: "Libere espaço em disco no Linux removendo caches antigos"
 description: Um utilitário de linha de comando em Bash que recupera espaço em disco no Linux apagando de forma permanente caches que podem ser regenerados, atrás de uma lista de caminhos permitidos, um limite de ociosidade e uma confirmação interativa.
 slug: /
 sidebar_label: Introdução

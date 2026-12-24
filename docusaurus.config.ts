@@ -14,6 +14,7 @@ import { robotsSitemaps, withAlternates } from './src/plugins/sitemapAlternates'
 import { missingPages } from './src/data/localeReady';
 import faqJsonLd from './src/plugins/faqJsonLd';
 import sitemapPage from './src/plugins/sitemapPage';
+import pageHead from './src/plugins/pageHead';
 import scriptFont from './src/plugins/scriptFont';
 import REMOVED_PATHS from './src/data/seo-removed-paths.json';
 import noGlobalHighlighter from './src/plugins/no-global-highlighter';
@@ -96,6 +97,7 @@ const config: Config = {
     robotsSitemaps(READY.map((l) => l.code)),
     faqJsonLd,
     sitemapPage,
+    pageHead,
     scriptFont,
     // Tag pages are switched off (owner, 2026-11-27: thin lists Google crawled and left out). Each old tag URL, in
     // every locale, redirects to the page that carried the tag; GitHub Pages cannot send a 301, so the plugin writes
@@ -284,6 +286,11 @@ const config: Config = {
             description: 'Every linux-cleanup release, command line and desktop app.',
             copyright: `© ${new Date().getFullYear()} Ahsan Mahmood`,
             language: 'en-GB',
+            // A reader can follow one of the two: every release says which it is.
+            createFeedItems: async ({ defaultCreateFeedItems, ...rest }) =>
+              (await defaultCreateFeedItems(rest)).map((item) => ({
+                ...item, category: [{ name: /\/desktop-/.test(item.link) ? 'Desktop app' : 'Command line' }],
+              })),
           },
         },
         theme: {
