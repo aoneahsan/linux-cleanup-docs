@@ -32,7 +32,7 @@ Read What it deletes and run
 the read-only preview before you let it remove anything.
 
 | |
-Package version | 2.1.1 on npm (2026-11-22); check linux-cleanup --version for the installed copy |
+Package version | 2.1.2 on npm (2026-12-24); check linux-cleanup --version for the installed copy |
 Platform | Linux only — bash ≥ 4 and GNU coreutils |
 License | MIT — since 1.4.0 |
 Network access | One public release-record request on start when online; installing or updating also uses npm or GitHub |
@@ -336,7 +336,7 @@ These docs are written in British English and published in ten languages: Englis
 Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu. Arabic and Urdu read
 right to left. Commands, flags and paths stay as you type them in every language. The pages follow the
 CLI as it is published on npm, and the changelog records each release, from the 1.2.0
-switch to pruning through to 2.1.1.
+switch to pruning through to 2.1.2.
 
 ## Who makes linux-cleanup
 
@@ -518,7 +518,7 @@ It is for anyone running Linux, not only developers. It began as the Linux side 
 - 10 November 2026 Rebuilt as 2.0.0 with a real dry run and a release check.
 - 13 November 2026 This website went live.
 - 21 November 2026 The documentation moved to 2.x, CLI 2.1.0 shipped, and desktop app 1.0.0 was released for x86_64 Linux.
-- 22 November 2026 Plans opened for the desktop app; desktop 1.0.4 and CLI 2.1.1 are the current releases.
+- 22 November 2026 Plans opened for the desktop app; desktop 1.0.4 and CLI 2.1.1 shipped.
 
 ## How it is built
 
@@ -580,6 +580,10 @@ and the project uses semantic versioning .
 Check the npm package for the current published version.
 The source changelog carries the
 complete record. The entries below explain changes that affect the cleanup decision.
+
+## 2.1.2 — 2026-12-24
+
+The npm page opens the product website, and the README shows the current logo. No change to what the script does.
 
 ## 2.1.1 — 2026-11-22
 
@@ -960,14 +964,14 @@ Choose CleanMate if you want its Ubuntu desktop app, Space Lens or Trash and und
 
 ## Where linux-cleanup is ahead
 
-Choose linux-cleanup if you want a scriptable command line with a JSON event stream, and every real run written to a local JSON report.
+Choose linux-cleanup if you want a scriptable command line with a JSON event stream, and a local log of every real run.
 
 ## Where to start here
 
 There is no import from one tool to the other: each keeps its own rules. To see what linux-cleanup would do on your computer, start with Preview first and run npx -y linux-cleanup --all-safe --yes --dry-run , which removes nothing.
 
 Edit this page
-Last updated on 22 Dec 2026
+Last updated on 24 Dec 2026
 
 ---
 
@@ -5604,7 +5608,7 @@ totals | object | Session summary |
 
 "tool": "linux-cleanup",
 
-"tool_version": "2.1.1",
+"tool_version": "2.1.2",
 
 "tool_homepage": "https://linux-cleanup.aoneahsan.com",
 
