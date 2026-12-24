@@ -229,17 +229,23 @@ describe('docs build output', () => {
     }
   });
 
-  it('follows our own links and nofollows everyone else', () => {
+  it('follows our own links and nofollows everyone else, and says so when a link opens a new tab', () => {
     const bad = new Set<string>();
+    const hints = new Map<string, string>();
     for (const p of pages) {
       const $ = load(p.text);
+      const locale = $('html').attr('lang') ?? 'en-GB';
+      if (!hints.has(locale)) hints.set(locale, (JSON.parse(readFileSync(path.join(__dirname, '../../i18n', locale, 'code.json'), 'utf8')) as Record<string, { message: string }>)['lc.newTab'].message);
+      $('a[target="_blank"]').each((_, a) => {
+        if (!$(a).text().includes(hints.get(locale) ?? '') && !$(a).find('svg[class*="iconExternalLink"][aria-label]').length) bad.add(`silent new tab: ${$(a).text()} (${p.rel})`);
+      });
       $('a[href^="http"]').each((_, a) => {
         const href = $(a).attr('href') ?? '';
         const nofollow = /nofollow/.test($(a).attr('rel') ?? '');
         if (isOwnedLink(href) === nofollow) bad.add(`${nofollow ? 'nofollow on ours' : 'followed third party'}: ${href}`);
       });
     }
-    expect([...bad]).toEqual([]);
+    expect([...bad].slice(0, 20)).toEqual([]);
   }, PARSE_ALL_MS);
 
   it('links each script locale\'s font in its static head, so the text never re-flows when a script adds it', () => {

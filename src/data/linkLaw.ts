@@ -43,9 +43,28 @@ interface HastNode {
   tagName?: string;
   properties?: Record<string, unknown>;
   children?: HastNode[];
+  /** A tag typed as HTML inside an MDX page arrives as JSX, with its own name and attribute list. */
+  name?: string | null;
+  attributes?: { type: string; name?: string; value?: unknown }[];
+}
+
+/**
+ * Turns an `<a>` typed as HTML into an ordinary link, so it follows this law and is drawn by the same link component as
+ * a Markdown link, with the same "opens in a new tab" for screen readers.
+ */
+function plainLink(node: HastNode): void {
+  if (!node.type.startsWith('mdxJsx') || node.name !== 'a') return;
+  const attributes = node.attributes ?? [];
+  if (attributes.some((a) => a.type !== 'mdxJsxAttribute' || typeof a.value !== 'string')) return;
+  node.type = 'element';
+  node.tagName = 'a';
+  node.properties = Object.fromEntries(attributes.map((a) => [a.name ?? '', a.value]));
+  delete node.name;
+  delete node.attributes;
 }
 
 function walk(node: HastNode): void {
+  plainLink(node);
   if (node.type === 'element' && node.tagName === 'a') {
     const href = node.properties?.['href'];
     if (typeof href === 'string' && !isOwnedLink(href)) {

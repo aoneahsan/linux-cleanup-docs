@@ -2,21 +2,21 @@
 
 | Context | Value |
 |---|---|
-| Last optimized | 2026-11-27 |
-| Next routine optimization eligible | 2026-12-27 |
-| Guide bytes | 7,515 B |
+| Last optimized | 2026-12-25 |
+| Next routine optimization eligible | 2027-01-24 |
+| Guide bytes | 8,077 B |
 | Covered subtree | This repository; parent linux-cleanup-root measured separately |
 | Method | Due review: compact guidance kept, stale release and language facts corrected, AGENTS mirror differs only in its H1 |
 | Fleet record | /home/ahsan/Documents/01-code/docs/tracking/project-context-budget-tracker.json |
 
-<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), current stable packages including Strata 4 — 2026-12-03
+<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), current stable packages including Strata 5 — 2026-12-24
 
-**Production project since 2026-11-10.** Ten locales since 1.2.0 (2026-11-26): translations in `i18n/<code>/`, every heading pinned to its English slug with `{#slug}`, and a locale builds only when complete (`src/data/localeReady.ts`). The site describes CLI 2.1.1 (published 2026-11-22) and the desktop app; the 2.x rewrite passed
+**Production project since 2026-11-10.** Ten locales since 1.2.0 (2026-11-26): translations in `i18n/<code>/`, every heading pinned to its English slug with `{#slug}`, and a locale builds only when complete (`src/data/localeReady.ts`). The site describes CLI 2.1.3 and desktop 1.0.7 (both 2026-12-24); the 2.x rewrite passed
 GATE 4 on 2026-11-21. A new claim follows the published CLI and desktop release only, never unreleased code.
 
 **Mirror of `AGENTS.md`** — byte-identical except the header names. Change one, change both.
 
-**Last Updated:** 2026-12-03
+**Last Updated:** 2026-12-25
 
 The old docs were fact-checked against 1.4.0, then published with false claims about dry runs and network
 use. Verify every current claim against `../linux-cleanup/`, especially destructive modes.
@@ -101,7 +101,7 @@ These were checked against source 2.1.0 during TASK-001. Re-check before changin
 | **`~/Downloads` is NOT protected** | Deliberately — cleaning it is a feature. Guard 3 covers it instead |
 | **Refusal string** | `✗ REFUSE: protected path: <path>` |
 | **Release check** | The CLI fetches a public release record on start when online. It does not upload paths or reports. |
-| **Current npm release** | 2.1.1 on 2026-11-22. Re-query before a newer release claim. |
+| **Current npm release** | 2.1.3 on 2026-12-24. Re-query before a newer release claim. |
 
 ## Never
 

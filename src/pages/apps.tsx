@@ -6,6 +6,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import {APPS_PAGE, CURRENT_SURFACE, PLATFORMS, type Platform} from '@site/src/data/platforms';
+import {NewTab} from '@site/src/components/NewTab';
 import styles from './apps.module.css';
 
 /** One platform's words in the reader's locale; English (from `src/data/platforms.ts`) is the source. */
@@ -48,7 +49,7 @@ export default function Apps(): ReactNode {
                 <p>{w.text}</p>
                 {current
                   ? <span className={styles.here}>{translate({id: 'apps.here', message: "You're reading it"})}</span>
-                  : <Link className={p.primary ? 'button button--primary' : 'button button--secondary'} href={p.href}>{w.cta}</Link>}
+                  : <Link className={p.primary ? 'button button--primary' : 'button button--secondary'} href={p.href}>{w.cta}<NewTab /></Link>}
               </article>
             );
           })}
