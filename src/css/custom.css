@@ -117,7 +117,7 @@
 .lc-legal-bar { bottom: 1rem; }
 .lc-release-note { top: .75rem; }
 .lc-legal-bar p, .lc-release-note p { margin: 0; flex: 1 1 18rem; }
-.lc-legal-bar a { color: inherit; }
+.lc-legal-bar a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .lc-legal-bar button, .lc-release-note button, .lc-release-card button { min-height: 2.75rem; padding: 0 1rem; border: 1px solid #f4f1e6; background: none; color: inherit; font-weight: 700; cursor: pointer; }
 .lc-release-note div { display: flex; gap: .5rem; }
 .lc-legal-bar button, .lc-release-go { background: #dcbc33 !important; color: #13120d !important; border-color: #dcbc33 !important; }

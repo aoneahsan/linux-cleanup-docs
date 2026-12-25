@@ -27,7 +27,7 @@ checks the config and source.
 | `prism-react-renderer` | 2.4.1 |
 | `react` | 19.3.1 |
 | `react-dom` | 19.3.1 |
-| `strata-storage` | 5.0.0 |
+| `strata-storage` | 5.0.1 |
 | `typescript` | 7.1.2 |
 | `vite` | 8.4.6 |
 | `vitest` | 5.1.2 |

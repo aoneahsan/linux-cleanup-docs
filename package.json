@@ -1,6 +1,6 @@
 {
   "name": "linux-cleanup-docs",
-  "version": "1.2.9",
+  "version": "1.2.10",
   "private": true,
   "description": "Public documentation site for linux-cleanup, a Bash CLI that reclaims disk space on Linux by deleting regenerable caches behind allowlist, staleness, and confirmation guards. Built with Docusaurus, deployed to GitHub Pages.",
   "author": {
@@ -49,7 +49,7 @@
     "prism-react-renderer": "^2.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "strata-storage": "^5.0.0"
+    "strata-storage": "^5.0.1"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.10.2",
