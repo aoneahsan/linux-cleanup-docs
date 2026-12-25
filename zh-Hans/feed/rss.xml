@@ -4,11 +4,21 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/zh-Hans/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 22:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 09:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[桌面版 1.0.8]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/zh-Hans/feed/desktop-1.0.8/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/zh-Hans/feed/desktop-1.0.8/</guid>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[即使窗口缩到最小，开始清理的按钮和它的警告也始终留在屏幕上。试运行页面顶部也有“检查并运行”，清单再长也不会把它挡住。应用会自行更新。]]></description>
+            <content:encoded><![CDATA[<p>即使窗口缩到最小，开始清理的按钮和它的警告也始终留在屏幕上。</p>
+<p>试运行页面顶部也有“检查并运行”，清单再长也不会把它挡住。应用会自行更新。</p>]]></content:encoded>
+            <category>Desktop app</category>
+        </item>
         <item>
             <title><![CDATA[桌面版 1.0.7]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/zh-Hans/feed/desktop-1.0.7/</link>

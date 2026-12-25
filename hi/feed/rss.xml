@@ -4,11 +4,21 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/hi/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 22:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 09:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[डेस्कटॉप 1.0.8]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/hi/feed/desktop-1.0.8/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/hi/feed/desktop-1.0.8/</guid>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[सबसे छोटी विंडो में भी सफ़ाई शुरू करने वाला बटन और उसकी चेतावनी अब स्क्रीन पर रहते हैं। ड्राई रन में “समीक्षा करें और चलाएँ” अब सबसे ऊपर भी है, इसलिए लंबी सूची उसे नहीं छिपाती। ऐप ख़ुद को अपडेट करता है।]]></description>
+            <content:encoded><![CDATA[<p>सबसे छोटी विंडो में भी सफ़ाई शुरू करने वाला बटन और उसकी चेतावनी अब स्क्रीन पर रहते हैं।</p>
+<p>ड्राई रन में “समीक्षा करें और चलाएँ” अब सबसे ऊपर भी है, इसलिए लंबी सूची उसे नहीं छिपाती। ऐप ख़ुद को अपडेट करता है।</p>]]></content:encoded>
+            <category>Desktop app</category>
+        </item>
         <item>
             <title><![CDATA[डेस्कटॉप 1.0.7]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/hi/feed/desktop-1.0.7/</link>

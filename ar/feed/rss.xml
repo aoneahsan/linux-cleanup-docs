@@ -4,11 +4,21 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/ar/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 22:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 09:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[سطح المكتب 1.0.8]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/ar/feed/desktop-1.0.8/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/ar/feed/desktop-1.0.8/</guid>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[يبقى زر بدء التنظيف وتحذيره ظاهرين على الشاشة حتى في أصغر نافذة. يظهر «مراجعة وتشغيل» في أعلى التشغيل التجريبي أيضًا، فلا تخفيه القائمة الطويلة. يحدّث التطبيق نفسه تلقائيًا.]]></description>
+            <content:encoded><![CDATA[<p>يبقى زر بدء التنظيف وتحذيره ظاهرين على الشاشة حتى في أصغر نافذة.</p>
+<p>يظهر «مراجعة وتشغيل» في أعلى التشغيل التجريبي أيضًا، فلا تخفيه القائمة الطويلة. يحدّث التطبيق نفسه تلقائيًا.</p>]]></content:encoded>
+            <category>Desktop app</category>
+        </item>
         <item>
             <title><![CDATA[سطح المكتب 1.0.7]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/ar/feed/desktop-1.0.7/</link>

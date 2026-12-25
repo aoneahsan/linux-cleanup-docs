@@ -4,11 +4,21 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/fr/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 22:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 09:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[Bureau 1.0.8]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/fr/feed/desktop-1.0.8/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/fr/feed/desktop-1.0.8/</guid>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[Le bouton qui lance le nettoyage et son avertissement restent à l’écran, même dans la plus petite fenêtre. La simulation affiche aussi « Vérifier et lancer » en haut : une longue liste ne le cache plus. L’application se met à jour toute seule.]]></description>
+            <content:encoded><![CDATA[<p>Le bouton qui lance le nettoyage et son avertissement restent à l’écran, même dans la plus petite fenêtre.</p>
+<p>La simulation affiche aussi « Vérifier et lancer » en haut : une longue liste ne le cache plus. L’application se met à jour toute seule.</p>]]></content:encoded>
+            <category>Desktop app</category>
+        </item>
         <item>
             <title><![CDATA[Bureau 1.0.7]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/fr/feed/desktop-1.0.7/</link>

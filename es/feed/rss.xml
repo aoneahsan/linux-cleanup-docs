@@ -4,11 +4,21 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/es/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 22:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 09:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[Escritorio 1.0.8]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/es/feed/desktop-1.0.8/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/es/feed/desktop-1.0.8/</guid>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[El botón que inicia la limpieza y su advertencia siguen a la vista incluso en la ventana más pequeña. La simulación tiene «Revisar y ejecutar» también arriba, así que una lista larga ya no lo oculta. La aplicación se actualiza sola.]]></description>
+            <content:encoded><![CDATA[<p>El botón que inicia la limpieza y su advertencia siguen a la vista incluso en la ventana más pequeña.</p>
+<p>La simulación tiene «Revisar y ejecutar» también arriba, así que una lista larga ya no lo oculta. La aplicación se actualiza sola.</p>]]></content:encoded>
+            <category>Desktop app</category>
+        </item>
         <item>
             <title><![CDATA[Escritorio 1.0.7]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/es/feed/desktop-1.0.7/</link>

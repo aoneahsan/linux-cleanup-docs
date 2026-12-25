@@ -4,11 +4,21 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 22:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 09:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[Desktop 1.0.8]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/feed/desktop-1.0.8/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/feed/desktop-1.0.8/</guid>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[linux-cleanup desktop 1.0.8: the button that starts a cleanup, and its warning, stay on screen in the smallest window. “Review and run” is at the top of the dry run.]]></description>
+            <content:encoded><![CDATA[<p>The button that starts a cleanup, and its warning, now stay on screen in the smallest window.</p>
+<p>The dry run has “Review and run” at the top too, so a long list no longer hides it. The app updates itself.</p>]]></content:encoded>
+            <category>Desktop app</category>
+        </item>
         <item>
             <title><![CDATA[Desktop 1.0.7]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/feed/desktop-1.0.7/</link>

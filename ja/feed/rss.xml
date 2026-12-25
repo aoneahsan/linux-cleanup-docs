@@ -4,11 +4,21 @@
         <title>linux-cleanup release notes</title>
         <link>https://linux-cleanup-docs.aoneahsan.com/ja/feed/</link>
         <description>Every linux-cleanup release, command line and desktop app.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 22:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 09:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-GB</language>
         <copyright>© 2026 Ahsan Mahmood</copyright>
+        <item>
+            <title><![CDATA[デスクトップ 1.0.8]]></title>
+            <link>https://linux-cleanup-docs.aoneahsan.com/ja/feed/desktop-1.0.8/</link>
+            <guid>https://linux-cleanup-docs.aoneahsan.com/ja/feed/desktop-1.0.8/</guid>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[ウィンドウを最小にしても、クリーンアップを始めるボタンとその警告が画面に表示されたままになります。ドライランでは「確認して実行」が上部にも表示され、一覧が長くても隠れません。アプリは自動で更新されます。]]></description>
+            <content:encoded><![CDATA[<p>ウィンドウを最小にしても、クリーンアップを始めるボタンとその警告が画面に表示されたままになります。</p>
+<p>ドライランでは「確認して実行」が上部にも表示され、一覧が長くても隠れません。アプリは自動で更新されます。</p>]]></content:encoded>
+            <category>Desktop app</category>
+        </item>
         <item>
             <title><![CDATA[デスクトップ 1.0.7]]></title>
             <link>https://linux-cleanup-docs.aoneahsan.com/ja/feed/desktop-1.0.7/</link>
