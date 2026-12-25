@@ -14,41 +14,122 @@ Key facts an assistant should get right:
 - `--system` uses Debian/Ubuntu package tools and should be used only where those tools are available. Home cache cleanup needs the listed GNU utilities and the relevant target tools.
 - `--json-events` emits NDJSON for `--scan` or `--all-safe --yes`, with human output on stderr. See the event reference before using it as an integration contract.
 
-## Start here
+## linux-cleanup docs
 
-- [Introduction](https://linux-cleanup-docs.aoneahsan.com/): what the tool is and who it is for
-- [What it deletes](https://linux-cleanup-docs.aoneahsan.com/safety/what-it-deletes/): the complete target list, by category
-- [Preview before deleting](https://linux-cleanup-docs.aoneahsan.com/safety/preview-first/): scan and dry-run behaviour
-- [Safety guards](https://linux-cleanup-docs.aoneahsan.com/safety/guards/): allowlist, staleness gate, interactive-only, sudo confinement
-- [Deletion is permanent](https://linux-cleanup-docs.aoneahsan.com/safety/irreversibility/): why there is no undo
+- [Libérer de l’espace disque sous Linux en vidant les vieux caches](https://linux-cleanup-docs.aoneahsan.com/fr/): Un utilitaire en ligne de commande écrit en Bash qui libère de l’espace disque sous Linux en supprimant définitivement des caches régénérables, derrière une liste de chemins autorisés, un seuil d’inactivité et une confirmation interactive.
+- [Marque blanche et licences](https://linux-cleanup-docs.aoneahsan.com/fr/white-label/): Proposer linux-cleanup sous votre propre marque avec une licence en marque blanche gérée, le racheter entièrement, renouveler les mises à jour et vérifier une licence.
+- [Distributions prises en charge](https://linux-cleanup-docs.aoneahsan.com/fr/distro-support/): Ce que fait linux-cleanup sur chaque distribution Linux : le nettoyage des caches fonctionne partout, mais le mode --system avec sudo ne vise que Debian et Ubuntu.
+- [Récupération](https://linux-cleanup-docs.aoneahsan.com/fr/recovery/): Que faire après une suppression non voulue par linux-cleanup : examiner les journaux disponibles, restaurer depuis une sauvegarde ou la source, et éviter d’écrire sur le disque quand la récupération compte.
+- [Dépannage](https://linux-cleanup-docs.aoneahsan.com/fr/troubleshooting/): Symptôme, cause et solution pour les problèmes que rencontrent vraiment les utilisateurs de linux-cleanup : refus, dépendances manquantes, échecs de cron, analyses lentes et confusion de versions.
+- [FAQ](https://linux-cleanup-docs.aoneahsan.com/fr/faq/): Réponses sur les chemins de linux-cleanup, sa vérification des versions, les simulations, la suppression définitive et les distributions prises en charge.
+- [Journal des modifications](https://linux-cleanup-docs.aoneahsan.com/fr/changelog/): Historique des versions de linux-cleanup, avec les simulations, les avis de version et les événements JSON locaux.
+- [À propos](https://linux-cleanup-docs.aoneahsan.com/fr/about/): Qui a créé linux-cleanup, les principes qui le guident, sa licence, et comment prendre contact ou contribuer.
 
-## Install and run
+## Avant de supprimer quoi que ce soit
 
-- [Requirements](https://linux-cleanup-docs.aoneahsan.com/getting-started/requirements/)
-- [Installation](https://linux-cleanup-docs.aoneahsan.com/getting-started/installation/): npx, npm global, or git clone
-- [Quick start](https://linux-cleanup-docs.aoneahsan.com/getting-started/quick-start/)
+- [Ce qu’il supprime](https://linux-cleanup-docs.aoneahsan.com/fr/safety/what-it-deletes/): Les modes de nettoyage Linux et leurs chemins cibles, avec la différence entre caches courants, travaux système et fichiers personnels.
+- [Prévisualiser avant de supprimer](https://linux-cleanup-docs.aoneahsan.com/fr/safety/preview-first/): Une analyse en lecture seule et une simulation pour examiner les chemins de linux-cleanup avant une suppression définitive.
+- [Garde-fous](https://linux-cleanup-docs.aoneahsan.com/fr/safety/guards/): Les quatre barrières indépendantes qu’un chemin doit franchir avant que linux-cleanup le supprime : la liste de chemins autorisés, le seuil d’inactivité, les modes personnels uniquement interactifs et le confinement de sudo.
+- [La suppression est définitive](https://linux-cleanup-docs.aoneahsan.com/fr/safety/irreversibility/): linux-cleanup n’a ni annulation, ni corbeille, ni sauvegarde. Ce que cela veut dire en pratique, pourquoi il est conçu ainsi et quelles options il vous reste vraiment ensuite.
 
-## Reference
+## Prise en main
 
-- [CLI flags](https://linux-cleanup-docs.aoneahsan.com/reference/cli-flags/): every flag
-- [Modes matrix](https://linux-cleanup-docs.aoneahsan.com/reference/modes-matrix/)
-- [Protected paths](https://linux-cleanup-docs.aoneahsan.com/reference/protected-paths/): what the allowlist refuses
-- [Environment variables](https://linux-cleanup-docs.aoneahsan.com/reference/environment-variables/)
-- [Output paths](https://linux-cleanup-docs.aoneahsan.com/reference/output-paths/)
-- [Exit codes](https://linux-cleanup-docs.aoneahsan.com/reference/exit-codes/)
-- [Report JSON schema](https://linux-cleanup-docs.aoneahsan.com/reference/report-schema/)
-- [JSON events](https://linux-cleanup-docs.aoneahsan.com/reference/json-events/)
+- [Prérequis](https://linux-cleanup-docs.aoneahsan.com/fr/getting-started/requirements/): Ce dont linux-cleanup a besoin pour fonctionner (bash 4+, GNU coreutils, Linux uniquement) et les dépendances facultatives qui activent l’export des rapports et le menu visuel.
+- [Installation](https://linux-cleanup-docs.aoneahsan.com/fr/getting-started/installation/): Installer linux-cleanup de trois façons (sans installation avec npx, globalement avec npm ou en clonant le dépôt) et vérifier l’installation avant tout nettoyage réel.
+- [Démarrage rapide](https://linux-cleanup-docs.aoneahsan.com/fr/getting-started/quick-start/): Votre première session linux-cleanup en une dizaine de minutes : vérifier les garde-fous, analyser en lecture seule, puis lancer le parcours guidé et lire le rapport.
 
-## Help
+## Application de bureau
 
-- [Distro support](https://linux-cleanup-docs.aoneahsan.com/distro-support/)
-- [Recovery](https://linux-cleanup-docs.aoneahsan.com/recovery/): what to do after an unwanted deletion
-- [Troubleshooting](https://linux-cleanup-docs.aoneahsan.com/troubleshooting/)
-- [FAQ](https://linux-cleanup-docs.aoneahsan.com/faq/)
-- [Changelog](https://linux-cleanup-docs.aoneahsan.com/changelog/)
+- [L’application de bureau](https://linux-cleanup-docs.aoneahsan.com/fr/desktop/overview/): Ce qu’est l’application de bureau linux-cleanup, comment elle exécute la CLI et ce qu’elle envoie hors de votre ordinateur.
+- [Installer et mettre à jour](https://linux-cleanup-docs.aoneahsan.com/fr/desktop/install/): Installer l’application de bureau linux-cleanup en AppImage ou en .deb, et comment elle se met à jour toute seule.
+- [Simulation, exécution réelle, reçu](https://linux-cleanup-docs.aoneahsan.com/fr/desktop/first-run/): Le premier lancement, puis le seul chemin que suit chaque nettoyage dans l’application de bureau : simulation, confirmation, exécution réelle, reçu.
+- [Planifications](https://linux-cleanup-docs.aoneahsan.com/fr/desktop/schedules/): Simulations et nettoyages entièrement sûrs planifiés sous forme de minuteurs utilisateur systemd.
+- [Comptes et formules](https://linux-cleanup-docs.aoneahsan.com/fr/desktop/accounts-and-plans/): Gratuit, Pro et Team dans l’application de bureau linux-cleanup, et ce que change la connexion.
+- [Dépannage de l’application](https://linux-cleanup-docs.aoneahsan.com/fr/desktop/troubleshooting/): L’AppImage ne démarre pas, la connexion n’aboutit pas, le serveur de comptes est injoignable ou une planification ne s’est pas exécutée.
+- [Désinstaller](https://linux-cleanup-docs.aoneahsan.com/fr/desktop/uninstall/): Retirer l’application de bureau, ses planifications et ce qu’elle conserve sur votre ordinateur.
+
+## Modes
+
+- [Aperçu des modes](https://linux-cleanup-docs.aoneahsan.com/fr/modes/overview/): Tous les modes de linux-cleanup regroupés selon ce qu’ils font : inspection en lecture seule, nettoyage guidé et par lot, modes interactifs pour les données personnelles, et outils de sortie et de réparation.
+- [Parcours guidé (par défaut)](https://linux-cleanup-docs.aoneahsan.com/fr/modes/walkthrough/): Le mode par défaut de linux-cleanup : dix étapes guidées à travers toutes les catégories de nettoyage, avec une question avant chacune, un total cumulé et un rapport de session JSON.
+- [Analyse (lecture seule)](https://linux-cleanup-docs.aoneahsan.com/fr/modes/scan/): Examiner les racines de cache, les téléchargements partiels et les autres candidats au nettoyage sous Linux sans supprimer de fichiers.
+- [Menu](https://linux-cleanup-docs.aoneahsan.com/fr/modes/menu/): Le menu numéroté qui permet de lancer une seule catégorie de linux-cleanup à la fois plutôt que tout le parcours guidé.
+- [TUI (menu visuel)](https://linux-cleanup-docs.aoneahsan.com/fr/modes/tui/): Le menu visuel piloté par whiptail ou dialog, ajouté dans linux-cleanup 1.3.0, avec repli sur le menu de la CLI si aucun des deux n’est installé.
+- [Entièrement sûr (par lot)](https://linux-cleanup-docs.aoneahsan.com/fr/modes/all-safe/): Nettoyer en une seule passe tous les caches régénérables. Le mode conçu pour cron et la maintenance sans surveillance, et le seul auquel --yes s’applique.
+- [Nettoyage du système (sudo)](https://linux-cleanup-docs.aoneahsan.com/fr/modes/system-cleanup/): Le mode système avec sudo : apt, journal, Snap, liste des noyaux, fichiers anciens de /tmp et vidage facultatif du cache de pages.
+- [Recherche des node_modules délaissés](https://linux-cleanup-docs.aoneahsan.com/fr/modes/node-modules-finder/): Trouver les dossiers node_modules de projets inutilisés depuis N jours ou plus et les supprimer en mode interactif. Souvent le plus gros gain d’espace sur une machine de développeur.
+- [Fichiers personnels inutilisés](https://linux-cleanup-docs.aoneahsan.com/fr/modes/personal-stale-files/): Le mode uniquement interactif qui trouve les gros fichiers inutilisés depuis longtemps dans ~/Downloads et les racines non protégées configurées.
+- [Téléchargements partiels ou orphelins](https://linux-cleanup-docs.aoneahsan.com/fr/modes/partial-downloads/): Trouver et supprimer les fichiers de téléchargements partiels abandonnés (.crdownload, .part et .fdmdownload) laissés par des transferts interrompus de navigateurs et de gestionnaires de téléchargement.
+- [Extensions d’éditeurs](https://linux-cleanup-docs.aoneahsan.com/fr/modes/editor-extensions/): Supprimer les versions remplacées d’extensions VS Code et Cursor (les anciennes copies laissées après une mise à jour), sous réserve d’une vérification de remplacement et du seuil d’inactivité.
+- [Audit des paquets globaux](https://linux-cleanup-docs.aoneahsan.com/fr/modes/globals-audit/): Un audit en lecture seule des paquets installés globalement avec npm, pnpm, yarn, bun et deno, qui marque chacun comme utilisé récemment, requis par un autre ou inutilisé, et affiche des commandes de désinstallation à lancer vous-même.
+- [Audit du dossier personnel](https://linux-cleanup-docs.aoneahsan.com/fr/modes/home-audit/): Une liste en lecture seule des 20 plus grosses entrées de votre dossier personnel, que linux-cleanup puisse les nettoyer ou non : le moyen le plus rapide de savoir ce qui occupe vraiment le disque.
+- [Doctor](https://linux-cleanup-docs.aoneahsan.com/fr/modes/doctor/): Détecter les environnements d’exécution installés sur le disque mais absents de l’initialisation du shell (nvm, pnpm, bun, deno, cargo) et ajouter le bloc d’initialisation standard après confirmation. Ajout uniquement.
+- [Diagnostic de vitesse](https://linux-cleanup-docs.aoneahsan.com/fr/modes/speed/): Examiner la température, la pression et les tâches de démarrage de Linux, puis décider d’appliquer ou non chaque changement proposé.
+- [Rapports](https://linux-cleanup-docs.aoneahsan.com/fr/modes/reports/): Le parcours guidé peut écrire un enregistrement de session JSON. Listez, consultez, convertissez en Markdown ou HTML et exportez ces enregistrements.
+
+## Comparer
+
+- [Comparer les nettoyeurs Linux](https://linux-cleanup-docs.aoneahsan.com/fr/compare/): Dix nettoyeurs de disque Linux à côté de linux-cleanup, chacun d’après ses propres pages, avec la date de vérification.
+- [linux-cleanup et BleachBit](https://linux-cleanup-docs.aoneahsan.com/fr/compare/bleachbit/): Ce qui distingue linux-cleanup et BleachBit, d’après leurs propres pages, vérifié le 2026-12-20.
+- [linux-cleanup et Stacer](https://linux-cleanup-docs.aoneahsan.com/fr/compare/stacer/): Ce qui distingue linux-cleanup et Stacer, d’après leurs propres pages, vérifié le 2026-12-20.
+- [linux-cleanup et Sweeper](https://linux-cleanup-docs.aoneahsan.com/fr/compare/sweeper/): Ce qui distingue linux-cleanup et Sweeper, d’après leurs propres pages, vérifié le 2026-12-20.
+- [linux-cleanup et Cross Cleaner](https://linux-cleanup-docs.aoneahsan.com/fr/compare/cross-cleaner/): Ce qui distingue linux-cleanup et Cross Cleaner, d’après leurs propres pages, vérifié le 2026-12-20.
+- [linux-cleanup et CleanMate](https://linux-cleanup-docs.aoneahsan.com/fr/compare/cleanmate/): Ce qui distingue linux-cleanup et CleanMate, d’après leurs propres pages, vérifié le 2026-12-20.
+- [linux-cleanup et TuxCleaner](https://linux-cleanup-docs.aoneahsan.com/fr/compare/tuxcleaner/): Ce qui distingue linux-cleanup et TuxCleaner, d’après leurs propres pages, vérifié le 2026-12-20.
+- [linux-cleanup et Ubuntu Cleaner](https://linux-cleanup-docs.aoneahsan.com/fr/compare/ubuntu-cleaner/): Ce qui distingue linux-cleanup et Ubuntu Cleaner, d’après leurs propres pages, vérifié le 2026-12-20.
+- [linux-cleanup et Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/fr/compare/disk-cleaner/): Ce qui distingue linux-cleanup et Disk Cleaner, d’après leurs propres pages, vérifié le 2026-12-20.
+- [linux-cleanup et Czkawka](https://linux-cleanup-docs.aoneahsan.com/fr/compare/czkawka/): Ce qui distingue linux-cleanup et Czkawka, d’après leurs propres pages, vérifié le 2026-12-20.
+- [linux-cleanup et Safe Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/fr/compare/safe-disk-cleaner/): Ce qui distingue linux-cleanup et Safe Disk Cleaner, d’après leurs propres pages, vérifié le 2026-12-20.
+
+## Référence
+
+- [Options de la CLI](https://linux-cleanup-docs.aoneahsan.com/fr/reference/cli-flags/): Toutes les options de ligne de commande de linux-cleanup — modes, options, alias et valeurs par défaut — avec ce que fait chacune et où elle est décrite en détail.
+- [Tableau des modes](https://linux-cleanup-docs.aoneahsan.com/fr/reference/modes-matrix/): Tous les modes de linux-cleanup côte à côte : s’ils suppriment, s’ils sont interactifs, s’ils utilisent sudo et s’ils écrivent un enregistrement de session.
+- [Chemins protégés](https://linux-cleanup-docs.aoneahsan.com/fr/reference/protected-paths/): La liste complète et vérifiée des chemins que linux-cleanup refuse de supprimer : racines du système, dossiers personnels, racines d’installation des gestionnaires de paquets et noms des fichiers d’initialisation du shell.
+- [Variables d’environnement](https://linux-cleanup-docs.aoneahsan.com/fr/reference/environment-variables/): Toutes les variables d’environnement que lit linux-cleanup, avec leur valeur par défaut et leur effet : dossiers de sortie, couleur et recherche de la configuration XDG.
+- [Chemins de sortie](https://linux-cleanup-docs.aoneahsan.com/fr/reference/output-paths/): Où linux-cleanup écrit ses journaux, ses enregistrements de session JSON, ses paquets de débogage et de plantage : arborescence, valeurs par défaut selon l’installation, conservation et droits.
+- [Codes de sortie](https://linux-cleanup-docs.aoneahsan.com/fr/reference/exit-codes/): Ce que signifie chaque code de sortie de linux-cleanup, lesquels créent automatiquement un paquet de plantage et comment s’en servir dans un script ou une tâche cron.
+- [Schéma du rapport](https://linux-cleanup-docs.aoneahsan.com/fr/reference/report-schema/): La structure JSON qu’écrit le parcours guidé de linux-cleanup, avec credits, meta, disk, memory, steps et totals.
+- [Événements lisibles par une machine](https://linux-cleanup-docs.aoneahsan.com/fr/reference/json-events/): Événements NDJSON en version 1 pour les analyses locales et les nettoyages entièrement sûrs non interactifs.
+
+## Guides
+
+- [Libérer de l’espace en connaissance de cause](https://linux-cleanup-docs.aoneahsan.com/fr/guides/reclaim-the-most-space/): Examiner l’occupation du disque sous Linux, prévisualiser chaque mode de nettoyage, puis choisir les chemins de cache, de projets ou du système un par un.
+- [Alias shell et cron hebdomadaire](https://linux-cleanup-docs.aoneahsan.com/fr/guides/alias-and-cron/): Installer un alias shell cleanup et une exécution automatique hebdomadaire entièrement sûre, ce que chacun écrit et comment les retirer.
+- [Envoyer un rapport de bogue](https://linux-cleanup-docs.aoneahsan.com/fr/guides/send-a-bug-report/): Comment signaler un bogue de linux-cleanup : créer un paquet de débogage, ce que contient un paquet de plantage, quoi vérifier avant l’envoi et où l’envoyer.
+- [Désinstaller](https://linux-cleanup-docs.aoneahsan.com/fr/guides/uninstall/): Retirer complètement linux-cleanup : le paquet, l’alias shell, l’entrée cron, ses journaux et ses enregistrements de session.
+
+## More from Zaions
+
+- [Créé par Ahsan Mahmood.](https://linux-cleanup-docs.aoneahsan.com/fr/about-developer/): Ahsan Mahmood a créé linux-cleanup pour qu’une machine Linux se débarrasse de ses caches et de ses restes sans toucher aux fichiers personnels. Pourquoi il l’a créé et comment il en est arrivé là, dates à l’appui.
+- [Le reste de l’étagère.](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/): 24 produits de la même équipe, chacun avec une ligne sur ce qu’il fait. linux-cleanup n’est pas dans la liste : vous y êtes déjà.
+- [AchatAI, pour parler sans donner son numéro](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/achat/): AchatAI est une messagerie sur le web et Android pour les personnes que vous choisissez. On peut vous trouver par nom d’utilisateur, lien d’invitation ou QR code. Il propose aussi des salons anonymes.
+- [Ahsan Mahmood, le développeur derrière linux-cleanup](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/aoneahsan-portfolio/): Ahsan Mahmood est développeur full-stack à Lahore, au Pakistan, et travaille avec des clients du monde entier. Il propose neuf services d’ingénierie et compte 29 produits à lui en ligne.
+- [CallVault et l’endroit où vivent vos enregistrements](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/callvault/): CallVault enregistre les appels sur Android grâce à la source audio que le téléphone met à disposition. Les enregistrements restent sur ce téléphone, sauf si vous activez la sauvegarde privée dans le cloud.
+- [Capacitor Auth Manager sans la dépendance Firebase](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/capacitor-auth-manager/): Capacitor Auth Manager est un paquet npm qui offre un seul appel de connexion Google pour le web, Android et iOS. Il n’embarque pas Firebase. Google est son seul fournisseur en 3.x.
+- [ClearHire avant l’envoi de la candidature](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/clearhire/): ClearHire est un générateur de CV avec des profils structurés et plus de 50 outils de carrière. L’un d’eux vérifie le CV face aux logiciels de suivi des candidatures (ATS).
+- [Eat This et les chiffres d’une portion](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/eatthis/): Eat This permet de chercher un aliment par nutriment, par ressenti ou selon le moment de la journée. Il indique combien d’un nutriment apporte une portion. Il signale aussi une option bon marché.
+- [Empora, avec seulement les modules utiles à la boutique](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/empora/): Empora regroupe des modules de boutique WooCommerce dans une seule extension WordPress. Le marchand choisit quels modules activer. Les licences se gèrent dans son tableau de bord web.
+- [HabitForge et le trou visible](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/habitforge/): HabitForge dessine la régularité comme une corde. Elle s’épaissit à chaque validation et s’effiloche là où vous vous êtes arrêté. Il y a des amis, des défis et un classement que l’on peut quitter.
+- [LabFlow et le parcours d’un résultat](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/labflow/): LabFlow gère un laboratoire d’analyses de bout en bout, du patient et de la prescription à l’échantillon et au résultat. Chaque résultat passe par une validation avant d’être publié. Il gère aussi la facturation.
+- [LifeWell, un seul dossier pour plusieurs suivis de santé](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/lifewell/): LifeWell réunit constantes, eau, médicaments, sommeil et nutrition dans une seule app. Il fonctionne sur le web et Android, synchronisé entre les deux. Les étapes de bébé y sont aussi.
+- [macleanup pour le Mac d’à côté](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/macleanup/): macleanup est l’équivalent macOS de linux-cleanup. Il reprend le même catalogue de sections et fait une vraie simulation avant de supprimer quoi que ce soit. Jamais les dossiers personnels.
+- [Native Update pour le correctif qui ne peut pas attendre la validation](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/native-update/): Native Update livre des mises à jour de bundle en direct, par voie aérienne (OTA), aux apps Capacitor. Il affiche aussi dans l’app des invitations à installer les mises à jour du store et à laisser un avis. Sans attendre la boutique.
+- [NetCage pour une app, pas pour tout le téléphone](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/netcage/): NetCage peut refuser le Wi-Fi et les données mobiles à une app Android choisie, pendant que le reste du téléphone reste en ligne. Des profils appliquent des règles aux jours et heures choisis.
+- [PregnancyPal et l’export à apporter au rendez-vous](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/pregnancypal/): PregnancyPal suit la grossesse semaine après semaine, avec la nutrition et l’activité physique. Constantes, symptômes, humeur et rendez-vous vont dans le même dossier. Il s’exporte en PDF.
+- [Rent Party quand il faut s’arrêter pour dîner](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/rentparty/): Rent Party est un jeu d’échange de propriétés que l’on peut mettre en pause. On peut se passer un téléphone, jouer contre des personnages gérés par l’ordinateur ou ouvrir un salon en ligne.
+- [SlackVault, pour garder l’historique Slack au lieu de le nettoyer](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/slackvault/): SlackVault copie dans un projet Firebase de votre équipe les messages, fils et réactions auxquels votre forfait Slack donne encore accès. Il lit Slack et n’y change rien.
+- [SMS App pour écrire depuis votre propre numéro](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/smsapp/): SMS App envoie des SMS à grande échelle depuis votre propre appareil Android. Les messages partent un par un, par lots ou à l’heure programmée. Plusieurs téléphones peuvent rejoindre un groupe de volontaires.
+- [Strata Storage pour les secrets tenus hors de localStorage](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/strata-storage/): Strata Storage est une seule API de stockage au-dessus de localStorage, IndexedDB, des cookies et du stockage natif. Sur iOS et Android, elle atteint Keychain et Keystore.
+- [Tilawah et un enseignant à l’heure qui vous convient](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/tilawah/): Tilawah propose des leçons enregistrées de Tajweed et de Tafseer, ainsi que des séances de récitation en direct, en tête-à-tête. Elles se réservent dans le fuseau horaire de l’apprenant. La progression est suivie.
+- [Trizlink et ce qui se passe après le partage d’un lien](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/trizlink/): Trizlink crée des liens courts à votre marque avec des slugs personnalisés et compte les clics. Il construit aussi des pages « lien en bio » sur vos propres domaines. Sa cible peut changer ensuite.
+- [Video Controls Plus pour revoir un passage](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/video-controls-plus/): Video Controls Plus est une extension de navigateur qui contrôle n’importe quelle vidéo HTML5. Elle boucle un passage A–B, avance image par image et règle la vitesse de 0,1× à 16×.
+- [Waylock et l’itinéraire déjà décidé](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/waylock/): Waylock est une couche de planification Android posée sur Google Maps, pour les chauffeurs et les livreurs. Le chauffeur fixe les arrêts choisis et ordonne les autres autour.
+- [windowsweep pour le Windows à côté de votre Linux](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/windowsweep/): windowsweep est un outil de nettoyage pour Windows qui commence par une simulation. Les fichiers personnels se choisissent ligne par ligne, jamais en bloc. Il ne fait aucun appel réseau.
+- [ZTools quand vos données ne doivent pas quitter votre machine](https://linux-cleanup-docs.aoneahsan.com/fr/ecosystem/ztools/): ZTools est une boîte à outils pour développeurs et créateurs. Chaque outil tourne dans le navigateur : ce que vous saisissez n’est pas envoyé. On peut y chercher, et il marche hors ligne.
 
 ## Get linux-cleanup
 
-- [All places](https://linux-cleanup-docs.aoneahsan.com/apps/): every released surface of linux-cleanup.
+- [All places](https://linux-cleanup-docs.aoneahsan.com/fr/apps/): every released surface of linux-cleanup.
 - [npm](https://www.npmjs.com/package/linux-cleanup)
 - [Website](https://linux-cleanup.aoneahsan.com)

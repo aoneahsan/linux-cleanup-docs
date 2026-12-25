@@ -14,41 +14,122 @@ Key facts an assistant should get right:
 - `--system` uses Debian/Ubuntu package tools and should be used only where those tools are available. Home cache cleanup needs the listed GNU utilities and the relevant target tools.
 - `--json-events` emits NDJSON for `--scan` or `--all-safe --yes`, with human output on stderr. See the event reference before using it as an integration contract.
 
-## Start here
+## linux-cleanup docs
 
-- [Introduction](https://linux-cleanup-docs.aoneahsan.com/): what the tool is and who it is for
-- [What it deletes](https://linux-cleanup-docs.aoneahsan.com/safety/what-it-deletes/): the complete target list, by category
-- [Preview before deleting](https://linux-cleanup-docs.aoneahsan.com/safety/preview-first/): scan and dry-run behaviour
-- [Safety guards](https://linux-cleanup-docs.aoneahsan.com/safety/guards/): allowlist, staleness gate, interactive-only, sudo confinement
-- [Deletion is permanent](https://linux-cleanup-docs.aoneahsan.com/safety/irreversibility/): why there is no undo
+- [清理旧缓存，释放 Linux 磁盘空间](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/): 一个 Bash 命令行工具，在路径白名单、闲置阈值和交互确认的保护下，通过永久删除可再生成的缓存来回收 Linux 上的磁盘空间。
+- [白标与授权](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/white-label/): 以您自己的品牌运行 linux-cleanup：托管的白标许可、整体买断、更新续期以及许可验证。
+- [发行版支持](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/distro-support/): linux-cleanup 在各个 Linux 发行版上会做什么——缓存清理到处都能用，但需要 sudo 的 --system 模式只针对 Debian 和 Ubuntu。
+- [恢复](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/recovery/): linux-cleanup 误删之后该怎么做——查看可用的日志，从备份或来源恢复，在恢复要紧时避免继续写盘。
+- [故障排查](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/troubleshooting/): linux-cleanup 用户实际遇到的问题的症状、原因和修复方法——拒绝、缺少依赖、cron 失败、扫描缓慢以及版本混乱。
+- [常见问题](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/faq/): 关于 linux-cleanup 的路径、版本检查、试运行、永久删除和发行版支持的解答。
+- [更新日志](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/changelog/): linux-cleanup 的发布历史，包括试运行、版本通知和本地 JSON 事件。
+- [关于](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/about/): 谁开发了 linux-cleanup、它背后的设计原则、它的许可证，以及如何联系或参与贡献。
 
-## Install and run
+## 删除任何东西之前
 
-- [Requirements](https://linux-cleanup-docs.aoneahsan.com/getting-started/requirements/)
-- [Installation](https://linux-cleanup-docs.aoneahsan.com/getting-started/installation/): npx, npm global, or git clone
-- [Quick start](https://linux-cleanup-docs.aoneahsan.com/getting-started/quick-start/)
+- [会删除什么](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/safety/what-it-deletes/): Linux 清理模式及其目标路径，以及日常缓存、系统操作和个人文件之间的区别。
+- [删除前先预览](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/safety/preview-first/): 在永久删除之前，用只读扫描和试运行检查 linux-cleanup 的路径。
+- [安全防护](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/safety/guards/): linux-cleanup 删除路径前必须通过的四道独立关卡：路径白名单、闲置阈值、仅限交互的个人模式，以及 sudo 限制。
+- [删除是永久的](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/safety/irreversibility/): linux-cleanup 没有撤销、回收站或备份步骤。这在实际中意味着什么、为何这样设计，以及事后您真正有哪些选择。
 
-## Reference
+## 入门
 
-- [CLI flags](https://linux-cleanup-docs.aoneahsan.com/reference/cli-flags/): every flag
-- [Modes matrix](https://linux-cleanup-docs.aoneahsan.com/reference/modes-matrix/)
-- [Protected paths](https://linux-cleanup-docs.aoneahsan.com/reference/protected-paths/): what the allowlist refuses
-- [Environment variables](https://linux-cleanup-docs.aoneahsan.com/reference/environment-variables/)
-- [Output paths](https://linux-cleanup-docs.aoneahsan.com/reference/output-paths/)
-- [Exit codes](https://linux-cleanup-docs.aoneahsan.com/reference/exit-codes/)
-- [Report JSON schema](https://linux-cleanup-docs.aoneahsan.com/reference/report-schema/)
-- [JSON events](https://linux-cleanup-docs.aoneahsan.com/reference/json-events/)
+- [运行要求](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/getting-started/requirements/): linux-cleanup 运行所需的条件——bash 4+、GNU coreutils、仅限 Linux——以及可解锁报告导出和可视化菜单的可选依赖。
+- [安装](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/getting-started/installation/): 三种方式安装 linux-cleanup——用 npx 免安装、用 npm 全局安装，或克隆仓库——并在执行任何删除之前验证安装。
+- [快速开始](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/getting-started/quick-start/): 大约十分钟完成第一次 linux-cleanup 会话——验证防护、只读检查，然后运行引导流程并阅读报告。
 
-## Help
+## 桌面应用
 
-- [Distro support](https://linux-cleanup-docs.aoneahsan.com/distro-support/)
-- [Recovery](https://linux-cleanup-docs.aoneahsan.com/recovery/): what to do after an unwanted deletion
-- [Troubleshooting](https://linux-cleanup-docs.aoneahsan.com/troubleshooting/)
-- [FAQ](https://linux-cleanup-docs.aoneahsan.com/faq/)
-- [Changelog](https://linux-cleanup-docs.aoneahsan.com/changelog/)
+- [桌面应用](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/desktop/overview/): linux-cleanup 桌面应用是什么、它如何运行命令行，以及它会从您的电脑发出什么。
+- [安装与更新](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/desktop/install/): 以 AppImage 或 .deb 安装 linux-cleanup 桌面应用，以及它如何自我更新。
+- [试运行、实际运行、清理回执](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/desktop/first-run/): 首次启动，以及桌面应用中每次清理都要走的那条路——试运行、确认、实际运行、清理回执。
+- [计划](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/desktop/schedules/): 以 systemd 用户定时器运行的计划试运行和全安全清理。
+- [账户与套餐](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/desktop/accounts-and-plans/): linux-cleanup 桌面应用中的免费、Pro 和 Team 套餐，以及登录会带来什么变化。
+- [应用故障排查](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/desktop/troubleshooting/): AppImage 无法启动、登录无法完成、账户服务器无法访问，或计划没有运行。
+- [卸载](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/desktop/uninstall/): 移除桌面应用、它的计划以及它保存在您电脑上的内容。
+
+## 模式
+
+- [模式概览](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/overview/): 按用途分组的所有 linux-cleanup 模式——只读检查、引导和批量清理、交互式个人数据模式，以及输出和修复辅助工具。
+- [引导流程（默认）](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/walkthrough/): linux-cleanup 的默认模式——十个引导步骤走遍每个清理类别，每步前都会询问，显示累计结果并生成 JSON 会话报告。
+- [扫描（只读）](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/scan/): 检查缓存根目录、未完成的下载和其他 Linux 清理候选项，不删除任何文件。
+- [菜单](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/menu/): 带编号的跳转菜单，让您一次只运行 linux-cleanup 的一个类别，而不是完整的引导流程。
+- [TUI（可视化菜单）](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/tui/): linux-cleanup 1.3.0 新增的由 whiptail 或 dialog 驱动的可视化菜单，两者都未安装时会平稳退回到命令行菜单。
+- [全安全（批量）](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/all-safe/): 一次清理所有可再生成的缓存。这是为 cron 和无人值守维护打造的模式，也是 --yes 唯一适用的模式。
+- [系统清理（sudo）](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/system-cleanup/): sudo 系统模式：apt、日志、Snap、内核列表、/tmp 中的旧文件，以及可选的页面缓存释放。
+- [长期未用的 node_modules 查找](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/node-modules-finder/): 在 N 天或更久没有动过的项目中查找 node_modules 目录，并以交互方式删除。在开发者的机器上，这往往是回收空间最多的一项。
+- [长期未用的个人文件](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/personal-stale-files/): 仅限交互式的模式，在 ~/Downloads 和已配置的未受保护根目录中查找体积大、长期未用的文件。
+- [未完成 / 无主的下载](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/partial-downloads/): 查找并删除被放弃的未完成下载文件——.crdownload、.part 和 .fdmdownload——它们是浏览器和下载管理器传输中断后留下的。
+- [编辑器扩展](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/editor-extensions/): 删除 VS Code 和 Cursor 中已被取代的扩展版本——即扩展更新后留下的旧副本——前提是通过取代检查和闲置阈值。
+- [全局包检查](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/globals-audit/): 只读检查 npm、pnpm、yarn、bun 和 deno 全局安装的软件包，把每个标记为最近使用、被依赖或长期未用——并打印由您自己运行的卸载命令。
+- [主目录检查](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/home-audit/): 只读列出主目录中最大的 20 个条目，无论 linux-cleanup 能否清理它们——这是弄清磁盘到底被谁占用的最快方法。
+- [诊断](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/doctor/): 找出已安装在磁盘上、却没有写入 shell 初始化的运行时——nvm、pnpm、bun、deno、cargo——并在您确认后追加标准的初始化代码块。只追加。
+- [速度诊断](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/speed/): 检查 Linux 的温度、压力和开机启动项，再逐项决定是否应用建议的更改。
+- [报告](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/modes/reports/): 引导流程可以写一份 JSON 会话记录。可以列出、查看、转换为 Markdown 或 HTML，并导出这些记录。
+
+## 对比
+
+- [比较 Linux 清理工具](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/): 十款 Linux 磁盘清理工具与 linux-cleanup 并列，每一款都依据它自己的页面，并注明核对日期。
+- [linux-cleanup 与 BleachBit](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/bleachbit/): linux-cleanup 与 BleachBit 有何不同，依据各自的页面，核对于 2026-12-20。
+- [linux-cleanup 与 Stacer](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/stacer/): linux-cleanup 与 Stacer 有何不同，依据各自的页面，核对于 2026-12-20。
+- [linux-cleanup 与 Sweeper](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/sweeper/): linux-cleanup 与 Sweeper 有何不同，依据各自的页面，核对于 2026-12-20。
+- [linux-cleanup 与 Cross Cleaner](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/cross-cleaner/): linux-cleanup 与 Cross Cleaner 有何不同，依据各自的页面，核对于 2026-12-20。
+- [linux-cleanup 与 CleanMate](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/cleanmate/): linux-cleanup 与 CleanMate 有何不同，依据各自的页面，核对于 2026-12-20。
+- [linux-cleanup 与 TuxCleaner](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/tuxcleaner/): linux-cleanup 与 TuxCleaner 有何不同，依据各自的页面，核对于 2026-12-20。
+- [linux-cleanup 与 Ubuntu Cleaner](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/ubuntu-cleaner/): linux-cleanup 与 Ubuntu Cleaner 有何不同，依据各自的页面，核对于 2026-12-20。
+- [linux-cleanup 与 Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/disk-cleaner/): linux-cleanup 与 Disk Cleaner 有何不同，依据各自的页面，核对于 2026-12-20。
+- [linux-cleanup 与 Czkawka](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/czkawka/): linux-cleanup 与 Czkawka 有何不同，依据各自的页面，核对于 2026-12-20。
+- [linux-cleanup 与 Safe Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/compare/safe-disk-cleaner/): linux-cleanup 与 Safe Disk Cleaner 有何不同，依据各自的页面，核对于 2026-12-20。
+
+## 参考
+
+- [命令行参数](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/reference/cli-flags/): linux-cleanup 的每个命令行参数——模式、选项、别名和默认值——以及每个参数的作用和完整说明所在的页面。
+- [模式对照表](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/reference/modes-matrix/): 所有 linux-cleanup 模式并列对照：是否删除、是否交互、是否使用 sudo、是否写入会话记录。
+- [受保护的路径](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/reference/protected-paths/): linux-cleanup 拒绝删除的路径的完整核实清单——系统根目录、个人目录、软件包管理器的安装根目录以及 shell 初始化文件名。
+- [环境变量](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/reference/environment-variables/): linux-cleanup 读取的每个环境变量及其默认值和作用——输出目录覆盖、颜色控制以及 XDG 配置查找。
+- [输出路径](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/reference/output-paths/): linux-cleanup 把日志、JSON 会话记录、调试包和崩溃包写在哪里——目录结构、各安装方式的默认位置、保留期限和权限。
+- [退出码](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/reference/exit-codes/): linux-cleanup 每个退出码的含义、哪些会自动触发崩溃包，以及如何在脚本或 cron 任务中据此分支。
+- [报告结构](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/reference/report-schema/): linux-cleanup 引导流程写入的 JSON 结构，包含 credits、meta、disk、memory、steps 和 totals。
+- [机器可读的事件](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/reference/json-events/): 用于本地扫描和非交互式全安全运行的第 1 版 NDJSON 事件。
+
+## 指南
+
+- [有意识地回收空间](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/guides/reclaim-the-most-space/): 检查 Linux 磁盘用量，预览每种清理模式，然后逐一选择缓存、项目或系统路径。
+- [shell 别名与每周 cron](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/guides/alias-and-cron/): 安装 shell 别名 cleanup 和每周自动运行的全安全清理，各自写入了什么，以及如何再移除它们。
+- [提交 bug 报告](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/guides/send-a-bug-report/): 如何报告 linux-cleanup 的 bug——生成调试包、崩溃包包含什么、发送前要检查什么，以及发送到哪里。
+- [卸载](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/guides/uninstall/): 完全移除 linux-cleanup——软件包、shell 别名、cron 条目，以及它的日志和会话记录。
+
+## More from Zaions
+
+- [由 Ahsan Mahmood 打造。](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/about-developer/): Ahsan Mahmood 打造了 linux-cleanup，让 Linux 电脑可以清掉缓存和残留文件，而不碰个人文件。这里写着他为什么做它、它一路怎么走来，并附日期。
+- [货架上的其他产品。](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/): 来自同一团队的 24 款产品，每款用一句话说明它做什么。linux-cleanup 不在列表里，因为您已经在这里了。
+- [AchatAI：不用留号码也能聊](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/achat/): AchatAI 是一款面向您所选之人的消息应用，支持网页和 Android。别人可以通过用户名、邀请链接或二维码找到您。它还有匿名聊天室。
+- [Ahsan Mahmood：linux-cleanup 背后的开发者](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/aoneahsan-portfolio/): Ahsan Mahmood 是一位全栈开发者，身在巴基斯坦拉合尔，客户遍布全球。他提供九项工程服务，自己的产品已有 29 款上线。
+- [CallVault 与录音存放的位置](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/callvault/): CallVault 通过手机提供的音频源，在 Android 上录制通话。除非您开启私有云备份，录音只保存在这部手机上。
+- [Capacitor Auth Manager：不依赖 Firebase](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager/): Capacitor Auth Manager 是一个 npm 软件包，用一次 Google 登录调用覆盖网页、Android 和 iOS，并且不引入 Firebase。在 3.x 中，Google 是唯一的提供方。
+- [ClearHire：在申请发出之前](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire/): ClearHire 是一款简历生成工具，用结构化资料保存信息，并提供 50 多种求职工具，其中一种会按申请人跟踪系统（ATS）检查简历。
+- [Eat This：一份背后的数字](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis/): Eat This 让您按营养素、身体感受或一天中的时间查找食物，并显示一份食物能提供多少某种营养素。它还会给出一个便宜的选择。
+- [Empora：只开启店铺需要的模块](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/empora/): Empora 把多个 WooCommerce 店铺模块放进一个 WordPress 插件里，由商家决定开启哪些模块。许可证在它的网页控制台中管理。
+- [HabitForge：看得见的空档](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge/): HabitForge 把坚持画成一根绳子。每次打卡它就变粗，在您停下的地方开始磨损。它还有好友、挑战和可以退出的排行榜。
+- [LabFlow：一份结果走过的路](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/labflow/): LabFlow 把一间诊断实验室从患者和医嘱，到样本和结果，完整地管起来。结果在发布前要经过验证流程。它也处理计费。
+- [LifeWell：多种健康记录合而为一](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/lifewell/): LifeWell 把生命体征、饮水、用药、睡眠和营养放在一个应用里。它支持网页和 Android，并在两者之间同步。宝宝的成长节点也在其中。
+- [macleanup：给旁边那台 Mac](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup/): macleanup 是 linux-cleanup 的 macOS 版本。它使用同样的分区目录，在删除任何东西之前都会先做一次真正的试运行。从不碰个人文件夹。
+- [Native Update：等不及审核的修复](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/native-update/): Native Update 为 Capacitor 应用提供实时的空中（OTA）包更新，还能在应用内提示用户安装商店更新或留下评价。不必等待应用商店。
+- [NetCage：只管一个应用，不管整部手机](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/netcage/): NetCage 可以拒绝某个选定 Android 应用的 Wi-Fi 和移动网络连接，手机的其他部分照常在线。配置文件可以在选定的日期和时间应用规则。
+- [PregnancyPal：带去产检的那份导出](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal/): PregnancyPal 按周记录孕期，包括营养和运动。生命体征、症状、情绪和预约也都记在同一份记录里。可以导出为 PDF。
+- [Rent Party：晚饭时可以暂停的游戏](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/rentparty/): Rent Party 是一款可以暂停的地产交易游戏。玩家可以轮流传一部手机、和电脑角色对战，或者开一个在线房间。
+- [SlackVault：把 Slack 记录留下来，而不是清掉](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/slackvault/): SlackVault 把您的 Slack 套餐仍能返回的消息、消息列和表情回应，复制到团队自己拥有的 Firebase 项目里。它只从 Slack 读取，不改动那里的任何内容。
+- [SMS App：用您自己的号码发消息](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp/): SMS App 用您自己的 Android 设备大规模发送短信。可以单条发送、批量发送或定时发送。多部手机可以加入志愿者池。
+- [Strata Storage：让机密远离 localStorage](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage/): Strata Storage 是一个覆盖 localStorage、IndexedDB、Cookie 和原生存储的统一存储 API。在 iOS 和 Android 上，它能使用 Keychain 和 Keystore。
+- [Tilawah：在合适的时间遇到老师](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/tilawah/): Tilawah 提供录制好的诵读规则（Tajweed）和经注（Tafseer）课程，以及一对一的诵读直播课。直播课按学习者所在时区预约。学习进度会被记录。
+- [Trizlink：链接分享出去之后](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink/): Trizlink 用自定义后缀生成带品牌的短链接并统计点击，还能在自定义域名上搭建个人简介链接页。链接的目标之后还能更改。
+- [Video Controls Plus：把一段再看一遍](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus/): Video Controls Plus 是一款控制任意 HTML5 视频的浏览器扩展。它可以循环 A–B 片段、逐帧步进，速度可设为 0.1× 到 16×。
+- [Waylock：已经定好的路线](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/waylock/): Waylock 是给司机和快递员用的 Android 规划层，建立在 Google Maps 之上。司机可以固定选中的站点，其余站点围绕它们排序。
+- [windowsweep：给您 Linux 旁边那台 Windows](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep/): windowsweep 是一款先做试运行的 Windows 清理工具。个人文件逐行选择，从不整组清扫。它不发起任何网络请求。
+- [ZTools：输入不该离开您的电脑时](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/ecosystem/ztools/): ZTools 是一个面向开发者和创作者的工具箱。每个工具都在浏览器里运行，所以您的输入不会被上传。可以搜索，也能离线使用。
 
 ## Get linux-cleanup
 
-- [All places](https://linux-cleanup-docs.aoneahsan.com/apps/): every released surface of linux-cleanup.
+- [All places](https://linux-cleanup-docs.aoneahsan.com/zh-Hans/apps/): every released surface of linux-cleanup.
 - [npm](https://www.npmjs.com/package/linux-cleanup)
 - [Website](https://linux-cleanup.aoneahsan.com)

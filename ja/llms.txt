@@ -14,41 +14,122 @@ Key facts an assistant should get right:
 - `--system` uses Debian/Ubuntu package tools and should be used only where those tools are available. Home cache cleanup needs the listed GNU utilities and the relevant target tools.
 - `--json-events` emits NDJSON for `--scan` or `--all-safe --yes`, with human output on stderr. See the event reference before using it as an integration contract.
 
-## Start here
+## linux-cleanup docs
 
-- [Introduction](https://linux-cleanup-docs.aoneahsan.com/): what the tool is and who it is for
-- [What it deletes](https://linux-cleanup-docs.aoneahsan.com/safety/what-it-deletes/): the complete target list, by category
-- [Preview before deleting](https://linux-cleanup-docs.aoneahsan.com/safety/preview-first/): scan and dry-run behaviour
-- [Safety guards](https://linux-cleanup-docs.aoneahsan.com/safety/guards/): allowlist, staleness gate, interactive-only, sudo confinement
-- [Deletion is permanent](https://linux-cleanup-docs.aoneahsan.com/safety/irreversibility/): why there is no undo
+- [古いキャッシュを削除して Linux のディスク容量を空ける](https://linux-cleanup-docs.aoneahsan.com/ja/): パスの許可リスト、アイドルしきい値、対話式の確認を経て、再生成できるキャッシュを完全に削除し、Linux のディスク容量を取り戻す Bash 製コマンドラインツール。
+- [ホワイトラベルとライセンス](https://linux-cleanup-docs.aoneahsan.com/ja/white-label/): ホワイトラベルライセンスで linux-cleanup を自社ブランドで提供する方法、買い取り、更新の延長、ライセンスの確認。
+- [対応ディストリビューション](https://linux-cleanup-docs.aoneahsan.com/ja/distro-support/): 各 Linux ディストリビューションで linux-cleanup がすること。キャッシュの掃除はどこでも動きますが、sudo を使う --system モードは Debian と Ubuntu 専用です。
+- [復旧](https://linux-cleanup-docs.aoneahsan.com/ja/recovery/): linux-cleanup で意図しない削除が起きたときにすること。手元のログを確認し、バックアップや入手元から戻し、復旧が重要ならディスクへの書き込みを避けます。
+- [トラブルシューティング](https://linux-cleanup-docs.aoneahsan.com/ja/troubleshooting/): linux-cleanup の利用者が実際につまずく問題の症状、原因、対処。拒否、依存関係の不足、cron の失敗、遅いスキャン、バージョンの取り違え。
+- [よくある質問](https://linux-cleanup-docs.aoneahsan.com/ja/faq/): linux-cleanup のパス、リリースの確認、ドライラン、完全な削除、対応ディストリビューションについての回答。
+- [変更履歴](https://linux-cleanup-docs.aoneahsan.com/ja/changelog/): linux-cleanup のリリースの履歴。ドライラン、リリースのお知らせ、ローカルの JSON イベントなど。
+- [このプロジェクトについて](https://linux-cleanup-docs.aoneahsan.com/ja/about/): linux-cleanup を作った人、その設計の考え方、ライセンス、連絡や貢献の方法。
 
-## Install and run
+## 何かを削除する前に
 
-- [Requirements](https://linux-cleanup-docs.aoneahsan.com/getting-started/requirements/)
-- [Installation](https://linux-cleanup-docs.aoneahsan.com/getting-started/installation/): npx, npm global, or git clone
-- [Quick start](https://linux-cleanup-docs.aoneahsan.com/getting-started/quick-start/)
+- [何を削除するか](https://linux-cleanup-docs.aoneahsan.com/ja/safety/what-it-deletes/): Linux のクリーンアップモードと対象パス。通常のキャッシュ、システム作業、個人ファイルの違い。
+- [削除前のプレビュー](https://linux-cleanup-docs.aoneahsan.com/ja/safety/preview-first/): 完全に削除する前に、読み取り専用のスキャンとドライランで linux-cleanup のパスを確認します。
+- [安全装置](https://linux-cleanup-docs.aoneahsan.com/ja/safety/guards/): linux-cleanup がパスを削除する前に通過させる 4 つの独立した関門：パスの許可リスト、アイドルしきい値、対話式のみの個人モード、sudo の制限。
+- [削除は元に戻せない](https://linux-cleanup-docs.aoneahsan.com/ja/safety/irreversibility/): linux-cleanup には元に戻す機能もゴミ箱もバックアップもありません。それが実際に何を意味するのか、なぜそう設計したのか、事後に本当に取れる手段は何か。
 
-## Reference
+## はじめに
 
-- [CLI flags](https://linux-cleanup-docs.aoneahsan.com/reference/cli-flags/): every flag
-- [Modes matrix](https://linux-cleanup-docs.aoneahsan.com/reference/modes-matrix/)
-- [Protected paths](https://linux-cleanup-docs.aoneahsan.com/reference/protected-paths/): what the allowlist refuses
-- [Environment variables](https://linux-cleanup-docs.aoneahsan.com/reference/environment-variables/)
-- [Output paths](https://linux-cleanup-docs.aoneahsan.com/reference/output-paths/)
-- [Exit codes](https://linux-cleanup-docs.aoneahsan.com/reference/exit-codes/)
-- [Report JSON schema](https://linux-cleanup-docs.aoneahsan.com/reference/report-schema/)
-- [JSON events](https://linux-cleanup-docs.aoneahsan.com/reference/json-events/)
+- [動作要件](https://linux-cleanup-docs.aoneahsan.com/ja/getting-started/requirements/): linux-cleanup の実行に必要なもの（bash 4 以上、GNU coreutils、Linux のみ）と、レポートの書き出しやビジュアルメニューを使えるようにする任意の依存関係。
+- [インストール](https://linux-cleanup-docs.aoneahsan.com/ja/getting-started/installation/): npx でインストールせずに、npm でグローバルに、またはリポジトリをクローンして linux-cleanup を導入する 3 つの方法と、削除を伴う実行の前にインストールを確かめる方法。
+- [クイックスタート](https://linux-cleanup-docs.aoneahsan.com/ja/getting-started/quick-start/): 約 10 分で linux-cleanup の最初のセッションを実行します。安全装置の確認、読み取り専用の確認、ガイド付きの手順、レポートの読み方まで。
 
-## Help
+## デスクトップアプリ
 
-- [Distro support](https://linux-cleanup-docs.aoneahsan.com/distro-support/)
-- [Recovery](https://linux-cleanup-docs.aoneahsan.com/recovery/): what to do after an unwanted deletion
-- [Troubleshooting](https://linux-cleanup-docs.aoneahsan.com/troubleshooting/)
-- [FAQ](https://linux-cleanup-docs.aoneahsan.com/faq/)
-- [Changelog](https://linux-cleanup-docs.aoneahsan.com/changelog/)
+- [デスクトップアプリ](https://linux-cleanup-docs.aoneahsan.com/ja/desktop/overview/): linux-cleanup のデスクトップアプリとは何か、CLI をどう実行するか、コンピューターの外に何を送るか。
+- [インストールと更新](https://linux-cleanup-docs.aoneahsan.com/ja/desktop/install/): linux-cleanup のデスクトップアプリを AppImage または .deb でインストールする方法と、自動更新のしくみ。
+- [ドライラン、本番実行、レシート](https://linux-cleanup-docs.aoneahsan.com/ja/desktop/first-run/): 初回の起動と、デスクトップアプリですべてのクリーンアップがたどる 1 本の道筋。ドライラン、確定、本番実行、レシート。
+- [スケジュール](https://linux-cleanup-docs.aoneahsan.com/ja/desktop/schedules/): systemd のユーザータイマーとしてスケジュールしたドライランと完全安全のクリーンアップ。
+- [アカウントとプラン](https://linux-cleanup-docs.aoneahsan.com/ja/desktop/accounts-and-plans/): linux-cleanup デスクトップアプリの無料、Pro、Team と、サインインで変わること。
+- [アプリのトラブルシューティング](https://linux-cleanup-docs.aoneahsan.com/ja/desktop/troubleshooting/): AppImage が起動しない、サインインが終わらない、アカウントのサーバーにつながらない、スケジュールが動かなかった、といった場合。
+- [アンインストール](https://linux-cleanup-docs.aoneahsan.com/ja/desktop/uninstall/): デスクトップアプリ、そのスケジュール、コンピューターに残すものを取り除きます。
+
+## モード
+
+- [モードの概要](https://linux-cleanup-docs.aoneahsan.com/ja/modes/overview/): linux-cleanup のすべてのモードを働きごとにまとめました。読み取り専用の確認、ガイド付き・一括のクリーンアップ、対話式の個人データのモード、出力と修復の補助。
+- [ガイド付きの手順（既定）](https://linux-cleanup-docs.aoneahsan.com/ja/modes/walkthrough/): linux-cleanup の既定のモード。すべてのクリーンアップのカテゴリーを 10 の手順でたどり、それぞれの前に確認し、累計と JSON のセッションレポートを残します。
+- [スキャン（読み取り専用）](https://linux-cleanup-docs.aoneahsan.com/ja/modes/scan/): ファイルを削除せずに、キャッシュのルート、途中のダウンロード、そのほかの Linux のクリーンアップ候補を確認します。
+- [メニュー](https://linux-cleanup-docs.aoneahsan.com/ja/modes/menu/): ガイド付きの手順全体ではなく、linux-cleanup のカテゴリーを 1 つずつ実行できる番号付きメニュー。
+- [TUI（ビジュアルメニュー）](https://linux-cleanup-docs.aoneahsan.com/ja/modes/tui/): linux-cleanup 1.3.0 で加わった whiptail または dialog によるビジュアルメニュー。どちらもない場合は CLI メニューに切り替わります。
+- [完全安全（一括）](https://linux-cleanup-docs.aoneahsan.com/ja/modes/all-safe/): 再生成できるキャッシュを 1 回でまとめて掃除します。cron や無人のメンテナンス向けのモードで、`--yes` が効く唯一のモードです。
+- [システムのクリーンアップ（sudo）](https://linux-cleanup-docs.aoneahsan.com/ja/modes/system-cleanup/): sudo を使うシステムモード。apt、ジャーナル、Snap、カーネルの一覧、/tmp の古いファイル、任意のページキャッシュの解放。
+- [使われていない node_modules の検出](https://linux-cleanup-docs.aoneahsan.com/ja/modes/node-modules-finder/): N 日以上手を付けていないプロジェクトの node_modules を見つけ、対話式で削除します。開発用のマシンでは、いちばん多く容量を取り戻せることがよくあります。
+- [使われていない個人ファイル](https://linux-cleanup-docs.aoneahsan.com/ja/modes/personal-stale-files/): ~/Downloads と設定された非保護ルートで、大きく長期間使われていないファイルを見つける対話式専用のモード。
+- [途中の・持ち主のないダウンロード](https://linux-cleanup-docs.aoneahsan.com/ja/modes/partial-downloads/): ブラウザーやダウンロードマネージャーの転送が中断して残った途中のダウンロードファイル（.crdownload、.part、.fdmdownload）を見つけて削除します。
+- [エディター拡張機能](https://linux-cleanup-docs.aoneahsan.com/ja/modes/editor-extensions/): VS Code と Cursor で置き換えられた拡張機能の古いバージョン（更新後に残るコピー）を、置き換えの確認とアイドルしきい値を条件に削除します。
+- [グローバルパッケージの監査](https://linux-cleanup-docs.aoneahsan.com/ja/modes/globals-audit/): npm、pnpm、yarn、bun、deno でグローバルにインストールしたパッケージを読み取り専用で監査し、最近使ったもの、依存されているもの、使われていないものに分け、自分で実行するアンインストールのコマンドを表示します。
+- [ホームの監査](https://linux-cleanup-docs.aoneahsan.com/ja/modes/home-audit/): ホームディレクトリで最も大きい 20 項目を、linux-cleanup が掃除できるかどうかに関係なく読み取り専用で一覧にします。ディスクを実際に使っているものを知るいちばん早い方法です。
+- [Doctor](https://linux-cleanup-docs.aoneahsan.com/ja/modes/doctor/): ディスクにはインストールされているのにシェルの初期化から漏れている実行環境（nvm、pnpm、bun、deno、cargo）を見つけ、確認のうえで標準の初期化ブロックを追記します。追記のみです。
+- [速度の診断](https://linux-cleanup-docs.aoneahsan.com/ja/modes/speed/): Linux の温度、負荷、起動時の処理を確認し、提案された変更を 1 つずつ適用するか判断します。
+- [レポート](https://linux-cleanup-docs.aoneahsan.com/ja/modes/reports/): ガイド付きの手順では JSON のセッション記録を書き出せます。その記録の一覧表示、閲覧、Markdown や HTML への変換、書き出し。
+
+## 比較
+
+- [Linux のクリーナーを比較](https://linux-cleanup-docs.aoneahsan.com/ja/compare/): linux-cleanup と並べた Linux 向けディスククリーナー 10 種。それぞれの公式ページをもとに、確認日付き。
+- [linux-cleanup と BleachBit](https://linux-cleanup-docs.aoneahsan.com/ja/compare/bleachbit/): linux-cleanup と BleachBit の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+- [linux-cleanup と Stacer](https://linux-cleanup-docs.aoneahsan.com/ja/compare/stacer/): linux-cleanup と Stacer の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+- [linux-cleanup と Sweeper](https://linux-cleanup-docs.aoneahsan.com/ja/compare/sweeper/): linux-cleanup と Sweeper の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+- [linux-cleanup と Cross Cleaner](https://linux-cleanup-docs.aoneahsan.com/ja/compare/cross-cleaner/): linux-cleanup と Cross Cleaner の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+- [linux-cleanup と CleanMate](https://linux-cleanup-docs.aoneahsan.com/ja/compare/cleanmate/): linux-cleanup と CleanMate の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+- [linux-cleanup と TuxCleaner](https://linux-cleanup-docs.aoneahsan.com/ja/compare/tuxcleaner/): linux-cleanup と TuxCleaner の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+- [linux-cleanup と Ubuntu Cleaner](https://linux-cleanup-docs.aoneahsan.com/ja/compare/ubuntu-cleaner/): linux-cleanup と Ubuntu Cleaner の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+- [linux-cleanup と Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/ja/compare/disk-cleaner/): linux-cleanup と Disk Cleaner の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+- [linux-cleanup と Czkawka](https://linux-cleanup-docs.aoneahsan.com/ja/compare/czkawka/): linux-cleanup と Czkawka の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+- [linux-cleanup と Safe Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/ja/compare/safe-disk-cleaner/): linux-cleanup と Safe Disk Cleaner の違い。それぞれの公式ページをもとに 2026-12-20 に確認。
+
+## リファレンス
+
+- [CLI のフラグ](https://linux-cleanup-docs.aoneahsan.com/ja/reference/cli-flags/): linux-cleanup のすべてのコマンドラインフラグ（モード、オプション、別名、既定値）と、それぞれの働きと詳しい説明のページ。
+- [モードの対照表](https://linux-cleanup-docs.aoneahsan.com/ja/reference/modes-matrix/): linux-cleanup のすべてのモードを並べて比較。削除するか、対話式か、sudo を使うか、セッション記録を書くか。
+- [保護パス](https://linux-cleanup-docs.aoneahsan.com/ja/reference/protected-paths/): linux-cleanup が削除を拒否するパスの、確認済みの完全な一覧。システムのルート、個人のディレクトリ、パッケージマネージャーのインストール先、シェルの初期化ファイル名。
+- [環境変数](https://linux-cleanup-docs.aoneahsan.com/ja/reference/environment-variables/): linux-cleanup が読むすべての環境変数と、その既定値と効果。出力先の上書き、色の制御、XDG の設定ファイルの探し方。
+- [出力先のパス](https://linux-cleanup-docs.aoneahsan.com/ja/reference/output-paths/): linux-cleanup がログ、JSON のセッション記録、デバッグ用バンドル、クラッシュ用バンドルを書く場所。構成、インストール方法ごとの既定値、保持期間、権限。
+- [終了コード](https://linux-cleanup-docs.aoneahsan.com/ja/reference/exit-codes/): linux-cleanup の各終了コードの意味、自動でクラッシュ用バンドルを作るコード、スクリプトや cron のジョブでの分岐のしかた。
+- [レポートのスキーマ](https://linux-cleanup-docs.aoneahsan.com/ja/reference/report-schema/): linux-cleanup のガイド付きの手順が書き出す JSON の構造。credits、meta、disk、memory、steps、totals。
+- [機械で読めるイベント](https://linux-cleanup-docs.aoneahsan.com/ja/reference/json-events/): ローカルのスキャンと対話なしの完全安全の実行で出力する、バージョン 1 の NDJSON イベント。
+
+## ガイド
+
+- [意図して容量を取り戻す](https://linux-cleanup-docs.aoneahsan.com/ja/guides/reclaim-the-most-space/): Linux のディスクの使われ方を確かめ、各クリーンアップモードをプレビューしてから、キャッシュ、プロジェクト、システムのパスを 1 つずつ選びます。
+- [シェルのエイリアスと毎週の cron](https://linux-cleanup-docs.aoneahsan.com/ja/guides/alias-and-cron/): シェルのエイリアス cleanup と、毎週自動で実行する完全安全のクリーンアップの導入方法。それぞれが書き込むものと、取り除き方。
+- [不具合を報告する](https://linux-cleanup-docs.aoneahsan.com/ja/guides/send-a-bug-report/): linux-cleanup の不具合の報告方法。デバッグ用バンドルの作り方、クラッシュ用バンドルの中身、送る前に確認すること、送り先。
+- [アンインストール](https://linux-cleanup-docs.aoneahsan.com/ja/guides/uninstall/): linux-cleanup を完全に取り除きます。パッケージ、シェルのエイリアス、cron の設定、ログとセッション記録。
+
+## More from Zaions
+
+- [Ahsan Mahmood がつくりました。](https://linux-cleanup-docs.aoneahsan.com/ja/about-developer/): Ahsan Mahmood は、Linux マシンが個人ファイルに触れずにキャッシュや残りものを片付けられるよう linux-cleanup をつくりました。つくった理由と、ここまでの歩みを日付とともに紹介します。
+- [棚に並ぶほかの製品。](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/): 同じチームの 24 製品を、それぞれ何をするかの一行とともに紹介します。linux-cleanup は一覧にありません。いまご覧のサイトだからです。
+- [AchatAI：番号を教えずに話す](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/achat/): AchatAI は、あなたが選んだ相手とやりとりするためのウェブと Android のメッセージアプリです。ユーザー名、招待リンク、QR コードで見つけてもらえます。匿名のルームもあります。
+- [Ahsan Mahmood：linux-cleanup をつくった開発者](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/aoneahsan-portfolio/): Ahsan Mahmood は、パキスタンのラホールを拠点に世界中のクライアントと仕事をするフルスタック開発者です。9 種類のエンジニアリングサービスを提供し、自身の製品も 29 本公開しています。
+- [CallVault と録音の保存場所](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/callvault/): CallVault は、スマホが提供する音声ソースを使って Android で通話を録音します。プライベートなクラウドバックアップをオンにしない限り、録音はそのスマホに残ります。
+- [Capacitor Auth Manager：Firebase に依存しない](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/): Capacitor Auth Manager は、ウェブ、Android、iOS で使える Google ログインをひとつの呼び出しで提供する npm パッケージです。Firebase は持ち込みません。3.x で使えるプロバイダーは Google だけです。
+- [ClearHire：応募を送る前に](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/clearhire/): ClearHire は、構造化されたプロフィールと 50 以上のキャリアツールを備えた履歴書作成ツールです。そのひとつが、応募者追跡システム（ATS）に照らして履歴書を確認します。
+- [Eat This：一食分の数字](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/eatthis/): Eat This は、栄養素、体調、時間帯から食べ物を探せるアプリです。一食分でその栄養素がどれだけとれるかを表示します。安い選択肢も示します。
+- [Empora：ストアが使うモジュールだけ](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/empora/): Empora は、WooCommerce のストア用モジュールをひとつの WordPress プラグインにまとめたものです。どのモジュールをオンにするかは販売者が決めます。ライセンスはウェブのダッシュボードで管理します。
+- [HabitForge：見える空白](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/habitforge/): HabitForge は継続を一本のロープとして描きます。チェックインのたびに太くなり、止まったところからほつれていきます。友達、チャレンジ、抜けられるランキングもあります。
+- [LabFlow：ひとつの結果がたどる道](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/labflow/): LabFlow は、患者とオーダーから検体と結果まで、診断ラボを一貫して運営するためのシステムです。結果は公開前に検証のワークフローを通ります。請求業務も扱います。
+- [LifeWell：いくつもの健康記録をひとつに](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/lifewell/): LifeWell は、バイタル、水分、服薬、睡眠、栄養をひとつのアプリで記録します。ウェブと Android で動き、両方の間で同期します。赤ちゃんの成長記録も入っています。
+- [macleanup：隣の Mac のために](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/macleanup/): macleanup は linux-cleanup の macOS 版です。同じセクションのカタログを使い、何かを削除する前に本物のドライランを実行します。個人フォルダーには触れません。
+- [Native Update：審査を待てない修正のために](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/native-update/): Native Update は、Capacitor アプリにライブの OTA（無線）バンドル更新を届けます。アプリ内で、ストアの更新やレビューを促す表示も行います。ストアの審査を待ちません。
+- [NetCage：スマホ全体ではなく、ひとつのアプリだけ](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/netcage/): NetCage は、選んだ Android アプリだけの Wi-Fi とモバイル通信を止められます。スマホのほかの部分はオンラインのままです。プロファイルで曜日と時間ごとのルールを適用できます。
+- [PregnancyPal：健診に持っていく書き出し](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/pregnancypal/): PregnancyPal は、栄養と運動を含めて妊娠を週ごとに記録します。バイタル、症状、気分、予約も同じ記録に残せます。PDF で書き出せます。
+- [Rent Party：夕食で中断するときに](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/rentparty/): Rent Party は、一時停止できる不動産取引ゲームです。1 台のスマホを回したり、CPU キャラクターと対戦したり、オンラインルームを開いたりできます。
+- [SlackVault：Slack の履歴を消すのではなく残す](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/slackvault/): SlackVault は、いまの Slack プランで取得できるメッセージ、スレッド、リアクションを、チームが所有する Firebase プロジェクトにコピーします。Slack からは読み取るだけで、何も変更しません。
+- [SMS App：自分の番号から送る](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/smsapp/): SMS App は、自分の Android 端末から SMS を大量に送信します。1 通ずつ、まとめて、または予約して送れます。複数の電話をボランティアのプールに登録できます。
+- [Strata Storage：localStorage の外に置く秘密のために](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/strata-storage/): Strata Storage は、localStorage、IndexedDB、Cookie、ネイティブストレージをまとめるひとつのストレージ API です。iOS と Android では Keychain と Keystore を使います。
+- [Tilawah：都合のよい時間に先生と](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/tilawah/): Tilawah は、タジュウィードとタフスィールの録画レッスンと、1 対 1 のライブ朗誦レッスンを提供します。ライブレッスンは学習者のタイムゾーンで予約できます。進み具合が記録されます。
+- [Trizlink：リンクを共有したあとのこと](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/trizlink/): Trizlink は、独自のスラッグでブランド入りの短縮リンクをつくり、クリックを数えます。独自ドメインでリンクインバイオのページもつくれます。リンク先はあとから変えられます。
+- [Video Controls Plus：一部分をもう一度見る](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/): Video Controls Plus は、あらゆる HTML5 動画を操作できるブラウザー拡張機能です。A–B 区間のループ、コマ送り、0.1× から 16× までの速度調整ができます。
+- [Waylock：すでに決めたルート](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/waylock/): Waylock は、ドライバーや配達員のための、Google マップ上で動く Android の計画レイヤーです。選んだ立ち寄り先を固定し、残りをその周りに並べます。
+- [windowsweep：Linux の隣にある Windows のために](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/windowsweep/): windowsweep は、まずドライランを行う Windows 向けの掃除ツールです。個人ファイルは 1 行ずつ選び、まとめて掃除することはありません。ネットワークには接続しません。
+- [ZTools：入力をマシンの外に出したくないときに](https://linux-cleanup-docs.aoneahsan.com/ja/ecosystem/ztools/): ZTools は、開発者とクリエイターのためのツールボックスです。どのツールもブラウザーで動くので、入力した内容はアップロードされません。検索でき、オフラインでも動きます。
 
 ## Get linux-cleanup
 
-- [All places](https://linux-cleanup-docs.aoneahsan.com/apps/): every released surface of linux-cleanup.
+- [All places](https://linux-cleanup-docs.aoneahsan.com/ja/apps/): every released surface of linux-cleanup.
 - [npm](https://www.npmjs.com/package/linux-cleanup)
 - [Website](https://linux-cleanup.aoneahsan.com)

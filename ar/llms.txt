@@ -14,41 +14,122 @@ Key facts an assistant should get right:
 - `--system` uses Debian/Ubuntu package tools and should be used only where those tools are available. Home cache cleanup needs the listed GNU utilities and the relevant target tools.
 - `--json-events` emits NDJSON for `--scan` or `--all-safe --yes`, with human output on stderr. See the event reference before using it as an integration contract.
 
-## Start here
+## linux-cleanup docs
 
-- [Introduction](https://linux-cleanup-docs.aoneahsan.com/): what the tool is and who it is for
-- [What it deletes](https://linux-cleanup-docs.aoneahsan.com/safety/what-it-deletes/): the complete target list, by category
-- [Preview before deleting](https://linux-cleanup-docs.aoneahsan.com/safety/preview-first/): scan and dry-run behaviour
-- [Safety guards](https://linux-cleanup-docs.aoneahsan.com/safety/guards/): allowlist, staleness gate, interactive-only, sudo confinement
-- [Deletion is permanent](https://linux-cleanup-docs.aoneahsan.com/safety/irreversibility/): why there is no undo
+- [تحرير مساحة القرص على Linux من ذاكرة التخزين المؤقت القديمة](https://linux-cleanup-docs.aoneahsan.com/ar/): أداة سطر أوامر مكتوبة بلغة Bash تستعيد مساحة القرص على Linux بحذف ذاكرة التخزين المؤقت القابلة لإعادة الإنشاء حذفًا دائمًا، خلف قائمة مسارات مسموحة وحد للخمول وتأكيد تفاعلي.
+- [العلامة البيضاء والترخيص](https://linux-cleanup-docs.aoneahsan.com/ar/white-label/): تشغيل linux-cleanup بعلامتك التجارية عبر ترخيص علامة بيضاء مُدار، أو شرائه بالكامل، وتجديد التحديثات، والتحقق من الترخيص.
+- [دعم التوزيعات](https://linux-cleanup-docs.aoneahsan.com/ar/distro-support/): ما يفعله linux-cleanup على كل توزيعة Linux: تنظيف ذاكرة التخزين المؤقت يعمل في كل مكان، لكن وضع --system الذي يحتاج إلى sudo مخصص لـ Debian وUbuntu فقط.
+- [الاستعادة](https://linux-cleanup-docs.aoneahsan.com/ar/recovery/): ما العمل بعد حذف غير مرغوب من linux-cleanup: فحص السجلات المتاحة، والاستعادة من نسخة احتياطية أو من المصدر، وتجنب الكتابة على القرص حين تهم الاستعادة.
+- [استكشاف الأخطاء](https://linux-cleanup-docs.aoneahsan.com/ar/troubleshooting/): العَرَض والسبب والإصلاح للمشكلات التي يواجهها مستخدمو linux-cleanup فعلًا: حالات الرفض، والاعتماديات المفقودة، وإخفاقات cron، وبطء الفحص، والتباس الإصدارات.
+- [الأسئلة الشائعة](https://linux-cleanup-docs.aoneahsan.com/ar/faq/): إجابات عن مسارات linux-cleanup، وفحص الإصدارات، والتشغيل التجريبي، والحذف الدائم، ودعم التوزيعات.
+- [سجل التغييرات](https://linux-cleanup-docs.aoneahsan.com/ar/changelog/): تاريخ إصدارات linux-cleanup، بما في ذلك التشغيل التجريبي وإشعارات الإصدارات وأحداث JSON المحلية.
+- [حول](https://linux-cleanup-docs.aoneahsan.com/ar/about/): من بنى linux-cleanup، ومبادئ التصميم وراءه، وترخيصه، وكيفية التواصل أو المساهمة.
 
-## Install and run
+## قبل حذف أي شيء
 
-- [Requirements](https://linux-cleanup-docs.aoneahsan.com/getting-started/requirements/)
-- [Installation](https://linux-cleanup-docs.aoneahsan.com/getting-started/installation/): npx, npm global, or git clone
-- [Quick start](https://linux-cleanup-docs.aoneahsan.com/getting-started/quick-start/)
+- [ما الذي يحذفه](https://linux-cleanup-docs.aoneahsan.com/ar/safety/what-it-deletes/): أوضاع التنظيف في Linux ومسارات أهدافها، مع الفرق بين ذاكرة التخزين المؤقت المعتادة وأعمال النظام والملفات الشخصية.
+- [المعاينة قبل الحذف](https://linux-cleanup-docs.aoneahsan.com/ar/safety/preview-first/): فحص للقراءة فقط وتشغيل تجريبي لمراجعة مسارات linux-cleanup قبل الحذف الدائم.
+- [الضمانات](https://linux-cleanup-docs.aoneahsan.com/ar/safety/guards/): البوابات الأربع المستقلة التي يجب أن يجتازها المسار قبل أن يحذفه linux-cleanup: قائمة المسارات المسموحة، وبوابة الخمول، والأوضاع الشخصية التفاعلية فقط، وحصر sudo.
+- [الحذف دائم](https://linux-cleanup-docs.aoneahsan.com/ar/safety/irreversibility/): لا تراجع في linux-cleanup ولا سلة مهملات ولا نسخة احتياطية. ما يعنيه ذلك عمليًا، ولماذا صُمم هكذا، وما الخيارات المتاحة فعلًا بعد ذلك.
 
-## Reference
+## البدء
 
-- [CLI flags](https://linux-cleanup-docs.aoneahsan.com/reference/cli-flags/): every flag
-- [Modes matrix](https://linux-cleanup-docs.aoneahsan.com/reference/modes-matrix/)
-- [Protected paths](https://linux-cleanup-docs.aoneahsan.com/reference/protected-paths/): what the allowlist refuses
-- [Environment variables](https://linux-cleanup-docs.aoneahsan.com/reference/environment-variables/)
-- [Output paths](https://linux-cleanup-docs.aoneahsan.com/reference/output-paths/)
-- [Exit codes](https://linux-cleanup-docs.aoneahsan.com/reference/exit-codes/)
-- [Report JSON schema](https://linux-cleanup-docs.aoneahsan.com/reference/report-schema/)
-- [JSON events](https://linux-cleanup-docs.aoneahsan.com/reference/json-events/)
+- [المتطلبات](https://linux-cleanup-docs.aoneahsan.com/ar/getting-started/requirements/): ما يحتاجه linux-cleanup ليعمل — bash 4 أو أحدث وGNU coreutils وLinux فقط — والاعتماديات الاختيارية التي تتيح تصدير التقارير والقائمة المرئية.
+- [التثبيت](https://linux-cleanup-docs.aoneahsan.com/ar/getting-started/installation/): ثلاث طرق لتثبيت linux-cleanup — دون تثبيت عبر npx، أو تثبيت عام عبر npm، أو استنساخ المستودع — مع التحقق من التثبيت قبل تشغيل أي شيء يحذف.
+- [بداية سريعة](https://linux-cleanup-docs.aoneahsan.com/ar/getting-started/quick-start/): أول جلسة linux-cleanup في نحو عشر دقائق: التحقق من الضمانات، وفحص للقراءة فقط، ثم الجولة الموجّهة وقراءة التقرير.
 
-## Help
+## تطبيق سطح المكتب
 
-- [Distro support](https://linux-cleanup-docs.aoneahsan.com/distro-support/)
-- [Recovery](https://linux-cleanup-docs.aoneahsan.com/recovery/): what to do after an unwanted deletion
-- [Troubleshooting](https://linux-cleanup-docs.aoneahsan.com/troubleshooting/)
-- [FAQ](https://linux-cleanup-docs.aoneahsan.com/faq/)
-- [Changelog](https://linux-cleanup-docs.aoneahsan.com/changelog/)
+- [تطبيق سطح المكتب](https://linux-cleanup-docs.aoneahsan.com/ar/desktop/overview/): ما تطبيق linux-cleanup لسطح المكتب، وكيف يشغّل سطر الأوامر، وما الذي يرسله خارج الحاسوب.
+- [التثبيت والتحديث](https://linux-cleanup-docs.aoneahsan.com/ar/desktop/install/): تثبيت تطبيق linux-cleanup لسطح المكتب بصيغة AppImage أو .deb، وكيف يحدّث نفسه.
+- [التشغيل التجريبي والتشغيل الفعلي والإيصال](https://linux-cleanup-docs.aoneahsan.com/ar/desktop/first-run/): التشغيل الأول، ثم الطريق الوحيد الذي يسلكه كل تنظيف في تطبيق سطح المكتب: تشغيل تجريبي، فتأكيد، فتشغيل فعلي، فإيصال.
+- [الجداول](https://linux-cleanup-docs.aoneahsan.com/ar/desktop/schedules/): تشغيلات تجريبية وعمليات تنظيف آمنة بالكامل مجدولة بوصفها مؤقتات مستخدم في systemd.
+- [الحسابات والخطط](https://linux-cleanup-docs.aoneahsan.com/ar/desktop/accounts-and-plans/): الخطة المجانية وPro وTeam في تطبيق linux-cleanup لسطح المكتب، وما الذي يغيّره تسجيل الدخول.
+- [استكشاف أخطاء التطبيق](https://linux-cleanup-docs.aoneahsan.com/ar/desktop/troubleshooting/): ملف AppImage لا يعمل، أو تسجيل الدخول لا يكتمل، أو خادم الحسابات لا يمكن الوصول إليه، أو لم يعمل جدول.
+- [إلغاء التثبيت](https://linux-cleanup-docs.aoneahsan.com/ar/desktop/uninstall/): إزالة تطبيق سطح المكتب وجداوله وما يحتفظ به على الحاسوب.
+
+## الأوضاع
+
+- [نظرة على الأوضاع](https://linux-cleanup-docs.aoneahsan.com/ar/modes/overview/): كل أوضاع linux-cleanup مجمّعة حسب عملها: الفحص للقراءة فقط، والتنظيف الموجّه والدفعي، وأوضاع البيانات الشخصية التفاعلية، وأدوات المخرجات والإصلاح.
+- [الجولة الموجّهة (الافتراضية)](https://linux-cleanup-docs.aoneahsan.com/ar/modes/walkthrough/): الوضع الافتراضي في linux-cleanup: عشر خطوات موجّهة عبر كل فئات التنظيف، مع سؤال قبل كل منها، ومجموع متراكم، وتقرير جلسة بصيغة JSON.
+- [الفحص (للقراءة فقط)](https://linux-cleanup-docs.aoneahsan.com/ar/modes/scan/): فحص جذور ذاكرة التخزين المؤقت والتنزيلات غير المكتملة وسائر مرشحات التنظيف في Linux دون حذف ملفات.
+- [القائمة](https://linux-cleanup-docs.aoneahsan.com/ar/modes/menu/): القائمة المرقّمة التي تتيح تشغيل فئة واحدة من linux-cleanup في كل مرة بدلًا من الجولة الكاملة.
+- [TUI (القائمة المرئية)](https://linux-cleanup-docs.aoneahsan.com/ar/modes/tui/): القائمة المرئية العاملة بـ whiptail أو dialog والمضافة في linux-cleanup 1.3.0، مع العودة بسلاسة إلى قائمة سطر الأوامر حين لا يتوفر أيهما.
+- [الآمن بالكامل (دفعة واحدة)](https://linux-cleanup-docs.aoneahsan.com/ar/modes/all-safe/): تنظيف كل ذاكرة تخزين مؤقت قابلة لإعادة الإنشاء في مرور واحد. الوضع المصمم لـ cron والصيانة دون إشراف، والوضع الوحيد الذي ينطبق عليه --yes.
+- [تنظيف النظام (sudo)](https://linux-cleanup-docs.aoneahsan.com/ar/modes/system-cleanup/): وضع النظام بصلاحيات sudo: apt وسجل النظام وSnap وسرد الأنوية والملفات القديمة في /tmp وتفريغ ذاكرة الصفحات اختياريًا.
+- [باحث node_modules المهملة](https://linux-cleanup-docs.aoneahsan.com/ar/modes/node-modules-finder/): العثور على مجلدات node_modules في مشاريع لم تُلمس منذ N يومًا أو أكثر وحذفها تفاعليًا. وغالبًا ما تكون أكبر مساحة تُستعاد على جهاز مطوّر.
+- [الملفات الشخصية المهملة](https://linux-cleanup-docs.aoneahsan.com/ar/modes/personal-stale-files/): الوضع التفاعلي فقط الذي يعثر على الملفات الكبيرة غير المستخدمة منذ مدة طويلة في ~/Downloads والجذور غير المحمية المضبوطة.
+- [التنزيلات غير المكتملة أو المتروكة](https://linux-cleanup-docs.aoneahsan.com/ar/modes/partial-downloads/): العثور على ملفات التنزيل غير المكتملة المتروكة — .crdownload و.part و.fdmdownload — التي تخلّفها عمليات نقل المتصفحات ومديري التنزيل المقطوعة، وحذفها.
+- [إضافات المحررات](https://linux-cleanup-docs.aoneahsan.com/ar/modes/editor-extensions/): حذف إصدارات إضافات VS Code وCursor التي حلّ محلها غيرها — النسخ القديمة المتروكة بعد تحديث الإضافة — بشرط اجتياز فحص الاستبدال وبوابة الخمول.
+- [فحص الحزم العامة](https://linux-cleanup-docs.aoneahsan.com/ar/modes/globals-audit/): فحص للقراءة فقط للحزم المثبتة عالميًا عبر npm وpnpm وyarn وbun وdeno، يصف كلًّا منها بأنها مستخدمة حديثًا أو معتمَد عليها أو مهملة، ويطبع أوامر إلغاء التثبيت لتُشغَّل يدويًا.
+- [فحص المجلد الرئيسي](https://linux-cleanup-docs.aoneahsan.com/ar/modes/home-audit/): قائمة للقراءة فقط بأكبر 20 مدخلًا في المجلد الرئيسي، سواء استطاع linux-cleanup تنظيفها أم لا — أسرع طريقة لمعرفة ما يشغل القرص فعلًا.
+- [الطبيب](https://linux-cleanup-docs.aoneahsan.com/ar/modes/doctor/): اكتشاف بيئات التشغيل المثبتة على القرص والغائبة عن تهيئة الصدفة — nvm وpnpm وbun وdeno وcargo — وإضافة كتلة التهيئة المعتمدة بعد التأكيد. إضافة فقط.
+- [تشخيص السرعة](https://linux-cleanup-docs.aoneahsan.com/ar/modes/speed/): فحص درجة الحرارة والضغط والأعمال التي تبدأ مع النظام في Linux، ثم تقرير تطبيق كل تغيير مقترح أو عدمه.
+- [التقارير](https://linux-cleanup-docs.aoneahsan.com/ar/modes/reports/): يمكن أن تكتب الجولة الموجّهة سجل جلسة بصيغة JSON. سرد تلك السجلات وعرضها وتحويلها إلى Markdown أو HTML وتصديرها.
+
+## المقارنة
+
+- [مقارنة منظّفات Linux](https://linux-cleanup-docs.aoneahsan.com/ar/compare/): عشرة منظّفات أقراص لنظام Linux بجانب linux-cleanup، كلٌّ منها من صفحاته الخاصة، مع تاريخ التحقق.
+- [linux-cleanup وBleachBit](https://linux-cleanup-docs.aoneahsan.com/ar/compare/bleachbit/): كيف يختلف linux-cleanup عن BleachBit، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+- [linux-cleanup وStacer](https://linux-cleanup-docs.aoneahsan.com/ar/compare/stacer/): كيف يختلف linux-cleanup عن Stacer، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+- [linux-cleanup وSweeper](https://linux-cleanup-docs.aoneahsan.com/ar/compare/sweeper/): كيف يختلف linux-cleanup عن Sweeper، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+- [linux-cleanup وCross Cleaner](https://linux-cleanup-docs.aoneahsan.com/ar/compare/cross-cleaner/): كيف يختلف linux-cleanup عن Cross Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+- [linux-cleanup وCleanMate](https://linux-cleanup-docs.aoneahsan.com/ar/compare/cleanmate/): كيف يختلف linux-cleanup عن CleanMate، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+- [linux-cleanup وTuxCleaner](https://linux-cleanup-docs.aoneahsan.com/ar/compare/tuxcleaner/): كيف يختلف linux-cleanup عن TuxCleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+- [linux-cleanup وUbuntu Cleaner](https://linux-cleanup-docs.aoneahsan.com/ar/compare/ubuntu-cleaner/): كيف يختلف linux-cleanup عن Ubuntu Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+- [linux-cleanup وDisk Cleaner](https://linux-cleanup-docs.aoneahsan.com/ar/compare/disk-cleaner/): كيف يختلف linux-cleanup عن Disk Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+- [linux-cleanup وCzkawka](https://linux-cleanup-docs.aoneahsan.com/ar/compare/czkawka/): كيف يختلف linux-cleanup عن Czkawka، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+- [linux-cleanup وSafe Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/ar/compare/safe-disk-cleaner/): كيف يختلف linux-cleanup عن Safe Disk Cleaner، استنادًا إلى صفحاتهما، بتاريخ تحقق 2026-12-20.
+
+## المرجع
+
+- [خيارات سطر الأوامر](https://linux-cleanup-docs.aoneahsan.com/ar/reference/cli-flags/): كل خيار في سطر أوامر linux-cleanup — الأوضاع والخيارات والأسماء البديلة والقيم الافتراضية — مع عمل كل منها وموضع توثيقه الكامل.
+- [جدول الأوضاع](https://linux-cleanup-docs.aoneahsan.com/ar/reference/modes-matrix/): كل أوضاع linux-cleanup جنبًا إلى جنب: هل يحذف، وهل هو تفاعلي، وهل يستخدم sudo، وهل يكتب سجل جلسة.
+- [المسارات المحمية](https://linux-cleanup-docs.aoneahsan.com/ar/reference/protected-paths/): القائمة الكاملة المتحقق منها للمسارات التي يرفض linux-cleanup حذفها — جذور النظام والمجلدات الشخصية وجذور تثبيت مديري الحزم وأسماء ملفات تهيئة الصدفة.
+- [متغيرات البيئة](https://linux-cleanup-docs.aoneahsan.com/ar/reference/environment-variables/): كل متغير بيئة يقرؤه linux-cleanup مع قيمته الافتراضية وأثره: تغيير مجلدات المخرجات، والتحكم في الألوان، والعثور على إعدادات XDG.
+- [مسارات المخرجات](https://linux-cleanup-docs.aoneahsan.com/ar/reference/output-paths/): أين يكتب linux-cleanup سجلاته وسجلات جلسات JSON وحزم التصحيح وحزم الانهيار: البنية، والقيم الافتراضية لكل طريقة تثبيت، ومدة الاحتفاظ، والأذونات.
+- [رموز الخروج](https://linux-cleanup-docs.aoneahsan.com/ar/reference/exit-codes/): ما يعنيه كل رمز خروج في linux-cleanup، وأيها يُنشئ حزمة انهيار تلقائيًا، وكيف يُبنى عليها تفرّع في برنامج نصي أو مهمة cron.
+- [مخطط التقرير](https://linux-cleanup-docs.aoneahsan.com/ar/reference/report-schema/): بنية JSON التي تكتبها الجولة الموجّهة في linux-cleanup، مع credits وmeta وdisk وmemory وsteps وtotals.
+- [أحداث تقرؤها الآلة](https://linux-cleanup-docs.aoneahsan.com/ar/reference/json-events/): أحداث NDJSON بالإصدار 1 للفحص المحلي وللتشغيل الآمن بالكامل غير التفاعلي.
+
+## الأدلة
+
+- [استعادة المساحة بتأنٍّ](https://linux-cleanup-docs.aoneahsan.com/ar/guides/reclaim-the-most-space/): فحص استخدام القرص في Linux، ومعاينة كل وضع تنظيف، ثم اختيار مسارات ذاكرة التخزين المؤقت أو المشاريع أو النظام واحدًا واحدًا.
+- [الاسم المستعار للصدفة وcron الأسبوعي](https://linux-cleanup-docs.aoneahsan.com/ar/guides/alias-and-cron/): تثبيت الاسم المستعار cleanup وتشغيل آلي أسبوعي للتنظيف الآمن بالكامل، وما يكتبه كل منهما، وكيفية إزالتهما مجددًا.
+- [إرسال تقرير خلل](https://linux-cleanup-docs.aoneahsan.com/ar/guides/send-a-bug-report/): كيفية الإبلاغ عن خلل في linux-cleanup: إنشاء حزمة تصحيح، وما تحتويه حزمة الانهيار، وما يُراجَع قبل الإرسال، وإلى أين يُرسل.
+- [إلغاء التثبيت](https://linux-cleanup-docs.aoneahsan.com/ar/guides/uninstall/): إزالة linux-cleanup بالكامل: الحزمة والاسم المستعار للصدفة ومدخل cron وسجلاته وسجلات الجلسات.
+
+## More from Zaions
+
+- [من تطوير Ahsan Mahmood.](https://linux-cleanup-docs.aoneahsan.com/ar/about-developer/): طوّر Ahsan Mahmood أداة linux-cleanup ليتخلّص جهاز Linux من ذاكرات التخزين المؤقت والبقايا دون المساس بالملفات الشخصية. لماذا طوّرها وكيف وصلت إلى هنا، مع التواريخ.
+- [بقية الرف.](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/): 24 منتجًا من الفريق نفسه، لكلٍّ منها سطر واحد عمّا يفعله. linux-cleanup ليس في القائمة؛ فهو الموقع المفتوح الآن.
+- [AchatAI للحديث دون مشاركة رقمك](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/achat/): AchatAI تطبيق مراسلة على الويب وAndroid للأشخاص الذين تختارهم. يمكن الوصول إليك باسم المستخدم أو رابط دعوة أو رمز QR. وفيه أيضًا غرف مجهولة الهوية.
+- [Ahsan Mahmood، المطوّر الذي يقف وراء linux-cleanup](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/aoneahsan-portfolio/): Ahsan Mahmood مطوّر واجهات وخوادم (full-stack) في لاهور، باكستان، يعمل مع عملاء من أنحاء العالم. يقدّم تسع خدمات هندسية، وله 29 منتجًا خاصًا متاحًا الآن.
+- [CallVault وأين تُحفظ تسجيلاتك](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/callvault/): يسجّل CallVault المكالمات على Android عبر مصدر الصوت الذي يتيحه الهاتف. تبقى التسجيلات على ذلك الهاتف ما لم يُفعَّل النسخ الاحتياطي السحابي الخاص.
+- [Capacitor Auth Manager دون الاعتماد على Firebase](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager/): Capacitor Auth Manager حزمة npm تقدّم استدعاءً واحدًا لتسجيل الدخول عبر Google على الويب وAndroid وiOS، دون إدخال Firebase. في الإصدار 3.x يبقى Google المزوّد الوحيد.
+- [ClearHire قبل إرسال الطلب](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/clearhire/): ClearHire أداة لبناء السير الذاتية بملفات منظَّمة وأكثر من 50 أداة مهنية، منها أداة تفحص السيرة الذاتية وفق أنظمة تتبّع المتقدّمين (ATS).
+- [Eat This والأرقام وراء الحصة الواحدة](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/eatthis/): يتيح Eat This البحث عن الطعام بحسب العنصر الغذائي أو الشعور أو وقت اليوم، ويعرض مقدار العنصر الغذائي في الحصة الواحدة. ويقترح أيضًا خيارًا رخيصًا.
+- [Empora بالوحدات التي يحتاجها المتجر فقط](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/empora/): يجمع Empora وحدات متجر WooCommerce في إضافة WordPress واحدة، ويقرّر التاجر أيّ الوحدات تُفعَّل. وتُدار التراخيص من لوحة التحكم على الويب.
+- [HabitForge والفجوة الظاهرة](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/habitforge/): يرسم HabitForge الاستمرارية حبلًا يزداد سمكًا مع كل تسجيل، ويتآكل عند النقطة التي توقّف فيها التسجيل. وفيه أصدقاء وتحديات ولوحة صدارة يمكنك مغادرتها.
+- [LabFlow ومسار النتيجة](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/labflow/): يدير LabFlow المختبر التشخيصي من البداية إلى النهاية، من المريض والطلب إلى العيّنة والنتيجة. وتمرّ النتيجة بمسار تحقّق قبل إصدارها. ويتولى الفوترة أيضًا.
+- [LifeWell: سجلّ واحد لعدة متابعات صحية](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/lifewell/): يجمع LifeWell العلامات الحيوية والماء والأدوية والنوم والتغذية في تطبيق واحد، يعمل على الويب وAndroid ويتزامن بينهما. وفيه أيضًا مراحل نمو الطفل.
+- [macleanup لجهاز Mac المجاور](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/macleanup/): macleanup هو نظير linux-cleanup على macOS. يستخدم كتالوج الأقسام نفسه، ويُجري تشغيلًا تجريبيًا حقيقيًا قبل حذف أي شيء. ولا يقترب من المجلدات الشخصية.
+- [Native Update للإصلاح الذي لا يحتمل انتظار المراجعة](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/native-update/): يقدّم Native Update تحديثات حزم مباشرة عبر الهواء (OTA) لتطبيقات Capacitor، ويعرض داخل التطبيق تنبيهات لتثبيت تحديثات المتجر وكتابة المراجعات. دون انتظار المتجر.
+- [NetCage لتطبيق واحد لا للهاتف كله](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/netcage/): يستطيع NetCage منع اتصال Wi-Fi وبيانات الجوال عن تطبيق Android محدّد، بينما يبقى باقي الهاتف متصلًا. وتطبّق الملفات الشخصية القواعد في الأيام والأوقات المختارة.
+- [PregnancyPal والملف الذي يُؤخذ إلى الموعد](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/pregnancypal/): يتابع PregnancyPal الحمل أسبوعًا بأسبوع مع التغذية والتمارين، وتُضاف العلامات الحيوية والأعراض والمزاج والمواعيد إلى السجلّ نفسه. ويمكن تصديره ملف PDF.
+- [Rent Party حين يجب إيقاف اللعب من أجل العشاء](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/rentparty/): Rent Party لعبة لتداول العقارات يمكن إيقافها مؤقتًا. يمكن للاعبين تمرير هاتف واحد، أو اللعب ضد شخصيات الحاسوب، أو فتح غرفة على الإنترنت.
+- [SlackVault لحفظ سجل Slack بدل مسحه](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/slackvault/): ينسخ SlackVault الرسائل وسلاسل الردود والتفاعلات التي ما زالت خطة Slack تتيحها، ويضعها في مشروع Firebase يملكه فريقك. يقرأ من Slack ولا يغيّر فيه شيئًا.
+- [SMS App للرسائل من رقمك نفسه](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/smsapp/): يرسل SMS App رسائل SMS على نطاق واسع من جهاز Android الخاص بك، فرادى أو دفعات أو بجدولة. ويمكن لعدة هواتف الانضمام إلى مجموعة متطوعين.
+- [Strata Storage لأسرار تبقى خارج localStorage](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/strata-storage/): Strata Storage واجهة برمجية واحدة للتخزين فوق localStorage وIndexedDB وملفات تعريف الارتباط والتخزين الأصلي، وتصل على iOS وAndroid إلى Keychain وKeystore.
+- [Tilawah ومعلّم في الوقت المناسب](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/tilawah/): يقدّم Tilawah دروسًا مسجّلة في التجويد والتفسير، وجلسات تلاوة مباشرة فردية تُحجز بحسب المنطقة الزمنية للمتعلّم. ويُتابَع التقدّم.
+- [Trizlink وما يحدث بعد مشاركة الرابط](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/trizlink/): ينشئ Trizlink روابط مختصرة تحمل علامتك التجارية بمعرّفات مخصّصة، ويعدّ النقرات، كما يبني صفحات روابط للسيرة التعريفية على نطاقات مخصّصة. ويمكن تغيير وجهة الرابط لاحقًا.
+- [Video Controls Plus لمشاهدة جزء مرة أخرى](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/video-controls-plus/): Video Controls Plus إضافة متصفح تتحكم في أي فيديو HTML5. تكرّر مقطع A–B، وتتقدّم إطارًا بإطار، وتضبط السرعة من 0.1× إلى 16×.
+- [Waylock والمسار الذي قرّرته مسبقًا](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/waylock/): Waylock طبقة تخطيط على Android فوق خرائط Google للسائقين وعمّال التوصيل. يثبّت السائق المحطات المختارة ويرتّب باقي المحطات حولها.
+- [windowsweep لجهاز Windows بجوار جهاز Linux](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/windowsweep/): windowsweep أداة تنظيف لنظام Windows تبدأ بتشغيل تجريبي. تُختار الملفات الشخصية صفًّا صفًّا، ولا تُكنس دفعة واحدة أبدًا. ولا يجري أي اتصال بالشبكة.
+- [ZTools حين يجب ألا تغادر مدخلاتك جهازك](https://linux-cleanup-docs.aoneahsan.com/ar/ecosystem/ztools/): ZTools صندوق أدوات للمطوّرين وصنّاع المحتوى. تعمل كل أداة في المتصفح، فلا تُرفع مدخلاتك. ويمكن البحث فيه ويعمل دون اتصال.
 
 ## Get linux-cleanup
 
-- [All places](https://linux-cleanup-docs.aoneahsan.com/apps/): every released surface of linux-cleanup.
+- [All places](https://linux-cleanup-docs.aoneahsan.com/ar/apps/): every released surface of linux-cleanup.
 - [npm](https://www.npmjs.com/package/linux-cleanup)
 - [Website](https://linux-cleanup.aoneahsan.com)

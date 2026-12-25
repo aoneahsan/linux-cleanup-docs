@@ -14,41 +14,122 @@ Key facts an assistant should get right:
 - `--system` uses Debian/Ubuntu package tools and should be used only where those tools are available. Home cache cleanup needs the listed GNU utilities and the relevant target tools.
 - `--json-events` emits NDJSON for `--scan` or `--all-safe --yes`, with human output on stderr. See the event reference before using it as an integration contract.
 
-## Start here
+## linux-cleanup docs
 
-- [Introduction](https://linux-cleanup-docs.aoneahsan.com/): what the tool is and who it is for
-- [What it deletes](https://linux-cleanup-docs.aoneahsan.com/safety/what-it-deletes/): the complete target list, by category
-- [Preview before deleting](https://linux-cleanup-docs.aoneahsan.com/safety/preview-first/): scan and dry-run behaviour
-- [Safety guards](https://linux-cleanup-docs.aoneahsan.com/safety/guards/): allowlist, staleness gate, interactive-only, sudo confinement
-- [Deletion is permanent](https://linux-cleanup-docs.aoneahsan.com/safety/irreversibility/): why there is no undo
+- [Освободите место на диске в Linux, удалив старый кэш](https://linux-cleanup-docs.aoneahsan.com/ru/): Утилита командной строки на Bash, которая освобождает место на диске в Linux, безвозвратно удаляя кэш, который можно создать заново, — за списком разрешённых путей, порогом простоя и интерактивным подтверждением.
+- [White-label и лицензирование](https://linux-cleanup-docs.aoneahsan.com/ru/white-label/): Как выпускать linux-cleanup под своим брендом по управляемой лицензии white-label, выкупить продукт целиком, продлить обновления и проверить лицензию.
+- [Поддержка дистрибутивов](https://linux-cleanup-docs.aoneahsan.com/ru/distro-support/): Что делает linux-cleanup в каждом дистрибутиве Linux: очистка кэшей работает везде, а режим --system с sudo рассчитан только на Debian и Ubuntu.
+- [Восстановление](https://linux-cleanup-docs.aoneahsan.com/ru/recovery/): Что делать после нежелательного удаления linux-cleanup: изучить доступные журналы, восстановить из резервной копии или источника и не писать на диск, если восстановление важно.
+- [Устранение неполадок](https://linux-cleanup-docs.aoneahsan.com/ru/troubleshooting/): Симптом, причина и решение для проблем, с которыми действительно сталкиваются пользователи linux-cleanup: отказы, отсутствующие зависимости, сбои cron, медленное сканирование и путаница с версиями.
+- [Частые вопросы](https://linux-cleanup-docs.aoneahsan.com/ru/faq/): Ответы о путях linux-cleanup, проверке выпусков, пробных запусках, безвозвратном удалении и поддержке дистрибутивов.
+- [Журнал изменений](https://linux-cleanup-docs.aoneahsan.com/ru/changelog/): История выпусков linux-cleanup: пробные запуски, уведомления о выпусках и локальные JSON-события.
+- [О проекте](https://linux-cleanup-docs.aoneahsan.com/ru/about/): Кто создал linux-cleanup, на каких принципах он построен, под какой лицензией выходит и как связаться или внести вклад.
 
-## Install and run
+## Прежде чем что-то удалять
 
-- [Requirements](https://linux-cleanup-docs.aoneahsan.com/getting-started/requirements/)
-- [Installation](https://linux-cleanup-docs.aoneahsan.com/getting-started/installation/): npx, npm global, or git clone
-- [Quick start](https://linux-cleanup-docs.aoneahsan.com/getting-started/quick-start/)
+- [Что удаляется](https://linux-cleanup-docs.aoneahsan.com/ru/safety/what-it-deletes/): Режимы очистки Linux и их целевые пути: чем отличаются обычный кэш, системные задачи и личные файлы.
+- [Предпросмотр перед удалением](https://linux-cleanup-docs.aoneahsan.com/ru/safety/preview-first/): Сканирование только для чтения и пробный запуск, чтобы проверить пути linux-cleanup до безвозвратного удаления.
+- [Защиты](https://linux-cleanup-docs.aoneahsan.com/ru/safety/guards/): Четыре независимых барьера, которые путь проходит, прежде чем linux-cleanup его удалит: список разрешённых путей, порог простоя, только интерактивные режимы для личных файлов и ограничение sudo.
+- [Удаление безвозвратно](https://linux-cleanup-docs.aoneahsan.com/ru/safety/irreversibility/): В linux-cleanup нет отмены, корзины и резервной копии. Что это значит на практике, почему так задумано и какие варианты у вас действительно остаются потом.
 
-## Reference
+## Начало работы
 
-- [CLI flags](https://linux-cleanup-docs.aoneahsan.com/reference/cli-flags/): every flag
-- [Modes matrix](https://linux-cleanup-docs.aoneahsan.com/reference/modes-matrix/)
-- [Protected paths](https://linux-cleanup-docs.aoneahsan.com/reference/protected-paths/): what the allowlist refuses
-- [Environment variables](https://linux-cleanup-docs.aoneahsan.com/reference/environment-variables/)
-- [Output paths](https://linux-cleanup-docs.aoneahsan.com/reference/output-paths/)
-- [Exit codes](https://linux-cleanup-docs.aoneahsan.com/reference/exit-codes/)
-- [Report JSON schema](https://linux-cleanup-docs.aoneahsan.com/reference/report-schema/)
-- [JSON events](https://linux-cleanup-docs.aoneahsan.com/reference/json-events/)
+- [Требования](https://linux-cleanup-docs.aoneahsan.com/ru/getting-started/requirements/): Что нужно linux-cleanup для работы — bash 4+, GNU coreutils, только Linux — и необязательные зависимости, которые открывают экспорт отчётов и визуальное меню.
+- [Установка](https://linux-cleanup-docs.aoneahsan.com/ru/getting-started/installation/): Три способа установить linux-cleanup — без установки через npx, глобально через npm или клонированием репозитория — и проверка установки до любого удаления.
+- [Быстрый старт](https://linux-cleanup-docs.aoneahsan.com/ru/getting-started/quick-start/): Первый сеанс linux-cleanup примерно за десять минут: проверить защиты, просканировать только для чтения, затем пройти пошаговый сценарий и прочитать отчёт.
 
-## Help
+## Настольное приложение
 
-- [Distro support](https://linux-cleanup-docs.aoneahsan.com/distro-support/)
-- [Recovery](https://linux-cleanup-docs.aoneahsan.com/recovery/): what to do after an unwanted deletion
-- [Troubleshooting](https://linux-cleanup-docs.aoneahsan.com/troubleshooting/)
-- [FAQ](https://linux-cleanup-docs.aoneahsan.com/faq/)
-- [Changelog](https://linux-cleanup-docs.aoneahsan.com/changelog/)
+- [Настольное приложение](https://linux-cleanup-docs.aoneahsan.com/ru/desktop/overview/): Что такое настольное приложение linux-cleanup, как оно запускает CLI и что отправляет за пределы вашего компьютера.
+- [Установка и обновление](https://linux-cleanup-docs.aoneahsan.com/ru/desktop/install/): Установка настольного приложения linux-cleanup в виде AppImage или .deb и как оно обновляется само.
+- [Пробный запуск, реальный запуск, отчёт](https://linux-cleanup-docs.aoneahsan.com/ru/desktop/first-run/): Первый запуск, а затем единственный путь каждой очистки в настольном приложении: пробный запуск, подтверждение, реальный запуск, отчёт.
+- [Расписания](https://linux-cleanup-docs.aoneahsan.com/ru/desktop/schedules/): Пробные запуски и полностью безопасная очистка по расписанию в виде пользовательских таймеров systemd.
+- [Учётные записи и тарифы](https://linux-cleanup-docs.aoneahsan.com/ru/desktop/accounts-and-plans/): Бесплатный, Pro и Team в настольном приложении linux-cleanup и что меняет вход в учётную запись.
+- [Неполадки приложения](https://linux-cleanup-docs.aoneahsan.com/ru/desktop/troubleshooting/): AppImage не запускается, вход не завершается, сервер учётных записей недоступен или расписание не сработало.
+- [Удаление](https://linux-cleanup-docs.aoneahsan.com/ru/desktop/uninstall/): Удаление настольного приложения, его расписаний и того, что оно хранит на вашем компьютере.
+
+## Режимы
+
+- [Обзор режимов](https://linux-cleanup-docs.aoneahsan.com/ru/modes/overview/): Все режимы linux-cleanup, сгруппированные по назначению: просмотр только для чтения, пошаговая и пакетная очистка, интерактивные режимы для личных данных и вспомогательные команды для вывода и исправлений.
+- [Пошаговый сценарий (по умолчанию)](https://linux-cleanup-docs.aoneahsan.com/ru/modes/walkthrough/): Режим linux-cleanup по умолчанию: десять шагов по всем категориям очистки, с вопросом перед каждым, нарастающим итогом и JSON-отчётом о сеансе.
+- [Сканирование (только чтение)](https://linux-cleanup-docs.aoneahsan.com/ru/modes/scan/): Просмотр корней кэша, недокачанных загрузок и других кандидатов на очистку в Linux без удаления файлов.
+- [Меню](https://linux-cleanup-docs.aoneahsan.com/ru/modes/menu/): Нумерованное меню, через которое можно запускать по одной категории linux-cleanup вместо всего пошагового сценария.
+- [TUI (визуальное меню)](https://linux-cleanup-docs.aoneahsan.com/ru/modes/tui/): Визуальное меню на whiptail или dialog, появившееся в linux-cleanup 1.3.0, с аккуратным переходом на меню CLI, если ни один не установлен.
+- [Полностью безопасная очистка (пакетом)](https://linux-cleanup-docs.aoneahsan.com/ru/modes/all-safe/): Очистка всего кэша, который можно создать заново, за один проход. Режим для cron и обслуживания без присмотра и единственный, на который действует --yes.
+- [Очистка системы (sudo)](https://linux-cleanup-docs.aoneahsan.com/ru/modes/system-cleanup/): Системный режим с sudo: apt, системный журнал, Snap, список ядер, старые файлы в /tmp и необязательный сброс кэша страниц.
+- [Поиск заброшенных node_modules](https://linux-cleanup-docs.aoneahsan.com/ru/modes/node-modules-finder/): Находит каталоги node_modules в проектах, которых не касались N или больше дней, и интерактивно удаляет их. Часто это самое крупное освобождение места на машине разработчика.
+- [Давно не используемые личные файлы](https://linux-cleanup-docs.aoneahsan.com/ru/modes/personal-stale-files/): Только интерактивный режим, который находит крупные, давно не используемые файлы в ~/Downloads и настроенных незащищённых корнях.
+- [Недокачанные и брошенные загрузки](https://linux-cleanup-docs.aoneahsan.com/ru/modes/partial-downloads/): Поиск и удаление брошенных файлов недокачанных загрузок — .crdownload, .part и .fdmdownload, — которые остаются после прерванных загрузок в браузерах и менеджерах загрузок.
+- [Расширения редакторов](https://linux-cleanup-docs.aoneahsan.com/ru/modes/editor-extensions/): Удаление вытесненных версий расширений VS Code и Cursor — старых копий, остающихся после обновления расширения, — с проверкой вытеснения и порогом простоя.
+- [Проверка глобальных пакетов](https://linux-cleanup-docs.aoneahsan.com/ru/modes/globals-audit/): Проверка только для чтения глобально установленных пакетов npm, pnpm, yarn, bun и deno: каждый отмечается как недавно использованный, нужный другому пакету или заброшенный, и печатаются команды удаления, которые вы запускаете сами.
+- [Проверка домашнего каталога](https://linux-cleanup-docs.aoneahsan.com/ru/modes/home-audit/): Список только для чтения из 20 самых крупных элементов домашнего каталога, независимо от того, может ли linux-cleanup их очистить, — самый быстрый способ понять, что на самом деле занимает диск.
+- [Doctor](https://linux-cleanup-docs.aoneahsan.com/ru/modes/doctor/): Находит среды выполнения, которые установлены на диске, но не подключены при запуске оболочки, — nvm, pnpm, bun, deno, cargo — и после подтверждения добавляет стандартный блок инициализации. Только добавляет.
+- [Диагностика скорости](https://linux-cleanup-docs.aoneahsan.com/ru/modes/speed/): Проверьте температуру, нагрузку и автозапуск в Linux, а затем решите, применять ли каждое предложенное изменение.
+- [Отчёты](https://linux-cleanup-docs.aoneahsan.com/ru/modes/reports/): Пошаговый сценарий может записать JSON-запись сеанса. Просматривайте их список, открывайте, преобразуйте в Markdown или HTML и экспортируйте.
+
+## Сравнение
+
+- [Сравнение очистителей для Linux](https://linux-cleanup-docs.aoneahsan.com/ru/compare/): Десять очистителей диска для Linux рядом с linux-cleanup — каждый по его собственным страницам, с датой проверки.
+- [linux-cleanup и BleachBit](https://linux-cleanup-docs.aoneahsan.com/ru/compare/bleachbit/): Чем отличаются linux-cleanup и BleachBit, по их собственным страницам, проверено 2026-12-20.
+- [linux-cleanup и Stacer](https://linux-cleanup-docs.aoneahsan.com/ru/compare/stacer/): Чем отличаются linux-cleanup и Stacer, по их собственным страницам, проверено 2026-12-20.
+- [linux-cleanup и Sweeper](https://linux-cleanup-docs.aoneahsan.com/ru/compare/sweeper/): Чем отличаются linux-cleanup и Sweeper, по их собственным страницам, проверено 2026-12-20.
+- [linux-cleanup и Cross Cleaner](https://linux-cleanup-docs.aoneahsan.com/ru/compare/cross-cleaner/): Чем отличаются linux-cleanup и Cross Cleaner, по их собственным страницам, проверено 2026-12-20.
+- [linux-cleanup и CleanMate](https://linux-cleanup-docs.aoneahsan.com/ru/compare/cleanmate/): Чем отличаются linux-cleanup и CleanMate, по их собственным страницам, проверено 2026-12-20.
+- [linux-cleanup и TuxCleaner](https://linux-cleanup-docs.aoneahsan.com/ru/compare/tuxcleaner/): Чем отличаются linux-cleanup и TuxCleaner, по их собственным страницам, проверено 2026-12-20.
+- [linux-cleanup и Ubuntu Cleaner](https://linux-cleanup-docs.aoneahsan.com/ru/compare/ubuntu-cleaner/): Чем отличаются linux-cleanup и Ubuntu Cleaner, по их собственным страницам, проверено 2026-12-20.
+- [linux-cleanup и Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/ru/compare/disk-cleaner/): Чем отличаются linux-cleanup и Disk Cleaner, по их собственным страницам, проверено 2026-12-20.
+- [linux-cleanup и Czkawka](https://linux-cleanup-docs.aoneahsan.com/ru/compare/czkawka/): Чем отличаются linux-cleanup и Czkawka, по их собственным страницам, проверено 2026-12-20.
+- [linux-cleanup и Safe Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/ru/compare/safe-disk-cleaner/): Чем отличаются linux-cleanup и Safe Disk Cleaner, по их собственным страницам, проверено 2026-12-20.
+
+## Справочник
+
+- [Флаги CLI](https://linux-cleanup-docs.aoneahsan.com/ru/reference/cli-flags/): Все флаги командной строки linux-cleanup — режимы, параметры, псевдонимы и значения по умолчанию — что делает каждый и где он описан полностью.
+- [Таблица режимов](https://linux-cleanup-docs.aoneahsan.com/ru/reference/modes-matrix/): Все режимы linux-cleanup рядом: удаляет ли, интерактивен ли, использует ли sudo и пишет ли запись сеанса.
+- [Защищённые пути](https://linux-cleanup-docs.aoneahsan.com/ru/reference/protected-paths/): Полный проверенный список путей, которые linux-cleanup отказывается удалять: системные корни, личные каталоги, корни установки менеджеров пакетов и имена файлов инициализации оболочки.
+- [Переменные окружения](https://linux-cleanup-docs.aoneahsan.com/ru/reference/environment-variables/): Все переменные окружения, которые читает linux-cleanup, с их значениями по умолчанию и действием: переопределение каталогов вывода, управление цветом и поиск настроек XDG.
+- [Пути вывода](https://linux-cleanup-docs.aoneahsan.com/ru/reference/output-paths/): Куда linux-cleanup пишет журналы, JSON-записи сеансов, отладочные пакеты и пакеты сбоев: структура, значения по умолчанию для каждого способа установки, хранение и права.
+- [Коды выхода](https://linux-cleanup-docs.aoneahsan.com/ru/reference/exit-codes/): Что означает каждый код выхода linux-cleanup, какие из них автоматически создают пакет сбоя и как ветвиться по ним в скрипте или задании cron.
+- [Схема отчёта](https://linux-cleanup-docs.aoneahsan.com/ru/reference/report-schema/): Структура JSON, которую пишет пошаговый сценарий linux-cleanup: credits, meta, disk, memory, steps и totals.
+- [Машиночитаемые события](https://linux-cleanup-docs.aoneahsan.com/ru/reference/json-events/): События NDJSON версии 1 для локального сканирования и неинтерактивной полностью безопасной очистки.
+
+## Руководства
+
+- [Освобождать место осознанно](https://linux-cleanup-docs.aoneahsan.com/ru/guides/reclaim-the-most-space/): Проверьте, чем занят диск в Linux, просмотрите каждый режим очистки, а затем выбирайте пути кэша, проектов или системы по одному.
+- [Псевдоним оболочки и еженедельный cron](https://linux-cleanup-docs.aoneahsan.com/ru/guides/alias-and-cron/): Установка псевдонима оболочки cleanup и еженедельной автоматической полностью безопасной очистки: что пишет каждый и как их убрать.
+- [Отправить отчёт об ошибке](https://linux-cleanup-docs.aoneahsan.com/ru/guides/send-a-bug-report/): Как сообщить об ошибке linux-cleanup: собрать отладочный пакет, что содержит пакет сбоя, что проверить перед отправкой и куда отправлять.
+- [Удаление](https://linux-cleanup-docs.aoneahsan.com/ru/guides/uninstall/): Полное удаление linux-cleanup: пакета, псевдонима оболочки, записи cron, а также журналов и записей сеансов.
+
+## More from Zaions
+
+- [Создал Ahsan Mahmood.](https://linux-cleanup-docs.aoneahsan.com/ru/about-developer/): Ahsan Mahmood создал linux-cleanup, чтобы компьютер с Linux избавлялся от кэша и остатков, не трогая личные файлы. Почему он его сделал и как продукт пришёл к нынешнему виду — с датами.
+- [Остальное на полке.](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/): 24 продукта той же команды, у каждого — одна строка о том, что он делает. linux-cleanup в списке нет — вы уже здесь.
+- [AchatAI: общение без номера телефона](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/achat/): AchatAI — мессенджер для веба и Android для людей, которых вы выбрали сами. Вас можно найти по имени пользователя, ссылке-приглашению или QR-коду. Есть и анонимные комнаты.
+- [Ahsan Mahmood, разработчик linux-cleanup](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/aoneahsan-portfolio/): Ahsan Mahmood — full-stack-разработчик в Лахоре (Пакистан), который работает с клиентами по всему миру. Он предлагает девять инженерных услуг, и у него 29 собственных действующих продуктов.
+- [CallVault и то, где хранятся ваши записи](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/callvault/): CallVault записывает звонки на Android через аудиоисточник, который предоставляет телефон. Записи остаются на этом телефоне, если вы не включите частное облачное резервное копирование.
+- [Capacitor Auth Manager без зависимости от Firebase](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/capacitor-auth-manager/): Capacitor Auth Manager — пакет npm с одним вызовом входа через Google для веба, Android и iOS. Firebase он с собой не тянет. В версии 3.x единственный провайдер — Google.
+- [ClearHire: прежде чем отклик уйдёт](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/clearhire/): ClearHire — конструктор резюме со структурированными профилями и более чем 50 карьерными инструментами. Один из них проверяет резюме на соответствие системам отбора кандидатов (ATS).
+- [Eat This и цифры одной порции](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/eatthis/): Eat This помогает искать еду по питательному веществу, по самочувствию или по времени суток. Он показывает, сколько вещества даёт одна порция. Ещё он подсказывает недорогой вариант.
+- [Empora: только те модули, что нужны магазину](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/empora/): Empora собирает модули магазина WooCommerce в одном плагине для WordPress. Продавец сам решает, какие модули включить. Лицензии управляются в его веб-панели.
+- [HabitForge и видимый пропуск](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/habitforge/): HabitForge изображает постоянство в виде верёвки. Она становится толще с каждой отметкой и истрёпывается там, где вы остановились. В нём есть друзья, испытания и таблица лидеров, из которой можно выйти.
+- [LabFlow и путь одного результата](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/labflow/): LabFlow ведёт диагностическую лабораторию от начала до конца — от пациента и заказа до образца и результата. Перед выдачей каждый результат проходит процесс проверки. В нём ведётся и биллинг.
+- [LifeWell: одна запись для нескольких дневников здоровья](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/lifewell/): LifeWell собирает показатели здоровья, воду, лекарства, сон и питание в одном приложении. Оно работает в вебе и на Android и синхронизируется между ними. В нём есть и этапы развития малыша.
+- [macleanup для соседнего Mac](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/macleanup/): macleanup — версия linux-cleanup для macOS. Он использует тот же каталог разделов и делает настоящий пробный запуск, прежде чем что-либо удалить. Личные папки — никогда.
+- [Native Update для исправления, которое не может ждать проверки](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/native-update/): Native Update доставляет приложениям на Capacitor живые обновления пакетов по воздуху (OTA). Он также показывает в приложении предложения установить обновление из магазина и оставить отзыв. Без ожидания магазина.
+- [NetCage: для одного приложения, а не для всего телефона](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/netcage/): NetCage может запретить Wi-Fi и мобильный интернет выбранному приложению на Android, пока остальной телефон остаётся в сети. Профили применяют правила в выбранные дни и часы.
+- [PregnancyPal и выгрузка, которую несут на приём](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/pregnancypal/): PregnancyPal ведёт беременность неделя за неделей — с питанием и упражнениями. Показатели, симптомы, настроение и визиты попадают в ту же запись. Его можно выгрузить в PDF.
+- [Rent Party, когда надо прерваться на ужин](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/rentparty/): Rent Party — игра о сделках с недвижимостью, которую можно поставить на паузу. Можно передавать один телефон, играть против компьютерных персонажей или открыть комнату онлайн.
+- [SlackVault: чтобы сохранить историю Slack, а не вычистить её](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/slackvault/): SlackVault копирует в проект Firebase, принадлежащий вашей команде, сообщения, ветки и реакции, которые ещё отдаёт ваш тариф Slack. Он только читает Slack и ничего там не меняет.
+- [SMS App: сообщения с вашего собственного номера](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/smsapp/): SMS App массово отправляет SMS с вашего собственного устройства на Android. Сообщения уходят по одному, пакетами или по расписанию. Несколько телефонов могут объединиться в пул добровольцев.
+- [Strata Storage для секретов вне localStorage](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/strata-storage/): Strata Storage — единый API хранения поверх localStorage, IndexedDB, cookie и нативного хранилища. На iOS и Android он работает с Keychain и Keystore.
+- [Tilawah: преподаватель в удобное время](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/tilawah/): Tilawah предлагает записанные уроки таджвида и тафсира, а также живые индивидуальные занятия по чтению. Занятия бронируются по часовому поясу ученика. Прогресс отслеживается.
+- [Trizlink и то, что происходит после публикации ссылки](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/trizlink/): Trizlink создаёт фирменные короткие ссылки с собственными адресами и считает переходы. Он также делает страницы «ссылка в био» на своих доменах. Цель ссылки можно сменить позже.
+- [Video Controls Plus: посмотреть фрагмент ещё раз](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/video-controls-plus/): Video Controls Plus — расширение для браузера, которое управляет любым видео HTML5. Оно зацикливает отрезок A–B, листает кадр за кадром и меняет скорость от 0,1× до 16×.
+- [Waylock и маршрут, который вы уже выбрали](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/waylock/): Waylock — слой планирования для Android поверх Google Карт для водителей и курьеров. Водитель закрепляет выбранные остановки, а остальные выстраиваются вокруг них.
+- [windowsweep для Windows рядом с вашим Linux](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/windowsweep/): windowsweep — инструмент очистки для Windows, который сначала делает пробный запуск. Личные файлы выбираются построчно, никогда скопом. Он не обращается к сети.
+- [ZTools, когда данные не должны покидать ваш компьютер](https://linux-cleanup-docs.aoneahsan.com/ru/ecosystem/ztools/): ZTools — набор утилит для разработчиков и авторов. Каждая работает в браузере, поэтому то, что вы вводите, никуда не загружается. По нему есть поиск, и он работает офлайн.
 
 ## Get linux-cleanup
 
-- [All places](https://linux-cleanup-docs.aoneahsan.com/apps/): every released surface of linux-cleanup.
+- [All places](https://linux-cleanup-docs.aoneahsan.com/ru/apps/): every released surface of linux-cleanup.
 - [npm](https://www.npmjs.com/package/linux-cleanup)
 - [Website](https://linux-cleanup.aoneahsan.com)

@@ -14,41 +14,122 @@ Key facts an assistant should get right:
 - `--system` uses Debian/Ubuntu package tools and should be used only where those tools are available. Home cache cleanup needs the listed GNU utilities and the relevant target tools.
 - `--json-events` emits NDJSON for `--scan` or `--all-safe --yes`, with human output on stderr. See the event reference before using it as an integration contract.
 
-## Start here
+## linux-cleanup docs
 
-- [Introduction](https://linux-cleanup-docs.aoneahsan.com/): what the tool is and who it is for
-- [What it deletes](https://linux-cleanup-docs.aoneahsan.com/safety/what-it-deletes/): the complete target list, by category
-- [Preview before deleting](https://linux-cleanup-docs.aoneahsan.com/safety/preview-first/): scan and dry-run behaviour
-- [Safety guards](https://linux-cleanup-docs.aoneahsan.com/safety/guards/): allowlist, staleness gate, interactive-only, sudo confinement
-- [Deletion is permanent](https://linux-cleanup-docs.aoneahsan.com/safety/irreversibility/): why there is no undo
+- [پرانے کیش ہٹا کر Linux میں ڈسک کی جگہ خالی کریں](https://linux-cleanup-docs.aoneahsan.com/ur/): ایک Bash کمانڈ لائن ٹول جو پاتھ اجازت فہرست، غیر فعالیت کی حد اور انٹرایکٹو تصدیق کے پیچھے دوبارہ بن سکنے والے کیش کو مستقل طور پر حذف کر کے Linux پر ڈسک کی جگہ واپس دلاتا ہے۔
+- [وائٹ لیبل اور لائسنسنگ](https://linux-cleanup-docs.aoneahsan.com/ur/white-label/): linux-cleanup کو اپنے برانڈ کے تحت چلانا — منظم وائٹ لیبل لائسنس، مکمل خریداری، اپ ڈیٹس کی تجدید اور لائسنس کی تصدیق۔
+- [ڈسٹرو سپورٹ](https://linux-cleanup-docs.aoneahsan.com/ur/distro-support/): linux-cleanup ہر Linux ڈسٹری بیوشن پر کیا کرتا ہے — کیش صفائی ہر جگہ کام کرتی ہے، مگر sudo والا --system موڈ صرف Debian اور Ubuntu کے لیے ہے۔
+- [ریکوری](https://linux-cleanup-docs.aoneahsan.com/ur/recovery/): linux-cleanup سے ناپسندیدہ حذف کے بعد کیا کریں — دستیاب لاگز دیکھیں، بیک اپ یا اصل ذریعے سے بحال کریں، اور جہاں ریکوری اہم ہو وہاں ڈسک پر مزید لکھنے سے بچیں۔
+- [مسائل کا حل](https://linux-cleanup-docs.aoneahsan.com/ur/troubleshooting/): linux-cleanup کے صارفین کو واقعی پیش آنے والے مسائل کی علامت، وجہ اور حل — انکار، غائب انحصارات، cron کی ناکامیاں، سست اسکین اور ورژن کی الجھن۔
+- [عام سوالات](https://linux-cleanup-docs.aoneahsan.com/ur/faq/): linux-cleanup کے پاتھس، ریلیز جانچ، آزمائشی رن، مستقل حذف اور ڈسٹرو سپورٹ کے بارے میں جوابات۔
+- [تبدیلیوں کا ریکارڈ](https://linux-cleanup-docs.aoneahsan.com/ur/changelog/): linux-cleanup کی ریلیزز کی تاریخ، بشمول آزمائشی رن، ریلیز کی اطلاعات اور مقامی JSON ایونٹس۔
+- [تعارف](https://linux-cleanup-docs.aoneahsan.com/ur/about/): linux-cleanup کس نے بنایا، اس کے پیچھے ڈیزائن کے اصول، اس کا لائسنس، اور رابطہ یا تعاون کیسے کریں۔
 
-## Install and run
+## کچھ بھی حذف کرنے سے پہلے
 
-- [Requirements](https://linux-cleanup-docs.aoneahsan.com/getting-started/requirements/)
-- [Installation](https://linux-cleanup-docs.aoneahsan.com/getting-started/installation/): npx, npm global, or git clone
-- [Quick start](https://linux-cleanup-docs.aoneahsan.com/getting-started/quick-start/)
+- [یہ کیا حذف کرتا ہے](https://linux-cleanup-docs.aoneahsan.com/ur/safety/what-it-deletes/): Linux صفائی کے موڈز اور ان کے ہدف پاتھس، روزمرہ کیش، سسٹم کے کام اور ذاتی فائلوں کے فرق کے ساتھ۔
+- [حذف سے پہلے پری ویو](https://linux-cleanup-docs.aoneahsan.com/ur/safety/preview-first/): مستقل حذف سے پہلے linux-cleanup کے پاتھس صرف پڑھنے والے اسکین اور آزمائشی رن سے جانچیں۔
+- [حفاظتی رکاوٹیں](https://linux-cleanup-docs.aoneahsan.com/ur/safety/guards/): وہ چار آزاد رکاوٹیں جو linux-cleanup کے کسی پاتھ کو حذف کرنے سے پہلے اسے پار کرنی ہوتی ہیں: پاتھ اجازت فہرست، غیر فعالیت کی رکاوٹ، صرف انٹرایکٹو ذاتی موڈز اور sudo کی حد۔
+- [حذف مستقل ہے](https://linux-cleanup-docs.aoneahsan.com/ur/safety/irreversibility/): linux-cleanup میں نہ واپسی ہے، نہ ری سائیکل بن، نہ بیک اپ۔ عملی طور پر اس کا مطلب کیا ہے، اسے ایسا کیوں بنایا گیا، اور بعد میں آپ کے پاس واقعی کون سے راستے ہیں۔
 
-## Reference
+## آغاز
 
-- [CLI flags](https://linux-cleanup-docs.aoneahsan.com/reference/cli-flags/): every flag
-- [Modes matrix](https://linux-cleanup-docs.aoneahsan.com/reference/modes-matrix/)
-- [Protected paths](https://linux-cleanup-docs.aoneahsan.com/reference/protected-paths/): what the allowlist refuses
-- [Environment variables](https://linux-cleanup-docs.aoneahsan.com/reference/environment-variables/)
-- [Output paths](https://linux-cleanup-docs.aoneahsan.com/reference/output-paths/)
-- [Exit codes](https://linux-cleanup-docs.aoneahsan.com/reference/exit-codes/)
-- [Report JSON schema](https://linux-cleanup-docs.aoneahsan.com/reference/report-schema/)
-- [JSON events](https://linux-cleanup-docs.aoneahsan.com/reference/json-events/)
+- [ضروریات](https://linux-cleanup-docs.aoneahsan.com/ur/getting-started/requirements/): linux-cleanup چلانے کے لیے کیا چاہیے — bash 4+، GNU coreutils، صرف Linux — اور وہ اختیاری انحصارات جو رپورٹ ایکسپورٹ اور بصری مینو کھولتے ہیں۔
+- [انسٹالیشن](https://linux-cleanup-docs.aoneahsan.com/ur/getting-started/installation/): linux-cleanup تین طریقوں سے انسٹال کریں — npx سے بغیر انسٹال، npm سے گلوبل، یا ریپوزٹری کلون کر کے — اور کچھ بھی حذف کرنے والا چلانے سے پہلے انسٹال جانچیں۔
+- [فوری آغاز](https://linux-cleanup-docs.aoneahsan.com/ur/getting-started/quick-start/): تقریباً دس منٹ میں linux-cleanup کا پہلا سیشن چلائیں — حفاظتی رکاوٹیں جانچیں، صرف پڑھنے والی جانچ کریں، پھر گائیڈڈ واک تھرو چلائیں اور رپورٹ پڑھیں۔
 
-## Help
+## ڈیسک ٹاپ ایپ
 
-- [Distro support](https://linux-cleanup-docs.aoneahsan.com/distro-support/)
-- [Recovery](https://linux-cleanup-docs.aoneahsan.com/recovery/): what to do after an unwanted deletion
-- [Troubleshooting](https://linux-cleanup-docs.aoneahsan.com/troubleshooting/)
-- [FAQ](https://linux-cleanup-docs.aoneahsan.com/faq/)
-- [Changelog](https://linux-cleanup-docs.aoneahsan.com/changelog/)
+- [ڈیسک ٹاپ ایپ](https://linux-cleanup-docs.aoneahsan.com/ur/desktop/overview/): linux-cleanup ڈیسک ٹاپ ایپ کیا ہے، یہ CLI کیسے چلاتی ہے، اور آپ کے کمپیوٹر سے باہر کیا بھیجتی ہے۔
+- [انسٹال اور اپ ڈیٹ](https://linux-cleanup-docs.aoneahsan.com/ur/desktop/install/): linux-cleanup ڈیسک ٹاپ ایپ کو AppImage یا .deb کے طور پر انسٹال کریں، اور یہ خود کو کیسے اپ ڈیٹ کرتی ہے۔
+- [آزمائشی رن، اصل رن، رسید](https://linux-cleanup-docs.aoneahsan.com/ur/desktop/first-run/): پہلا آغاز، پھر ڈیسک ٹاپ ایپ میں ہر صفائی کا ایک ہی راستہ — آزمائشی رن، تصدیق، اصل رن، رسید۔
+- [شیڈول](https://linux-cleanup-docs.aoneahsan.com/ur/desktop/schedules/): systemd یوزر ٹائمرز کے طور پر شیڈول کیے گئے آزمائشی رن اور مکمل محفوظ صفائیاں۔
+- [اکاؤنٹس اور پلانز](https://linux-cleanup-docs.aoneahsan.com/ur/desktop/accounts-and-plans/): linux-cleanup ڈیسک ٹاپ ایپ میں مفت، Pro اور Team، اور سائن اِن کرنے سے کیا بدلتا ہے۔
+- [ایپ کے مسائل کا حل](https://linux-cleanup-docs.aoneahsan.com/ur/desktop/troubleshooting/): AppImage شروع نہیں ہوتی، سائن اِن مکمل نہیں ہوتا، اکاؤنٹ سرور تک رسائی نہیں، یا کوئی شیڈول نہیں چلا۔
+- [ان انسٹال](https://linux-cleanup-docs.aoneahsan.com/ur/desktop/uninstall/): ڈیسک ٹاپ ایپ، اس کے شیڈول اور جو کچھ یہ آپ کے کمپیوٹر پر رکھتی ہے، ہٹائیں۔
+
+## موڈز
+
+- [موڈز کا جائزہ](https://linux-cleanup-docs.aoneahsan.com/ur/modes/overview/): linux-cleanup کے تمام موڈز، کام کے لحاظ سے گروپ میں — صرف پڑھنے والی جانچ، گائیڈڈ اور بیچ صفائی، ذاتی ڈیٹا کے انٹرایکٹو موڈز، اور آؤٹ پٹ و مرمت کے معاون۔
+- [واک تھرو (ڈیفالٹ)](https://linux-cleanup-docs.aoneahsan.com/ur/modes/walkthrough/): linux-cleanup کا ڈیفالٹ موڈ — ہر صفائی زمرے سے گزرتے دس گائیڈڈ مراحل، ہر ایک سے پہلے سوال، جاری مجموعہ اور JSON سیشن رپورٹ کے ساتھ۔
+- [اسکین (صرف پڑھنا)](https://linux-cleanup-docs.aoneahsan.com/ur/modes/scan/): کیش کی جڑیں، ادھورے ڈاؤن لوڈز اور Linux صفائی کے دوسرے امیدوار فائلیں حذف کیے بغیر دیکھیں۔
+- [مینو](https://linux-cleanup-docs.aoneahsan.com/ur/modes/menu/): نمبر والا مینو جس سے آپ پورے واک تھرو کے بجائے linux-cleanup کا ایک وقت میں ایک زمرہ چلا سکتے ہیں۔
+- [TUI (بصری مینو)](https://linux-cleanup-docs.aoneahsan.com/ur/modes/tui/): linux-cleanup 1.3.0 میں شامل whiptail یا dialog سے چلنے والا بصری مینو، جو دونوں نہ ہوں تو CLI مینو پر لوٹ آتا ہے۔
+- [مکمل محفوظ (بیچ)](https://linux-cleanup-docs.aoneahsan.com/ur/modes/all-safe/): ایک ہی بار میں ہر دوبارہ بن سکنے والا کیش صاف کریں۔ cron اور بغیر نگرانی دیکھ بھال کے لیے بنا موڈ، اور واحد موڈ جس پر --yes لاگو ہوتا ہے۔
+- [سسٹم کی صفائی (sudo)](https://linux-cleanup-docs.aoneahsan.com/ur/modes/system-cleanup/): sudo والا سسٹم موڈ: apt، جرنل، Snap، کرنلز کی فہرست، /tmp کی پرانی فائلیں اور اختیاری پیج کیش خالی کرنا۔
+- [پرانے node_modules ڈھونڈیں](https://linux-cleanup-docs.aoneahsan.com/ur/modes/node-modules-finder/): N یا زیادہ دن سے نہ چھوئے گئے پروجیکٹس میں node_modules فولڈرز ڈھونڈیں اور انٹرایکٹو طور پر حذف کریں۔ ڈویلپر کی مشین پر اکثر سب سے زیادہ جگہ یہیں سے ملتی ہے۔
+- [پرانی ذاتی فائلیں](https://linux-cleanup-docs.aoneahsan.com/ur/modes/personal-stale-files/): صرف انٹرایکٹو موڈ جو ~/Downloads اور ترتیب دی گئی غیر محفوظ جڑوں میں بڑی، طویل عرصے سے غیر استعمال شدہ فائلیں ڈھونڈتا ہے۔
+- [ادھورے / لاوارث ڈاؤن لوڈز](https://linux-cleanup-docs.aoneahsan.com/ur/modes/partial-downloads/): براؤزرز اور ڈاؤن لوڈ مینیجرز کے رکے ہوئے ٹرانسفرز سے پیچھے رہ جانے والی ادھوری ڈاؤن لوڈ فائلیں — .crdownload، .part اور .fdmdownload — ڈھونڈیں اور حذف کریں۔
+- [ایڈیٹر ایکسٹینشنز](https://linux-cleanup-docs.aoneahsan.com/ur/modes/editor-extensions/): VS Code اور Cursor کے پرانے ہو چکے ایکسٹینشن ورژنز حذف کریں — اپ ڈیٹ کے بعد پیچھے رہ جانے والی پرانی کاپیاں — نئے ورژن کی جانچ اور غیر فعالیت کی حد کے تحت۔
+- [گلوبل پیکیجز کی جانچ](https://linux-cleanup-docs.aoneahsan.com/ur/modes/globals-audit/): npm، pnpm، yarn، bun اور deno میں گلوبل انسٹال پیکیجز کی صرف پڑھنے والی جانچ، ہر ایک کو حال میں استعمال، کسی کا انحصار یا پرانا بتاتی ہے — اور ان انسٹال کمانڈز دکھاتی ہے جو آپ خود چلاتے ہیں۔
+- [ہوم کی جانچ](https://linux-cleanup-docs.aoneahsan.com/ur/modes/home-audit/): ہوم فولڈر کی 20 سب سے بڑی چیزوں کی صرف پڑھنے والی فہرست، چاہے linux-cleanup انہیں صاف کر سکے یا نہیں — یہ جاننے کا سب سے تیز طریقہ کہ آپ کی ڈسک اصل میں کس نے بھری ہے۔
+- [ڈاکٹر](https://linux-cleanup-docs.aoneahsan.com/ur/modes/doctor/): ڈسک پر انسٹال مگر شیل کی ابتدائی ترتیب سے غائب رن ٹائمز — nvm، pnpm، bun، deno، cargo — پہچانیں اور آپ کی تصدیق پر معیاری ابتدائی بلاک شامل کریں۔ صرف شامل کرتا ہے۔
+- [رفتار کی تشخیص](https://linux-cleanup-docs.aoneahsan.com/ur/modes/speed/): Linux کا درجہ حرارت، دباؤ اور شروع میں چلنے والا کام دیکھیں، پھر ہر تجویز کردہ تبدیلی لاگو کرنے کا فیصلہ کریں۔
+- [رپورٹس](https://linux-cleanup-docs.aoneahsan.com/ur/modes/reports/): گائیڈڈ واک تھرو ایک JSON سیشن ریکارڈ لکھ سکتا ہے۔ ان ریکارڈز کی فہرست دیکھیں، کھولیں، Markdown یا HTML میں بدلیں اور ایکسپورٹ کریں۔
+
+## موازنہ
+
+- [Linux کلینرز کا موازنہ](https://linux-cleanup-docs.aoneahsan.com/ur/compare/): linux-cleanup کے ساتھ دس Linux ڈسک کلینرز، ہر ایک اس کے اپنے صفحات سے، جانچ کی تاریخ کے ساتھ۔
+- [linux-cleanup اور BleachBit](https://linux-cleanup-docs.aoneahsan.com/ur/compare/bleachbit/): linux-cleanup اور BleachBit میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+- [linux-cleanup اور Stacer](https://linux-cleanup-docs.aoneahsan.com/ur/compare/stacer/): linux-cleanup اور Stacer میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+- [linux-cleanup اور Sweeper](https://linux-cleanup-docs.aoneahsan.com/ur/compare/sweeper/): linux-cleanup اور Sweeper میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+- [linux-cleanup اور Cross Cleaner](https://linux-cleanup-docs.aoneahsan.com/ur/compare/cross-cleaner/): linux-cleanup اور Cross Cleaner میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+- [linux-cleanup اور CleanMate](https://linux-cleanup-docs.aoneahsan.com/ur/compare/cleanmate/): linux-cleanup اور CleanMate میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+- [linux-cleanup اور TuxCleaner](https://linux-cleanup-docs.aoneahsan.com/ur/compare/tuxcleaner/): linux-cleanup اور TuxCleaner میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+- [linux-cleanup اور Ubuntu Cleaner](https://linux-cleanup-docs.aoneahsan.com/ur/compare/ubuntu-cleaner/): linux-cleanup اور Ubuntu Cleaner میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+- [linux-cleanup اور Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/ur/compare/disk-cleaner/): linux-cleanup اور Disk Cleaner میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+- [linux-cleanup اور Czkawka](https://linux-cleanup-docs.aoneahsan.com/ur/compare/czkawka/): linux-cleanup اور Czkawka میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+- [linux-cleanup اور Safe Disk Cleaner](https://linux-cleanup-docs.aoneahsan.com/ur/compare/safe-disk-cleaner/): linux-cleanup اور Safe Disk Cleaner میں کیا فرق ہے، ان کے اپنے صفحات کے مطابق، 2026-12-20 کو جانچا گیا۔
+
+## حوالہ
+
+- [CLI فلیگز](https://linux-cleanup-docs.aoneahsan.com/ur/reference/cli-flags/): linux-cleanup کا ہر کمانڈ لائن فلیگ — موڈز، اختیارات، متبادل نام اور ڈیفالٹ — ہر ایک کیا کرتا ہے اور اس کی پوری تفصیل کہاں ہے۔
+- [موڈز کا جدول](https://linux-cleanup-docs.aoneahsan.com/ur/reference/modes-matrix/): linux-cleanup کے تمام موڈز ساتھ ساتھ — کون حذف کرتا ہے، کون انٹرایکٹو ہے، کون sudo استعمال کرتا ہے، اور کون سیشن ریکارڈ لکھتا ہے۔
+- [محفوظ پاتھس](https://linux-cleanup-docs.aoneahsan.com/ur/reference/protected-paths/): ان پاتھس کی پوری، تصدیق شدہ فہرست جنہیں linux-cleanup حذف کرنے سے انکار کرتا ہے — سسٹم روٹس، ذاتی فولڈرز، پیکیج مینیجرز کے انسٹال روٹس اور شیل-انٹ فائلوں کے نام۔
+- [انوائرنمنٹ ویری ایبلز](https://linux-cleanup-docs.aoneahsan.com/ur/reference/environment-variables/): linux-cleanup جو بھی انوائرنمنٹ ویری ایبل پڑھتا ہے، ان کا ڈیفالٹ اور اثر — آؤٹ پٹ فولڈر بدلنا، رنگوں کا کنٹرول اور XDG کنفیگ کی تلاش۔
+- [آؤٹ پٹ پاتھس](https://linux-cleanup-docs.aoneahsan.com/ur/reference/output-paths/): linux-cleanup اپنے لاگز، JSON سیشن ریکارڈز، ڈی بگ بنڈلز اور کریش بنڈلز کہاں لکھتا ہے — ترتیب، ہر انسٹال کے ڈیفالٹ، رکھنے کی مدت اور اجازتیں۔
+- [ایگزٹ کوڈز](https://linux-cleanup-docs.aoneahsan.com/ur/reference/exit-codes/): linux-cleanup کے ہر ایگزٹ کوڈ کا مطلب، کون سے خود بخود کریش بنڈل بناتے ہیں، اور اسکرپٹ یا cron جاب میں ان کی بنیاد پر کیسے شاخ بنائیں۔
+- [رپورٹ اسکیما](https://linux-cleanup-docs.aoneahsan.com/ur/reference/report-schema/): linux-cleanup کا رہنمائی والا واک تھرو جو JSON ساخت لکھتا ہے — credits، meta، disk، memory، steps اور totals کے ساتھ۔
+- [مشین کے پڑھنے لائق ایونٹس](https://linux-cleanup-docs.aoneahsan.com/ur/reference/json-events/): مقامی اسکین اور غیر انٹرایکٹو مکمل محفوظ رنز کے لیے ورژن 1 کے NDJSON ایونٹس۔
+
+## گائیڈز
+
+- [سوچ سمجھ کر جگہ واپس لیں](https://linux-cleanup-docs.aoneahsan.com/ur/guides/reclaim-the-most-space/): Linux ڈسک کا استعمال جانچیں، ہر صفائی موڈ کا پری ویو کریں، پھر کیش، پروجیکٹ یا سسٹم کے پاتھس ایک ایک کر کے چنیں۔
+- [شیل ایلیاس اور ہفتہ وار cron](https://linux-cleanup-docs.aoneahsan.com/ur/guides/alias-and-cron/): cleanup شیل ایلیاس اور ہر ہفتے خود بخود چلنے والی مکمل محفوظ صفائی انسٹال کریں، ہر ایک کیا لکھتا ہے، اور انہیں دوبارہ کیسے ہٹائیں۔
+- [خرابی کی رپورٹ بھیجیں](https://linux-cleanup-docs.aoneahsan.com/ur/guides/send-a-bug-report/): linux-cleanup کی خرابی کیسے بتائیں — ڈی بگ بنڈل بنانا، کریش بنڈل میں کیا ہوتا ہے، بھیجنے سے پہلے کیا دیکھیں، اور کہاں بھیجیں۔
+- [ان انسٹال](https://linux-cleanup-docs.aoneahsan.com/ur/guides/uninstall/): linux-cleanup کو مکمل طور پر ہٹائیں — پیکیج، شیل ایلیاس، cron اندراج، اور اس کے لاگز اور سیشن ریکارڈز۔
+
+## More from Zaions
+
+- [Ahsan Mahmood نے بنایا۔](https://linux-cleanup-docs.aoneahsan.com/ur/about-developer/): Ahsan Mahmood نے linux-cleanup بنایا تاکہ Linux مشین ذاتی فائلوں کو چھوئے بغیر کیش اور بچا کھچا صاف کر سکے۔ انہوں نے اسے کیوں بنایا اور یہ یہاں تک کیسے پہنچا، تاریخوں کے ساتھ۔
+- [شیلف پر باقی سب۔](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/): اسی ٹیم کی 24 پروڈکٹس، ہر ایک کے کام پر ایک سطر کے ساتھ۔ linux-cleanup فہرست میں نہیں؛ آپ پہلے ہی یہاں ہیں۔
+- [AchatAI، نمبر دیے بغیر بات کرنے کے لیے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/achat/): AchatAI ویب اور Android پر ان لوگوں کے لیے میسجنگ ایپ ہے جنہیں آپ چنتے ہیں۔ کوئی آپ کو یوزر نیم، دعوتی لنک یا QR کوڈ سے ڈھونڈ سکتا ہے۔ اس میں گمنام کمرے بھی ہیں۔
+- [Ahsan Mahmood، linux-cleanup کے پیچھے کے ڈیولپر](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/aoneahsan-portfolio/): Ahsan Mahmood لاہور، پاکستان کے فل اسٹیک ڈیولپر ہیں اور دنیا بھر کے کلائنٹس کے ساتھ کام کرتے ہیں۔ وہ نو انجینئرنگ سروسز دیتے ہیں، اور ان کی اپنی 29 پروڈکٹس لائیو ہیں۔
+- [CallVault اور آپ کی ریکارڈنگز کہاں رہتی ہیں](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/callvault/): CallVault فون کے فراہم کردہ آڈیو سورس کے ذریعے Android پر کالز ریکارڈ کرتا ہے۔ ریکارڈنگز اسی فون پر رہتی ہیں، جب تک نجی کلاؤڈ بیک اپ آن نہ کیا جائے۔
+- [Capacitor Auth Manager، Firebase انحصار کے بغیر](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/capacitor-auth-manager/): Capacitor Auth Manager ایک npm پیکیج ہے جس میں ویب، Android اور iOS کے لیے ایک ہی Google سائن اِن کال ہے۔ یہ Firebase ساتھ نہیں لاتا۔ 3.x میں Google اس کا واحد فراہم کنندہ ہے۔
+- [ClearHire، درخواست بھیجنے سے پہلے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/clearhire/): ClearHire منظم پروفائلز والا ریزیومے بلڈر ہے جس میں 50 سے زیادہ کیریئر ٹولز ہیں۔ ان میں سے ایک ریزیومے کو درخواست دہندگان کے ٹریکنگ سسٹمز (ATS) کے مطابق جانچتا ہے۔
+- [Eat This اور ایک سرونگ کے پیچھے کے اعداد](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/eatthis/): Eat This میں آپ کھانا غذائی جزو، اپنی کیفیت یا دن کے وقت کے مطابق ڈھونڈ سکتے ہیں۔ یہ بتاتا ہے کہ ایک سرونگ سے کوئی غذائی جزو کتنا ملتا ہے۔ یہ ایک سستا انتخاب بھی بتاتا ہے۔
+- [Empora، صرف وہ ماڈیولز جو اسٹور استعمال کرتا ہے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/empora/): Empora کئی WooCommerce اسٹور ماڈیولز کو ایک WordPress پلگ اِن میں رکھتا ہے۔ تاجر طے کرتا ہے کہ کون سے ماڈیولز آن ہوں۔ لائسنس اس کے ویب ڈیش بورڈ میں سنبھالے جاتے ہیں۔
+- [HabitForge اور نظر آنے والا وقفہ](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/habitforge/): HabitForge مستقل مزاجی کو ایک رسی کی صورت دکھاتا ہے۔ ہر چیک اِن کے ساتھ یہ موٹی ہوتی ہے اور جہاں آپ رکے وہاں ادھڑنے لگتی ہے۔ اس میں دوست، چیلنج اور ایک لیڈر بورڈ ہے جسے آپ چھوڑ سکتے ہیں۔
+- [LabFlow اور ایک نتیجے کا راستہ](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/labflow/): LabFlow ایک تشخیصی لیب کو مریض اور آرڈر سے لے کر نمونے اور نتیجے تک چلاتا ہے۔ جاری ہونے سے پہلے ہر نتیجہ تصدیق کے عمل سے گزرتا ہے۔ بلنگ بھی اسی میں ہوتی ہے۔
+- [LifeWell، کئی صحتی لاگز کے لیے ایک ریکارڈ](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/lifewell/): LifeWell وائٹلز، پانی، دوائیں، نیند اور غذائیت کو ایک ایپ میں رکھتا ہے۔ یہ ویب اور Android پر چلتا ہے اور دونوں کے درمیان سنک ہوتا ہے۔ بچے کے سنگ میل بھی اس میں ہیں۔
+- [macleanup، ساتھ والے Mac کے لیے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/macleanup/): macleanup، linux-cleanup کا macOS ساتھی ہے۔ یہ وہی سیکشن کیٹلاگ استعمال کرتا ہے اور کچھ بھی حذف کرنے سے پہلے اصل آزمائشی رن چلاتا ہے۔ ذاتی فولڈر کبھی نہیں۔
+- [Native Update، اس درستی کے لیے جو ریویو کا انتظار نہیں کر سکتی](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/native-update/): Native Update، Capacitor ایپس کو لائیو اوور دی ایئر (OTA) بنڈل اپ ڈیٹس دیتا ہے۔ یہ ایپ کے اندر اسٹور اپ ڈیٹ اور ریویو کے پیغامات بھی دکھاتا ہے۔ اسٹور کا انتظار نہیں کرنا پڑتا۔
+- [NetCage، پورے فون کے لیے نہیں، ایک ایپ کے لیے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/netcage/): NetCage کسی منتخب Android ایپ کے لیے Wi-Fi اور موبائل کنکشن روک سکتا ہے، جبکہ فون کا باقی حصہ آن لائن رہتا ہے۔ پروفائل منتخب دنوں اور اوقات پر اصول لاگو کرتے ہیں۔
+- [PregnancyPal اور ملاقات پر لے جانے والا ایکسپورٹ](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/pregnancypal/): PregnancyPal حمل کو ہفتہ بہ ہفتہ، غذائیت اور ورزش کے ساتھ ٹریک کرتا ہے۔ وائٹلز، علامات، موڈ اور ملاقاتیں اسی ریکارڈ میں جاتی ہیں۔ اسے PDF میں برآمد کیا جا سکتا ہے۔
+- [Rent Party، جب کھانے کے لیے کھیل روکنا پڑے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/rentparty/): Rent Party ایک پراپرٹی ٹریڈنگ گیم ہے جسے روکا جا سکتا ہے۔ کھلاڑی ایک فون گھما سکتے ہیں، CPU کرداروں کے خلاف کھیل سکتے ہیں یا آن لائن روم کھول سکتے ہیں۔
+- [SlackVault، Slack کی ہسٹری مٹانے کے بجائے سنبھالنے کے لیے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/slackvault/): آپ کا Slack پلان جو پیغامات، تھریڈز اور ری ایکشنز اب بھی دیتا ہے، SlackVault انہیں آپ کی ٹیم کے اپنے Firebase پروجیکٹ میں کاپی کرتا ہے۔ یہ Slack سے صرف پڑھتا ہے اور وہاں کچھ نہیں بدلتا۔
+- [SMS App، اپنے ہی نمبر سے پیغامات کے لیے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/smsapp/): SMS App آپ کے اپنے Android ڈیوائس سے بڑے پیمانے پر SMS بھیجتا ہے۔ پیغامات ایک ایک کر کے، بیچز میں یا شیڈول پر جاتے ہیں۔ کئی فون ایک رضاکار پول میں شامل ہو سکتے ہیں۔
+- [Strata Storage، localStorage سے باہر رکھے رازوں کے لیے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/strata-storage/): Strata Storage، localStorage، IndexedDB، کوکیز اور نیٹو اسٹوریج پر ایک ہی اسٹوریج API ہے۔ iOS اور Android پر یہ Keychain اور Keystore تک پہنچتا ہے۔
+- [Tilawah، آپ کی سہولت کے وقت پر ایک استاد](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/tilawah/): Tilawah میں تجوید اور تفسیر کے ریکارڈ شدہ اسباق اور آمنے سامنے کی لائیو تلاوت کلاسیں ہیں۔ کلاسیں سیکھنے والے کے ٹائم زون میں بُک ہوتی ہیں۔ پیش رفت محفوظ رہتی ہے۔
+- [Trizlink اور لنک شیئر ہونے کے بعد کیا ہوتا ہے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/trizlink/): Trizlink کسٹم سلگ کے ساتھ برانڈڈ شارٹ لنکس بناتا ہے اور کلکس گنتا ہے۔ یہ کسٹم ڈومینز پر لنک اِن بایو صفحات بھی بناتا ہے۔ لنک کی منزل بعد میں بدلی جا سکتی ہے۔
+- [Video Controls Plus، کسی حصے کو دوبارہ دیکھنے کے لیے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/video-controls-plus/): Video Controls Plus ایک براؤزر ایکسٹینشن ہے جو کسی بھی HTML5 ویڈیو کو کنٹرول کرتی ہے۔ یہ A–B حصے کو لوپ کرتی ہے، فریم بہ فریم چلتی ہے اور رفتار 0.1× سے 16× تک رکھتی ہے۔
+- [Waylock اور وہ راستہ جو آپ طے کر چکے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/waylock/): Waylock ڈرائیوروں اور کوریئرز کے لیے Google Maps کے اوپر Android منصوبہ بندی کی لیئر ہے۔ ڈرائیور منتخب اسٹاپس اپنی جگہ روک سکتا ہے اور باقی کو ان کے گرد ترتیب دے سکتا ہے۔
+- [windowsweep، آپ کی Linux مشین کے ساتھ والی Windows مشین کے لیے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/windowsweep/): windowsweep Windows کا صفائی ٹول ہے جو پہلے آزمائشی رن چلاتا ہے۔ ذاتی فائلیں قطار بہ قطار چنی جاتی ہیں، کبھی ایک ساتھ نہیں۔ یہ کوئی نیٹ ورک کال نہیں کرتا۔
+- [ZTools، جب ان پٹ آپ کی مشین سے باہر نہیں جانا چاہیے](https://linux-cleanup-docs.aoneahsan.com/ur/ecosystem/ztools/): ZTools ڈیولپرز اور تخلیق کاروں کے لیے ٹول باکس ہے۔ ہر ٹول براؤزر میں چلتا ہے، اس لیے آپ کا ان پٹ اپ لوڈ نہیں ہوتا۔ اس میں تلاش ہے اور یہ آف لائن بھی چلتا ہے۔
 
 ## Get linux-cleanup
 
-- [All places](https://linux-cleanup-docs.aoneahsan.com/apps/): every released surface of linux-cleanup.
+- [All places](https://linux-cleanup-docs.aoneahsan.com/ur/apps/): every released surface of linux-cleanup.
 - [npm](https://www.npmjs.com/package/linux-cleanup)
 - [Website](https://linux-cleanup.aoneahsan.com)
