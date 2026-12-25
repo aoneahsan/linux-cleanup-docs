@@ -14,7 +14,7 @@
             <link>https://linux-cleanup-docs.aoneahsan.com/feed/desktop-1.0.8/</link>
             <guid>https://linux-cleanup-docs.aoneahsan.com/feed/desktop-1.0.8/</guid>
             <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-            <description><![CDATA[linux-cleanup desktop 1.0.8: the button that starts a cleanup, and its warning, stay on screen in the smallest window. “Review and run” is at the top of the dry run.]]></description>
+            <description><![CDATA[linux-cleanup desktop 1.0.8: the button that starts a cleanup stays on screen with its warning in the smallest window, and the dry run shows it at the top.]]></description>
             <content:encoded><![CDATA[<p>The button that starts a cleanup, and its warning, now stay on screen in the smallest window.</p>
 <p>The dry run has “Review and run” at the top too, so a long list no longer hides it. The app updates itself.</p>]]></content:encoded>
             <category>Desktop app</category>
