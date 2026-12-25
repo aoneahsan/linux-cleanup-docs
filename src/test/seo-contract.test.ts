@@ -309,3 +309,22 @@ describe('docs build output', () => {
     }
   });
 });
+
+describe('llms.txt', () => {
+  /** Not listed: the release notes, which the feed carries, and the site map, which is the same list for people. */
+  const LEFT_OUT = /^\/(?:feed|sitemap)\//;
+
+  for (const dir of ['', ...LOCALES]) {
+    it(`${dir || 'en'}: names every page of its sitemap, and only pages that exist`, () => {
+      const base = dir ? `/${dir}` : '';
+      const text = readFileSync(path.join(BUILD, dir, 'llms.txt'), 'utf8');
+      expect(text).not.toContain('{{');
+      const listed = [...text.matchAll(/\]\((https:\/\/linux-cleanup-docs\.aoneahsan\.com[^)]*)\)/g)].map((m) => (m[1] ?? '').slice(ORIGIN.length));
+      const wanted = [...readFileSync(path.join(BUILD, dir, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)]
+        .map((m) => (m[1] ?? '').slice(ORIGIN.length))
+        .filter((url) => !LEFT_OUT.test(url.slice(base.length)) && (dir || !LOCALES.includes(url.split('/')[1] ?? '')));
+      expect(wanted.filter((url) => !listed.includes(url))).toEqual([]);
+      expect(listed.filter((url) => !existsSync(path.join(BUILD, url, 'index.html')))).toEqual([]);
+    });
+  }
+});

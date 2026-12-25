@@ -13,6 +13,7 @@ import { robotsSitemaps, withAlternates } from './src/plugins/sitemapAlternates'
 import { missingPages } from './src/data/localeReady';
 import faqJsonLd from './src/plugins/faqJsonLd';
 import sitemapPage from './src/plugins/sitemapPage';
+import llmsTxt from './src/plugins/llmsTxt';
 import pageHead from './src/plugins/pageHead';
 import scriptFont from './src/plugins/scriptFont';
 import REMOVED_PATHS from './src/data/seo-removed-paths.json';
@@ -98,6 +99,7 @@ const config: Config = {
     robotsSitemaps(READY.map((l) => l.code)),
     faqJsonLd,
     sitemapPage,
+    llmsTxt,
     pageHead,
     scriptFont,
     // Tag pages are switched off (owner, 2026-11-27: thin lists Google crawled and left out). Each old tag URL, in

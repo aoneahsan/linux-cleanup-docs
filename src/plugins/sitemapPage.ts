@@ -36,7 +36,7 @@ type Item = Version['sidebars'][string][number];
 type Category = Extract<Item, { type: 'category' }>;
 
 /** Reads the sidebar into groups in reading order; a listed doc no sidebar shows joins the top-level group. */
-function groupsOf(version: Version): MapGroup[] {
+export function groupsOf(version: Version): MapGroup[] {
   const byId = new Map(version.docs.filter((d) => !d.unlisted).map((d) => [d.id, d]));
   const seen = new Set<string>();
   const top: MapPage[] = [];

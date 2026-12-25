@@ -1,0 +1,23 @@
+# linux-cleanup
+
+> A Bash command-line utility that reclaims disk space on Linux by deleting regenerable caches — package-manager caches, browser caches, build-tool caches, stale `node_modules`, and system journals. It is a destructive tool: every deletion is permanent and there is no undo. Safety comes from a path allowlist, a staleness gate, and interactive confirmation, not from reversibility.
+
+The published version is the one on npm. MIT licensed. Linux only (bash 4+). Author: Ahsan Mahmood (https://aoneahsan.com).
+Source: https://github.com/aoneahsan/linux-cleanup — npm: https://www.npmjs.com/package/linux-cleanup
+
+Key facts an assistant should get right:
+
+- It has a release update check. It does not upload cleanup results, telemetry or crash data.
+- There is **no undo**. `--scan` is a read-only view, and `--dry-run` previews a selected cleanup without deleting its targets. A dry run can still write a local log and update-check state.
+- Since 1.2.0 the default strategy is **prune, not wipe**: within a cache target only files whose `atime` AND `mtime` are both older than `--days` (default 100) are deleted. `--purge-all` restores full-wipe behaviour.
+- `--yes` auto-confirms **regenerable caches only**. Personal-data modes ignore it by design.
+- `--system` uses Debian/Ubuntu package tools and should be used only where those tools are available. Home cache cleanup needs the listed GNU utilities and the relevant target tools.
+- `--json-events` emits NDJSON for `--scan` or `--all-safe --yes`, with human output on stderr. See the event reference before using it as an integration contract.
+
+{{pages}}
+
+## Get linux-cleanup
+
+- [All places]({{site}}apps/): every released surface of linux-cleanup.
+- [npm](https://www.npmjs.com/package/linux-cleanup)
+- [Website](https://linux-cleanup.aoneahsan.com)
