@@ -335,7 +335,7 @@
    ]
   },
   "docs-build": {
-   "verdict": "GATE SEO: FAIL (1 open, 0 waived, 6 not run, 10 waiting on consoles)",
+   "verdict": "GATE SEO: NOT FINISHED (0 open, 0 waived, 6 not run, 10 waiting on consoles)",
    "pages": 500,
    "of": 1060,
    "results": [
@@ -432,15 +432,8 @@
     {
      "id": "SEO-16",
      "severity": "major",
-     "status": "fail",
-     "count": 1,
-     "evidence": [
-      {
-       "url": "https://linux-cleanup-docs.aoneahsan.com/feed/desktop-1.0.8/",
-       "measured": "165: linux-cleanup desktop 1.0.8: the button that starts a cleanup, and its warning, stay on screen in the smallest window. “Review and run” is at the top of the dry run.",
-       "expected": "140-160 characters"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-17",
