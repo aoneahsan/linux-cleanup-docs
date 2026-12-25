@@ -11,6 +11,10 @@ const OWNED: readonly RegExp[] = [
   /^(?:[a-z0-9-]+\.)*aoneahsan\.com$/,
   /^(?:[a-z0-9-]+\.)*zaions\.com$/,
   /^(?:www\.)?trizlink\.com$/,
+  /^(?:[a-z0-9-]+\.)*lifewellapp\.com$/,
+  /^(?:[a-z0-9-]+\.)*playrentparty\.com$/,
+  /^(?:[a-z0-9-]+\.)*nativeupdate\.com$/,
+  /^(?:[a-z0-9-]+\.)*emporacommerce\.com$/,
 ];
 const OWNED_PREFIXES: readonly string[] = [
   'github.com/aoneahsan',
