@@ -11,7 +11,7 @@
 
 <!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), current stable packages including Strata 5 — 2026-12-24
 
-**Production project since 2026-11-10.** Ten locales since 1.2.0 (2026-11-26): translations in `i18n/<code>/`, every heading pinned to its English slug with `{#slug}`, and a locale builds only when complete (`src/data/localeReady.ts`). The site describes CLI 2.1.3 and desktop 1.0.7 (both 2026-12-24); the 2.x rewrite passed
+**Production project since 2026-11-10.** Ten locales since 1.2.0 (2026-11-26): translations in `i18n/<code>/`, every heading pinned to its English slug with `{#slug}`, and a locale builds only when complete (`src/data/localeReady.ts`). The site describes CLI 2.1.3 (2026-12-24) and desktop 1.0.8 (2026-12-25); the 2.x rewrite passed
 GATE 4 on 2026-11-21. A new claim follows the published CLI and desktop release only, never unreleased code.
 
 **Mirror of `CLAUDE.md`** — byte-identical except the header names. Change one, change both.
