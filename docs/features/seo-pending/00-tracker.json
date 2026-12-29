@@ -4,7 +4,7 @@
   "module": "seo-pending",
   "repo": "aoneahsan/linux-cleanup-docs",
   "createdAt": "2026-12-18",
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-29",
   "priority": "urgent",
   "sourceIssues": [
     "aoneahsan/linux-cleanup-docs#1",
@@ -19,27 +19,56 @@
     {
       "id": "phase-2026-12-18-homes",
       "title": "Home pages Google won't index: (A) content, (B) cross-linking (aoneahsan/projects-finalization-record#2)",
-      "status": "pending",
+      "status": "completed",
       "subTasks": [
         {
           "id": "phase-2026-12-18-homes.1",
           "title": "(A) Add an FAQ (5-8 real questions) with FAQPage JSON-LD, a 'Compared with' section naming 2-3 real alternatives, and a last-updated date to the home page",
-          "status": "pending",
+          "status": "completed",
           "note": "The home page has enough words but no FAQ / comparison block. Spec in projects-finalization-record#2 section (A). Page: https://linux-cleanup.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
-          "awaitingUser": false
+          "awaitingUser": false,
+          "completedAt": "2026-12-29",
+          "evidence": "Verified live 2026-12-29 (Googlebot UA): https://linux-cleanup.aoneahsan.com/ serves FAQPage JSON-LD, a comparison section and a last-updated date in the server HTML (4,004 visible words). GSC: still \"Crawled - currently not indexed\" (last crawl Dec 10); Request Indexing sent 2026-12-29."
         },
         {
           "id": "phase-2026-12-18-homes.2",
           "title": "(A) Make the docs home distinct from the product home: unique intro, 'Start here' steps, 'Popular guides' list, FAQ + FAQPage JSON-LD",
-          "status": "pending",
+          "status": "completed",
           "note": "Word count is fine, links are fine, still not indexed: check the docs home isn't repeating the product home's copy and acts as a real hub. Spec in projects-finalization-record#2 section (A). Page: https://linux-cleanup-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
-          "awaitingUser": false
+          "awaitingUser": false,
+          "completedAt": "2026-12-29",
+          "evidence": "Verified live 2026-12-29: docs home has a \"Start here\" block, a \"Popular guides\" list and FAQPage JSON-LD (4,012 visible words). GSC: \"Crawled - currently not indexed\", last crawl Dec 25 (after the change), so not re-requested."
         },
         {
           "id": "phase-2026-12-18-homes.3",
           "title": "(B) Docs footer/sidebar: links to the product home, /pricing and the download page",
-          "status": "pending",
+          "status": "completed",
           "note": "Page: https://linux-cleanup-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
+          "awaitingUser": false,
+          "completedAt": "2026-12-29",
+          "evidence": "Verified live 2026-12-29: docs home links https://linux-cleanup.aoneahsan.com/, /pricing and /download outside <noscript>."
+        }
+      ]
+    },
+    {
+      "id": "phase-2026-12-29-locale-feed-descriptions",
+      "title": "Bing recommendation 2026-12-29: localized /feed/ pages have short meta descriptions (aoneahsan/linux-cleanup-docs#1)",
+      "status": "pending",
+      "subTasks": [
+        {
+          "id": "phase-2026-12-29-locale-feed-descriptions.1",
+          "title": "Give every locale /<locale>/feed/archive/ page a real meta description (120-160 characters; CJK 60-80 characters) instead of the one-word label",
+          "status": "pending",
+          "source": "Bing Webmaster Recommendations (aoneahsan.com property, \"Meta descriptions on many of your pages are too short\") + daily SEO run 2026-12-29 live check",
+          "note": "Live 2026-12-29: 9 locale archive pages have 4-8 character descriptions (ar 5, es 7, fr 8, hi 6, ja 5, pt-BR 7, ru 5, ur 7, zh-Hans 4). The English /feed/archive/ description is fine. Only linux-cleanup-docs has this; the other docs sites with archive pages (docs.lifewellapp.com, ztools-docs) are fine.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase-2026-12-29-locale-feed-descriptions.2",
+          "title": "Translate the full English description for each localized feed post instead of a condensed one (aim 120-160 characters for Latin/Cyrillic/Arabic/Devanagari scripts)",
+          "status": "pending",
+          "source": "Bing Webmaster Recommendations + daily SEO run 2026-12-29 live check",
+          "note": "English feed posts are 141-160 characters; 54 non-CJK locale feed pages are under 100 (ru 8/16, ar 10/16, hi 9/16, ur 9/16, pt-BR 8/16, es 5/16, fr 5/16). Bing lists e.g. /ru/feed/desktop-1.0.2/ (87 chars vs English 157) and /ru/feed/desktop-1.0.4/ (82 vs 155). Check: Bing Recommendations no longer list linux-cleanup-docs feed URLs.",
           "awaitingUser": false
         }
       ]
@@ -50,6 +79,11 @@
       "date": "2026-12-18",
       "phase": "phase-2026-12-18-homes",
       "summary": "Tracker created. Owner decision: fix unindexed home pages via content, then cross-linking, then off-page; master issue aoneahsan/projects-finalization-record#2."
+    },
+    {
+      "date": "2026-12-29",
+      "by": "daily SEO run (scheduled)",
+      "summary": "phase-2026-12-18-homes: 3/3 verified live, completed. New phase-2026-12-29-locale-feed-descriptions (2 sub-tasks) from Bing Recommendations."
     }
   ],
   "resumeInstructions": "1) git pull. 2) Find the first pending sub-task here. 3) Check the live URL; fix it if still broken. 4) Build, deploy, and re-check the live HTML (curl -A Googlebot). 5) Mark the sub-task complete with the deploy commit and comment on the source issue."
