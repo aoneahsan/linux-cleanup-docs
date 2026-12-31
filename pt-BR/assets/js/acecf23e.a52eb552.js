@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunklinux_cleanup_docs)?globalThis.webpackChunklinux_cleanup_docs:globalThis.webpackChunklinux_cleanup_docs=[]).push([[1903],{1912(a){a.exports=JSON.parse('{"blogBasePath":"/pt-BR/feed","blogTitle":"Notas de vers\xe3o","authorsListPath":"/pt-BR/feed/authors"}')}}]);
