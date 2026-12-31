@@ -19,7 +19,8 @@
 | # | Task | Why only you |
 |---|------|--------------|
 | 7 | Add Actions secrets `GA_MEASUREMENT_ID` / `CLARITY_PROJECT_ID` / `AMPLITUDE_API_KEY` / `SENTRY_DSN` | Each is optional; an absent secret skips that provider and the build still succeeds. **Never commit a value** — this repo is public |
-| 8 | Submit the site to Google Search Console and Bing Webmaster Tools | Requires domain verification |
+
+Row 8 (search engines) moved to the product's own console task list on 2026-12-31.
 
 ## ✅ Completed manual tasks
 
