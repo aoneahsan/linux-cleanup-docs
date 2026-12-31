@@ -4,6 +4,13 @@ The local site uses Yarn 4 and Docusaurus 3. The dependency roles are recorded i
 builds the static site, React renders its pages, the local-search theme indexes published docs, and TypeScript
 checks the config and source.
 
+## 2026-12-31: every package at its latest
+
+- **`package.json`:** 1 updated; no majors.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- `rtlcss` stays at 4.5: 4.6 silently drops the right-to-left layout in Docusaurus 3.10.
+- This section replaces older notes below that say otherwise.
+
 ## Direct packages (2026-12-25)
 
 | Package | Version |

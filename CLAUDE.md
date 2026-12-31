@@ -9,7 +9,7 @@
 | Method | Due review: compact guidance kept, stale release and language facts corrected, AGENTS mirror differs only in its H1 |
 | Fleet record | /home/ahsan/Documents/01-code/docs/tracking/project-context-budget-tracker.json |
 
-<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), current stable packages including Strata 5 — 2026-12-24
+<!-- fleet:node-26-15-1 v1 --> Node 26.15.1 LTS (.nvmrc), current stable packages including Strata 5 — 2026-12-31
 
 **Production project since 2026-11-10.** Ten locales since 1.2.0 (2026-11-26): translations in `i18n/<code>/`, every heading pinned to its English slug with `{#slug}`, and a locale builds only when complete (`src/data/localeReady.ts`). The site describes CLI 2.1.3 (2026-12-24) and desktop 1.0.8 (2026-12-25); the 2.x rewrite passed
 GATE 4 on 2026-11-21. A new claim follows the published CLI and desktop release only, never unreleased code.
